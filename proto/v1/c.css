@@ -1,0 +1,313 @@
+﻿/* Mammalia — direction C "modern wildlife editorial"
+   Prototype stylesheet. One accent colour per order; big type; no monospace labels. */
+
+:root {
+  --paper: #ffffff;
+  --sand: #f6f3ec;
+  --ink: #0f1312;
+  --ink-2: #2a302e;
+  --muted: #5e655e;
+  --line: #e7e2d8;
+  --line-2: #d7d1c4;
+
+  /* Carnivora */
+  --accent: #c2410c;
+  --accent-2: #9a3412;
+  --accent-soft: #fcefe7;
+
+  --en: #a8211a;
+  --en-soft: #fdf0ee;
+  --en-line: #f0c9c4;
+
+  --radius: 18px;
+  --max: 1180px;
+  --gutter: clamp(18px, 4.5vw, 44px);
+
+  --f: ui-sans-serif, system-ui, -apple-system, "Segoe UI Variable Display", "Segoe UI",
+       Inter, "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--f);
+  font-size: 16px;
+  line-height: 1.68;
+  border-top: 6px solid var(--accent);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--accent-soft); }
+
+a { color: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.wrap { max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); }
+
+/* ---------- masthead ---------- */
+
+.masthead { border-bottom: 1px solid var(--line); }
+
+.masthead-in {
+  display: flex; align-items: center; gap: 32px;
+  min-height: 68px;
+}
+
+.brand {
+  font-size: 20px; font-weight: 800; letter-spacing: -0.028em;
+  text-decoration: none; margin-right: auto;
+}
+.brand span { color: var(--accent); }
+
+.mast-nav { display: flex; gap: 26px; }
+.mast-nav a {
+  font-size: 16px; font-weight: 550; color: var(--muted); text-decoration: none;
+  padding: 6px 0;
+}
+.mast-nav a:hover { color: var(--ink); }
+
+.icon-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; border: 1px solid var(--line-2); border-radius: 999px;
+  background: none; color: var(--muted); cursor: pointer;
+}
+.icon-btn:hover { border-color: var(--ink); color: var(--ink); }
+
+/* ---------- hero ---------- */
+
+.hero { padding-block: clamp(26px, 4.5vw, 52px) 0; }
+
+.hero-grid { display: grid; gap: clamp(28px, 4vw, 52px); }
+
+.crumbs {
+  font-size: 14px; font-weight: 500; color: var(--muted);
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+}
+.crumbs a { display: inline-flex; align-items: center; min-height: 24px;
+  text-decoration: none; border-bottom: 1px solid transparent; }
+.crumbs a:hover { border-bottom-color: var(--line-2); }
+.crumbs .sep { color: var(--muted); }
+
+.eyebrow {
+  margin: 22px 0 10px;
+  font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--accent);
+}
+
+h1.species {
+  margin: 0;
+  font-size: clamp(2.4rem, 7vw, 4.6rem);
+  font-weight: 800; letter-spacing: -0.04em; line-height: 0.95;
+  font-style: italic;
+}
+
+.lede {
+  margin: 14px 0 0;
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  font-weight: 500; letter-spacing: -0.01em; color: var(--ink-2);
+}
+.lede .authority {
+  display: block; margin-top: 6px;
+  font-size: 14px; font-weight: 400; color: var(--muted); letter-spacing: 0;
+}
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+
+.chip {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 7px 14px; border: 1px solid var(--line-2); border-radius: 999px;
+  font-size: 14px; font-weight: 550; text-decoration: none; white-space: nowrap;
+}
+.chip .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+
+.chip.status { color: var(--en); background: var(--en-soft); border-color: var(--en-line); }
+
+/* silhouette plate */
+.plate {
+  background: var(--sand); border-radius: var(--radius);
+  padding: clamp(18px, 3.4vw, 34px);
+  display: grid; gap: 12px; justify-items: center; align-content: center;
+}
+.plate-art {
+  width: 100%; aspect-ratio: 544 / 304; background: var(--ink);
+  -webkit-mask: url(img/panthera-tigris.svg) center / contain no-repeat;
+          mask: url(img/panthera-tigris.svg) center / contain no-repeat;
+}
+.plate-cap {
+  margin: 0; font-size: 12px; color: var(--muted); text-align: center; line-height: 1.5;
+}
+
+/* ---------- stat band ---------- */
+
+.stats { background: var(--sand); margin-top: clamp(34px, 5vw, 60px); }
+
+.stats-in {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  padding-block: clamp(20px, 3vw, 30px); gap: 16px;
+}
+.stat + .stat { border-left: 1px solid var(--line-2); padding-left: clamp(12px, 3vw, 28px); }
+.stat .n {
+  display: block;
+  font-size: clamp(1.9rem, 4.4vw, 2.7rem); font-weight: 800;
+  letter-spacing: -0.04em; line-height: 1;
+}
+.stat .k {
+  display: block; margin-top: 8px;
+  font-size: 12px; font-weight: 650; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ---------- body ---------- */
+
+.body-grid {
+  display: grid; gap: clamp(34px, 5vw, 60px);
+  padding-block: clamp(36px, 5vw, 64px);
+}
+
+.sec + .sec { margin-top: clamp(34px, 4vw, 50px); }
+
+.sec-h {
+  display: flex; align-items: baseline; gap: 12px;
+  margin: 0 0 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line);
+}
+.sec-h h2 {
+  margin: 0; font-size: 20px; font-weight: 750; letter-spacing: -0.015em;
+}
+.sec-h .count { margin-left: auto; font-size: 14px; font-weight: 600; color: var(--muted); }
+
+.prose { margin: 0; color: var(--ink-2); max-width: 62ch; }
+.prose + .prose { margin-top: 14px; }
+
+.note { margin: 14px 0 0; font-size: 14px; line-height: 1.6; color: var(--muted); max-width: 62ch; }
+
+/* subspecies */
+.subs { list-style: none; margin: 0; padding: 0; }
+
+.sub {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: baseline; gap: 4px 14px;
+  padding: 13px 0; border-bottom: 1px solid var(--line);
+}
+.sub:first-child { border-top: 1px solid var(--line); }
+.sub-name { font-size: 16px; font-style: italic; font-weight: 550; letter-spacing: -0.005em; }
+.sub-author { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.sub-flag {
+  font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--accent);
+}
+.sub-syn { grid-column: 1 / -1; }
+.sub-syn > summary {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 32px; padding: 4px 0;
+  font-size: 14px; font-weight: 550; color: var(--muted);
+  cursor: pointer; list-style: none;
+}
+.sub-syn > summary::-webkit-details-marker { display: none; }
+.sub-syn > summary::before { content: "+"; font-weight: 700; }
+.sub-syn[open] > summary::before { content: "–"; }
+.sub-syn:not([open]) > ul { display: none; }
+.sub-syn ul {
+  margin: 2px 0 10px; padding: 0; list-style: none;
+  display: grid; gap: 4px;
+}
+.sub-syn li { font-size: 14px; color: var(--muted); overflow-wrap: anywhere; }
+.sub-syn li i { color: var(--ink-2); }
+
+/* sidebar */
+.side { display: grid; gap: 22px; align-content: start; }
+
+.card {
+  border: 1px solid var(--line); border-radius: var(--radius); padding: 20px;
+  background: var(--paper);
+}
+.card h2 {
+  margin: 0 0 14px; font-size: 12px; font-weight: 700;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted);
+}
+
+.facts { margin: 0; display: grid; gap: 12px; }
+.facts div { display: grid; gap: 2px; }
+.facts dt { font-size: 12px; font-weight: 650; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.facts dd { margin: 0; font-size: 16px; font-weight: 500; }
+.facts dd a { display: inline-flex; align-items: center; min-height: 24px;
+  text-decoration: none; border-bottom: 1px solid var(--line-2); }
+.facts dd a:hover { border-bottom-color: var(--accent); color: var(--accent); }
+.facts .sci { font-style: italic; }
+
+.pills { display: flex; flex-wrap: wrap; gap: 7px; }
+.pills-wide { gap: 8px; }
+.pills-wide .pill { min-height: 36px; padding: 6px 14px; font-size: 14px; }
+.pill {
+  display: inline-flex; align-items: center; min-height: 32px;
+  padding: 5px 12px; border-radius: 8px; background: var(--sand);
+  font-size: 14px; font-weight: 500; text-decoration: none;
+}
+.pill:hover { background: var(--accent-soft); color: var(--accent-2); }
+
+.links { display: grid; gap: 10px; }
+.links a {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  font-size: 16px; font-weight: 550; text-decoration: none;
+  padding: 10px 0; border-bottom: 1px solid var(--line);
+}
+.links a:last-child { border-bottom: 0; }
+.links a span { color: var(--muted); font-weight: 400; }
+.links a:hover { color: var(--accent); }
+
+/* pager */
+.pager {
+  display: grid; gap: 14px; grid-template-columns: 1fr 1fr;
+  padding-block: clamp(24px, 4vw, 44px);
+  border-top: 1px solid var(--line);
+}
+.pager a {
+  display: grid; gap: 4px; padding: 18px 20px; text-decoration: none;
+  border: 1px solid var(--line); border-radius: var(--radius);
+}
+.pager a:hover { border-color: var(--accent); }
+.pager .k { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.pager .v { font-size: 20px; font-style: italic; font-weight: 600; }
+.pager a.next { text-align: right; }
+.pager a.empty { visibility: hidden; }
+
+/* footer */
+.colophon { background: var(--sand); margin-top: clamp(30px, 5vw, 60px); }
+.colophon-in {
+  display: grid; gap: 18px; padding-block: clamp(28px, 4vw, 44px);
+  font-size: 14px; line-height: 1.7; color: var(--muted);
+}
+.colophon b { color: var(--ink-2); font-weight: 650; }
+.colophon p { max-width: 68ch; margin: 0; }
+
+/* ---------- responsive ---------- */
+
+@media (min-width: 880px) {
+  .hero-grid { grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr); align-items: center; }
+}
+
+@media (min-width: 1040px) {
+  .body-grid { grid-template-columns: minmax(0, 1fr) 330px; }
+  .side { position: sticky; top: 24px; }
+}
+
+@media (max-width: 640px) {
+  .masthead-in { gap: 16px; min-height: 60px; }
+  .mast-nav { gap: 16px; }
+  .mast-nav a { font-size: 14px; }
+  .stats-in { gap: 10px; }
+  .sub { grid-template-columns: minmax(0, 1fr) auto; }
+  .sub-flag { grid-column: 1 / -1; }
+  .pager { grid-template-columns: 1fr; }
+  .pager a.next { text-align: left; }
+  .pager a.empty { display: none; }
+}

@@ -1,0 +1,14562 @@
+{
+"Abditomys latidens": {
+"alt": [],
+"n": "密鼠",
+"src": "wiki"
+},
+"Acerodon jubatus": {
+"alt": [],
+"n": "鬃毛利齿狐蝠",
+"src": "wiki"
+},
+"Acinonyx jubatus": {
+"alt": [],
+"n": "猎豹",
+"src": "wiki"
+},
+"Acomys cahirinus": {
+"alt": [
+[
+"非洲刺毛鼠",
+"inat"
+]
+],
+"n": "开罗刺鼠",
+"src": "wiki"
+},
+"Acomys russatus": {
+"alt": [],
+"n": "金刺鼠",
+"src": "wiki"
+},
+"Acrobates frontalis": {
+"alt": [],
+"n": "树顶袋貂",
+"src": "wiki"
+},
+"Acrobates pygmaeus": {
+"alt": [
+[
+"树袋貂",
+"inat"
+]
+],
+"n": "树顶袋貂",
+"src": "wiki"
+},
+"Addax nasomaculatus": {
+"alt": [],
+"n": "旋角羚",
+"src": "wiki"
+},
+"Aepyceros melampus": {
+"alt": [],
+"n": "高角羚",
+"src": "wiki"
+},
+"Aeretes melanopterus": {
+"alt": [],
+"n": "沟牙鼯鼠",
+"src": "wiki"
+},
+"Aeromys tephromelas": {
+"alt": [],
+"n": "黑飞鼠",
+"src": "wiki"
+},
+"Aeromys thomasi": {
+"alt": [],
+"n": "托氏飞鼠",
+"src": "inat"
+},
+"Aethalodelphis obliquidens": {
+"alt": [
+[
+"太平洋短吻海豚",
+"inat"
+]
+],
+"n": "太平洋斑纹海豚",
+"src": "wiki"
+},
+"Aethalodelphis obscurus": {
+"alt": [],
+"n": "暗色斑纹海豚",
+"src": "inat"
+},
+"Aethalops alecto": {
+"alt": [],
+"n": "菲果蝠",
+"src": "wiki"
+},
+"Ailuropoda melanoleuca": {
+"alt": [],
+"n": "大熊猫",
+"src": "col"
+},
+"Ailurops ursinus": {
+"alt": [
+[
+"苏拉威西熊袋貂",
+"inat"
+]
+],
+"n": "苏岛袋猫",
+"src": "wiki"
+},
+"Ailurus fulgens": {
+"alt": [
+[
+"小熊猫",
+"inat"
+]
+],
+"n": "喜马拉雅小熊猫",
+"src": "col"
+},
+"Ailurus styani": {
+"alt": [
+[
+"喜马拉雅小熊猫",
+"wiki"
+]
+],
+"n": "中华小熊猫",
+"src": "col"
+},
+"Alcelaphus buselaphus": {
+"alt": [],
+"n": "狷羚",
+"src": "wiki"
+},
+"Alces alces": {
+"alt": [],
+"n": "驼鹿",
+"src": "col"
+},
+"Alexandromys fortis": {
+"alt": [],
+"n": "东方田鼠",
+"src": "col"
+},
+"Alexandromys kikuchii": {
+"alt": [
+[
+"台湾高山田鼠",
+"wiki"
+]
+],
+"n": "台湾田鼠",
+"src": "col"
+},
+"Alexandromys limnophilus": {
+"alt": [],
+"n": "柴达木根田鼠",
+"src": "col"
+},
+"Alexandromys maximowiczii": {
+"alt": [],
+"n": "莫氏田鼠",
+"src": "col"
+},
+"Alexandromys mongolicus": {
+"alt": [],
+"n": "蒙古田鼠",
+"src": "col"
+},
+"Alexandromys oeconomus": {
+"alt": [],
+"n": "根田鼠",
+"src": "col"
+},
+"Alionoctula abramus": {
+"alt": [],
+"n": "东亚家蝠",
+"src": "wiki"
+},
+"Alionoctula ceylonica": {
+"alt": [],
+"n": "锡兰伏翼",
+"src": "wiki"
+},
+"Alionoctula collina": {
+"alt": [],
+"n": "山地家蝠",
+"src": "wiki"
+},
+"Alionoctula coromandra": {
+"alt": [],
+"n": "印度伏翼",
+"src": "wiki"
+},
+"Alionoctula javanica": {
+"alt": [],
+"n": "爪哇伏翼",
+"src": "wiki"
+},
+"Alionoctula paterculus": {
+"alt": [],
+"n": "棒茎伏翼",
+"src": "wiki"
+},
+"Alionoctula sturdeei": {
+"alt": [],
+"n": "斯氏伏翼",
+"src": "wiki"
+},
+"Alionoctula tenuis": {
+"alt": [
+[
+"小伏翼",
+"inat"
+]
+],
+"n": "侏伏翼",
+"src": "wiki"
+},
+"Alionycteris paucidentata": {
+"alt": [],
+"n": "番果蝠",
+"src": "wiki"
+},
+"Allactaga major": {
+"alt": [],
+"n": "大五趾跳鼠",
+"src": "col"
+},
+"Allactodipus bobrinskii": {
+"alt": [],
+"n": "沙漠跳鼠",
+"src": "wiki"
+},
+"Allenopithecus nigroviridis": {
+"alt": [],
+"n": "短肢猴",
+"src": "wiki"
+},
+"Allocebus trichotis": {
+"alt": [],
+"n": "毛耳鼠狐猴",
+"src": "wiki"
+},
+"Allochrocebus lhoesti": {
+"alt": [],
+"n": "尔氏长尾猴",
+"src": "inat"
+},
+"Allocricetulus curtatus": {
+"alt": [],
+"n": "无斑短尾仓鼠",
+"src": "col"
+},
+"Allocricetulus eversmanni": {
+"alt": [],
+"n": "短尾仓鼠",
+"src": "col"
+},
+"Alouatta belzebul": {
+"alt": [],
+"n": "黄臂吼猴",
+"src": "inat"
+},
+"Alouatta caraya": {
+"alt": [],
+"n": "黑吼猴",
+"src": "wiki"
+},
+"Alouatta discolor": {
+"alt": [],
+"n": "异色吼猴",
+"src": "inat"
+},
+"Alouatta guariba": {
+"alt": [],
+"n": "棕吼猴",
+"src": "inat"
+},
+"Alouatta macconnelli": {
+"alt": [],
+"n": "‌圭亚那吼猴",
+"src": "inat"
+},
+"Alouatta palliata": {
+"alt": [],
+"n": "鬃毛吼猴",
+"src": "wiki"
+},
+"Alouatta pigra": {
+"alt": [],
+"n": "懒吼猴",
+"src": "wiki"
+},
+"Alouatta sara": {
+"alt": [],
+"n": "帚吼猴",
+"src": "inat"
+},
+"Alouatta seniculus": {
+"alt": [],
+"n": "红吼猴",
+"src": "wiki"
+},
+"Alpiscaptulus medogensis": {
+"alt": [],
+"n": "墨脱鼹",
+"src": "col"
+},
+"Alticola albicauda": {
+"alt": [],
+"n": "白尾高山䶄",
+"src": "wiki"
+},
+"Alticola argentatus": {
+"alt": [],
+"n": "银色高山䶄",
+"src": "col"
+},
+"Alticola barakshin": {
+"alt": [],
+"n": "戈壁阿尔泰高山䶄",
+"src": "col"
+},
+"Alticola macrotis": {
+"alt": [],
+"n": "大耳高山䶄",
+"src": "col"
+},
+"Alticola roylei": {
+"alt": [],
+"n": "高山䶄",
+"src": "wiki"
+},
+"Alticola semicanus": {
+"alt": [],
+"n": "蒙古高山䶄",
+"src": "col"
+},
+"Alticola stoliczkanus": {
+"alt": [],
+"n": "斯氏高山䶄",
+"src": "col"
+},
+"Alticola strelzovi": {
+"alt": [],
+"n": "扁颅高山䶄",
+"src": "inat"
+},
+"Ammodillus imbellis": {
+"alt": [],
+"n": "鳞掌沙鼠",
+"src": "wiki"
+},
+"Ammodorcas clarkei": {
+"alt": [],
+"n": "沙羚",
+"src": "wiki"
+},
+"Ammospermophilus harrisii": {
+"alt": [],
+"n": "哈氏羚松鼠",
+"src": "inat"
+},
+"Ammospermophilus leucurus": {
+"alt": [],
+"n": "白尾羚松鼠",
+"src": "inat"
+},
+"Ammospermophilus nelsoni": {
+"alt": [],
+"n": "尼氏羚松鼠",
+"src": "inat"
+},
+"Ammotragus lervia": {
+"alt": [
+[
+"蛮羊",
+"inat"
+]
+],
+"n": "髯羊",
+"src": "wiki"
+},
+"Anathana ellioti": {
+"alt": [],
+"n": "南印树鼩",
+"src": "wiki"
+},
+"Andinocervus rufinus": {
+"alt": [],
+"n": "小红短角鹿",
+"src": "inat"
+},
+"Anomalurus beecrofti": {
+"alt": [],
+"n": "西非鳞尾松鼠",
+"src": "wiki"
+},
+"Anomalurus derbianus": {
+"alt": [],
+"n": "鳞尾松鼠",
+"src": "wiki"
+},
+"Anomalurus pelii": {
+"alt": [],
+"n": "佩氏鳞尾松鼠",
+"src": "wiki"
+},
+"Anourosorex assamensis": {
+"alt": [],
+"n": "阿萨姆短尾鼩",
+"src": "col"
+},
+"Anourosorex schmidi": {
+"alt": [],
+"n": "大短尾鼩",
+"src": "col"
+},
+"Anourosorex squamipes": {
+"alt": [
+[
+"短尾鼩",
+"wiki"
+],
+[
+"微尾鼩",
+"inat"
+]
+],
+"n": "四川短尾鼩",
+"src": "col"
+},
+"Anourosorex yamashinai": {
+"alt": [],
+"n": "台湾短尾鼩",
+"src": "col"
+},
+"Antechinus flavipes": {
+"alt": [],
+"n": "黄袋鼩",
+"src": "inat"
+},
+"Anteliomys chinensis": {
+"alt": [],
+"n": "中华绒鼠",
+"src": "inat"
+},
+"Anteliomys custos": {
+"alt": [],
+"n": "西南绒鼠",
+"src": "inat"
+},
+"Anteliomys olitor": {
+"alt": [],
+"n": "昭通绒鼠",
+"src": "inat"
+},
+"Anteliomys proditor": {
+"alt": [],
+"n": "玉龙绒鼠",
+"src": "inat"
+},
+"Anteliomys wardi": {
+"alt": [],
+"n": "德钦绒鼠",
+"src": "inat"
+},
+"Antidorcas marsupialis": {
+"alt": [],
+"n": "跳羚",
+"src": "wiki"
+},
+"Antilocapra americana": {
+"alt": [],
+"n": "叉角羚",
+"src": "wiki"
+},
+"Antilope cervicapra": {
+"alt": [
+[
+"印度羚",
+"inat"
+]
+],
+"n": "印度黑羚",
+"src": "wiki"
+},
+"Antrozous pallidus": {
+"alt": [],
+"n": "淡色穴生蝠",
+"src": "inat"
+},
+"Aotus azarae": {
+"alt": [],
+"n": "阿氏夜猴",
+"src": "wiki"
+},
+"Aotus brumbacki": {
+"alt": [],
+"n": "布氏夜猴",
+"src": "inat"
+},
+"Aotus griseimembra": {
+"alt": [],
+"n": "灰手夜猴",
+"src": "inat"
+},
+"Aotus lemurinus": {
+"alt": [],
+"n": "鬼夜猴",
+"src": "wiki"
+},
+"Aotus miconax": {
+"alt": [],
+"n": "小夜猴",
+"src": "inat"
+},
+"Aotus nancymai": {
+"alt": [],
+"n": "秘鲁夜猴",
+"src": "inat"
+},
+"Aotus nigriceps": {
+"alt": [],
+"n": "黑夜猴",
+"src": "inat"
+},
+"Aotus trivirgatus": {
+"alt": [],
+"n": "夜猴",
+"src": "inat"
+},
+"Aotus vociferans": {
+"alt": [],
+"n": "巴西夜猴",
+"src": "inat"
+},
+"Aotus zonalis": {
+"alt": [],
+"n": "巴拿马夜猴",
+"src": "inat"
+},
+"Aplodontia rufa": {
+"alt": [],
+"n": "山河狸",
+"src": "wiki"
+},
+"Apodemus agrarius": {
+"alt": [],
+"n": "黑线姬鼠",
+"src": "col"
+},
+"Apodemus chevrieri": {
+"alt": [],
+"n": "高山姬鼠",
+"src": "col"
+},
+"Apodemus draco": {
+"alt": [],
+"n": "中华姬鼠",
+"src": "col"
+},
+"Apodemus flavicollis": {
+"alt": [],
+"n": "黄喉姬鼠",
+"src": "wiki"
+},
+"Apodemus ilex": {
+"alt": [],
+"n": "澜沧江姬鼠",
+"src": "col"
+},
+"Apodemus latronum": {
+"alt": [],
+"n": "大耳姬鼠",
+"src": "col"
+},
+"Apodemus nigrus": {
+"alt": [],
+"n": "小黑姬鼠",
+"src": "col"
+},
+"Apodemus pallipes": {
+"alt": [],
+"n": "喜马拉雅姬鼠",
+"src": "col"
+},
+"Apodemus peninsulae": {
+"alt": [],
+"n": "大林姬鼠",
+"src": "col"
+},
+"Apodemus semotus": {
+"alt": [
+[
+"台湾森鼠",
+"wiki"
+]
+],
+"n": "台湾姬鼠",
+"src": "col"
+},
+"Apodemus speciosus": {
+"alt": [],
+"n": "日本大林姬鼠",
+"src": "inat"
+},
+"Apodemus sylvaticus": {
+"alt": [
+[
+"林姬鼠",
+"inat"
+]
+],
+"n": "小林姬鼠",
+"src": "wiki"
+},
+"Apodemus uralensis": {
+"alt": [],
+"n": "乌拉尔姬鼠",
+"src": "col"
+},
+"Aproteles bulmerae": {
+"alt": [],
+"n": "豕果蝠",
+"src": "wiki"
+},
+"Arabitragus jayakari": {
+"alt": [],
+"n": "阿拉伯塔尔羊",
+"src": "inat"
+},
+"Arctictis binturong": {
+"alt": [],
+"n": "熊狸",
+"src": "col"
+},
+"Arctocebus aureus": {
+"alt": [],
+"n": "小金熊猴",
+"src": "inat"
+},
+"Arctocebus calabarensis": {
+"alt": [],
+"n": "金熊猴",
+"src": "wiki"
+},
+"Arctocephalus australis": {
+"alt": [
+[
+"南美海狗",
+"inat"
+]
+],
+"n": "南美毛皮海狮",
+"src": "wiki"
+},
+"Arctocephalus forsteri": {
+"alt": [
+[
+"新西兰海狗",
+"inat"
+]
+],
+"n": "新澳毛皮海狮",
+"src": "wiki"
+},
+"Arctocephalus galapagoensis": {
+"alt": [
+[
+"加拉帕戈斯海狗",
+"inat"
+]
+],
+"n": "赤道毛皮海狮",
+"src": "wiki"
+},
+"Arctocephalus gazella": {
+"alt": [
+[
+"南极海狗",
+"inat"
+]
+],
+"n": "南极毛皮海狮",
+"src": "wiki"
+},
+"Arctocephalus philippii": {
+"alt": [
+[
+"智利海狗",
+"inat"
+]
+],
+"n": "智利毛皮海狮",
+"src": "wiki"
+},
+"Arctocephalus pusillus": {
+"alt": [
+[
+"非澳海狗",
+"inat"
+]
+],
+"n": "南非海狗",
+"src": "wiki"
+},
+"Arctocephalus townsendi": {
+"alt": [],
+"n": "北美毛皮海狮",
+"src": "wiki"
+},
+"Arctocephalus tropicalis": {
+"alt": [
+[
+"亚南极海狗",
+"inat"
+]
+],
+"n": "幅北毛皮海狮",
+"src": "wiki"
+},
+"Arctogalidia trivirgata": {
+"alt": [
+[
+"小齿椰子猫",
+"inat"
+]
+],
+"n": "小齿狸",
+"src": "col"
+},
+"Arctonyx albogularis": {
+"alt": [],
+"n": "北部猪獾",
+"src": "inat"
+},
+"Arctonyx collaris": {
+"alt": [],
+"n": "猪獾",
+"src": "col"
+},
+"Arctonyx hoevenii": {
+"alt": [],
+"n": "苏门答腊猪獾",
+"src": "inat"
+},
+"Arielulus aureocollaris": {
+"alt": [],
+"n": "环颈蝠",
+"src": "wiki"
+},
+"Arielulus circumdatus": {
+"alt": [],
+"n": "大黑伏翼",
+"src": "wiki"
+},
+"Arvicanthis blicki": {
+"alt": [],
+"n": "布氏垄鼠",
+"src": "inat"
+},
+"Arvicola amphibius": {
+"alt": [],
+"n": "水䶄",
+"src": "col"
+},
+"Arvicola persicus": {
+"alt": [],
+"n": "水䶄",
+"src": "wiki"
+},
+"Aselliscus stoliczkanus": {
+"alt": [
+[
+"三叶蹄蝠",
+"wiki"
+]
+],
+"n": "三叶小蹄蝠",
+"src": "col"
+},
+"Atelerix albiventris": {
+"alt": [],
+"n": "四趾刺猬",
+"src": "inat"
+},
+"Atelerix algirus": {
+"alt": [],
+"n": "北非刺猬",
+"src": "inat"
+},
+"Atelerix frontalis": {
+"alt": [],
+"n": "南非刺猬",
+"src": "inat"
+},
+"Atelerix sclateri": {
+"alt": [],
+"n": "索马里刺猬",
+"src": "inat"
+},
+"Ateles belzebuth": {
+"alt": [],
+"n": "长毛蛛猴",
+"src": "inat"
+},
+"Ateles chamek": {
+"alt": [],
+"n": "倭蛛猴",
+"src": "inat"
+},
+"Ateles fusciceps": {
+"alt": [],
+"n": "棕头蜘蛛猴",
+"src": "wiki"
+},
+"Ateles geoffroyi": {
+"alt": [],
+"n": "黑掌蜘蛛猴",
+"src": "wiki"
+},
+"Ateles hybridus": {
+"alt": [],
+"n": "棕蜘蛛猴",
+"src": "inat"
+},
+"Ateles marginatus": {
+"alt": [],
+"n": "亚马逊蜘蛛猴",
+"src": "inat"
+},
+"Ateles paniscus": {
+"alt": [
+[
+"红脸蜘蛛猴",
+"inat"
+]
+],
+"n": "黑蜘蛛猴",
+"src": "wiki"
+},
+"Atelocynus microtis": {
+"alt": [],
+"n": "小耳犬",
+"src": "wiki"
+},
+"Atherurus africanus": {
+"alt": [],
+"n": "非洲帚尾豪猪",
+"src": "inat"
+},
+"Atherurus macrourus": {
+"alt": [],
+"n": "帚尾豪猪",
+"src": "col"
+},
+"Atilax paludinosus": {
+"alt": [],
+"n": "沼泽獴",
+"src": "wiki"
+},
+"Atlantoxerus getulus": {
+"alt": [],
+"n": "旱地松鼠",
+"src": "inat"
+},
+"Austronomus kuboriensis": {
+"alt": [],
+"n": "新几内亚犬吻蝠",
+"src": "wiki"
+},
+"Avahi betsileo": {
+"alt": [],
+"n": "马南扎里河毛狐猴",
+"src": "inat"
+},
+"Avahi cleesei": {
+"alt": [],
+"n": "克里斯毛狐猴",
+"src": "inat"
+},
+"Avahi laniger": {
+"alt": [],
+"n": "东部毛狐猴",
+"src": "wiki"
+},
+"Avahi occidentalis": {
+"alt": [],
+"n": "西部毛狐猴",
+"src": "wiki"
+},
+"Avahi peyrierasi": {
+"alt": [],
+"n": "佩里埃毛狐猴",
+"src": "inat"
+},
+"Avahi ramanantsoavani": {
+"alt": [],
+"n": "拉曼毛狐猴",
+"src": "inat"
+},
+"Avahi unicolor": {
+"alt": [],
+"n": "桑河毛狐猴",
+"src": "inat"
+},
+"Axis axis": {
+"alt": [
+[
+"白斑鹿",
+"inat"
+]
+],
+"n": "花鹿",
+"src": "wiki"
+},
+"Axis calamianensis": {
+"alt": [],
+"n": "喀拉米豚鹿",
+"src": "wiki"
+},
+"Axis kuhlii": {
+"alt": [],
+"n": "巴岛花鹿",
+"src": "wiki"
+},
+"Axis porcinus": {
+"alt": [],
+"n": "豚鹿",
+"src": "wiki"
+},
+"Babyrousa babyrussa": {
+"alt": [
+[
+"毛鹿豚",
+"inat"
+]
+],
+"n": "马鲁古鹿豚",
+"src": "wiki"
+},
+"Babyrousa celebensis": {
+"alt": [
+[
+"苏拉威西鹿豚",
+"inat"
+]
+],
+"n": "西里伯斯鹿豚",
+"src": "wiki"
+},
+"Babyrousa togeanensis": {
+"alt": [
+[
+"托吉安鹿猪",
+"inat"
+]
+],
+"n": "托吉安鹿豚",
+"src": "wiki"
+},
+"Balaena mysticetus": {
+"alt": [],
+"n": "弓头鲸",
+"src": "wiki"
+},
+"Balaenoptera acutorostrata": {
+"alt": [
+[
+"普通小须鲸",
+"wiki"
+],
+[
+"小鳁鲸",
+"inat"
+]
+],
+"n": "小须鲸",
+"src": "col"
+},
+"Balaenoptera bonaerensis": {
+"alt": [],
+"n": "南极小须鲸",
+"src": "wiki"
+},
+"Balaenoptera borealis": {
+"alt": [],
+"n": "塞鲸",
+"src": "wiki"
+},
+"Balaenoptera brydei": {
+"alt": [],
+"n": "布氏鲸",
+"src": "wiki"
+},
+"Balaenoptera edeni": {
+"alt": [
+[
+"小布氏鲸",
+"inat"
+]
+],
+"n": "布氏鲸",
+"src": "col"
+},
+"Balaenoptera musculus": {
+"alt": [],
+"n": "蓝鲸",
+"src": "col"
+},
+"Balaenoptera omurai": {
+"alt": [
+[
+"角岛鲸",
+"inat"
+]
+],
+"n": "大村鲸",
+"src": "col"
+},
+"Balaenoptera physalus": {
+"alt": [],
+"n": "长须鲸",
+"src": "col"
+},
+"Balaenoptera ricei": {
+"alt": [],
+"n": "赖氏鲸",
+"src": "wiki"
+},
+"Balionycteris maculata": {
+"alt": [],
+"n": "斑翅果蝠",
+"src": "wiki"
+},
+"Bandicota bengalensis": {
+"alt": [],
+"n": "小板齿鼠",
+"src": "wiki"
+},
+"Bandicota indica": {
+"alt": [
+[
+"大板齿鼠",
+"inat"
+]
+],
+"n": "板齿鼠",
+"src": "col"
+},
+"Barbastella beijingensis": {
+"alt": [],
+"n": "北京宽耳蝠",
+"src": "col"
+},
+"Barbastella caspica": {
+"alt": [],
+"n": "东方宽耳蝠",
+"src": "wiki"
+},
+"Barbastella darjelingensis": {
+"alt": [],
+"n": "东方宽耳蝠",
+"src": "col"
+},
+"Barbastella leucomelas": {
+"alt": [
+[
+"亚洲宽耳蝠",
+"inat"
+]
+],
+"n": "宽耳蝠",
+"src": "wiki"
+},
+"Bassaricyon alleni": {
+"alt": [],
+"n": "秘鲁犬浣熊",
+"src": "inat"
+},
+"Bassaricyon gabbii": {
+"alt": [],
+"n": "加氏犬浣熊",
+"src": "wiki"
+},
+"Bassaricyon medius": {
+"alt": [],
+"n": "西部低地犬浣熊",
+"src": "inat"
+},
+"Bassaricyon neblina": {
+"alt": [],
+"n": "小型犬浣熊",
+"src": "wiki"
+},
+"Bassariscus astutus": {
+"alt": [],
+"n": "蓬尾浣熊",
+"src": "wiki"
+},
+"Bassariscus sumichrasti": {
+"alt": [],
+"n": "中美蓬尾浣熊",
+"src": "wiki"
+},
+"Bdeogale crassicauda": {
+"alt": [],
+"n": "毛尾臭獴",
+"src": "inat"
+},
+"Bdeogale jacksoni": {
+"alt": [],
+"n": "杰氏臭獴",
+"src": "inat"
+},
+"Bdeogale nigripes": {
+"alt": [],
+"n": "黑腿臭獴",
+"src": "inat"
+},
+"Bdeogale omnivora": {
+"alt": [],
+"n": "肯尼亚毛尾臭獴",
+"src": "inat"
+},
+"Beatragus hunteri": {
+"alt": [],
+"n": "亨氏牛羚",
+"src": "wiki"
+},
+"Belomys pearsonii": {
+"alt": [
+[
+"毛足飞鼠",
+"wiki"
+]
+],
+"n": "毛耳飞鼠",
+"src": "col"
+},
+"Berardius arnuxii": {
+"alt": [
+[
+"阿氏喙鲸",
+"inat"
+]
+],
+"n": "阿氏贝喙鲸",
+"src": "wiki"
+},
+"Berardius bairdii": {
+"alt": [],
+"n": "贝氏喙鲸",
+"src": "wiki"
+},
+"Berardius minimus": {
+"alt": [],
+"n": "小贝喙鲸",
+"src": "inat"
+},
+"Berylmys berdmorei": {
+"alt": [],
+"n": "大泡灰鼠",
+"src": "col"
+},
+"Berylmys bowersii": {
+"alt": [],
+"n": "青毛巨鼠",
+"src": "inat"
+},
+"Berylmys latouchei": {
+"alt": [],
+"n": "拉氏巨鼠",
+"src": "col"
+},
+"Berylmys manipulus": {
+"alt": [],
+"n": "小泡灰鼠",
+"src": "col"
+},
+"Bettongia gaimardi": {
+"alt": [],
+"n": "盖氏袋鼠",
+"src": "wiki"
+},
+"Biswamoyopterus biswasi": {
+"alt": [
+[
+"比氏鼯鼠",
+"inat"
+]
+],
+"n": "印度比氏鼯鼠",
+"src": "wiki"
+},
+"Biswamoyopterus gaoligongensis": {
+"alt": [],
+"n": "高黎贡比氏鼯鼠",
+"src": "col"
+},
+"Biswamoyopterus laoensis": {
+"alt": [],
+"n": "老挝比氏鼯鼠",
+"src": "wiki"
+},
+"Blarina brevicauda": {
+"alt": [],
+"n": "北美短尾鼩鼱",
+"src": "inat"
+},
+"Blarina carolinensis": {
+"alt": [],
+"n": "南短尾鼩鼱",
+"src": "inat"
+},
+"Blarinella quadraticauda": {
+"alt": [],
+"n": "川鼩",
+"src": "col"
+},
+"Blarinella wardi": {
+"alt": [
+[
+"滇缅短尾鼩",
+"wiki"
+],
+[
+"云南川鼩",
+"inat"
+]
+],
+"n": "狭颅黑齿鼩鼱",
+"src": "col"
+},
+"Blastocerus dichotomus": {
+"alt": [],
+"n": "沼泽鹿",
+"src": "wiki"
+},
+"Boneia bidens": {
+"alt": [],
+"n": "宽颚狐蝠",
+"src": "wiki"
+},
+"Boromys offella": {
+"alt": [],
+"n": "奥连特穴鼠",
+"src": "wiki"
+},
+"Boromys torrei": {
+"alt": [],
+"n": "马坦萨斯穴鼠",
+"src": "wiki"
+},
+"Bos bison": {
+"alt": [],
+"n": "美洲野牛",
+"src": "wiki"
+},
+"Bos bonasus": {
+"alt": [],
+"n": "欧洲野牛",
+"src": "wiki"
+},
+"Bos frontalis": {
+"alt": [],
+"n": "大额牛",
+"src": "wiki"
+},
+"Bos gaurus": {
+"alt": [],
+"n": "印度野牛",
+"src": "col"
+},
+"Bos grunniens": {
+"alt": [
+[
+"家牦牛",
+"inat"
+]
+],
+"n": "牦牛",
+"src": "wiki"
+},
+"Bos javanicus": {
+"alt": [],
+"n": "爪哇野牛",
+"src": "wiki"
+},
+"Bos mutus": {
+"alt": [],
+"n": "野牦牛",
+"src": "col"
+},
+"Bos primigenius": {
+"alt": [],
+"n": "原牛",
+"src": "wiki"
+},
+"Bos sauveli": {
+"alt": [],
+"n": "林牛",
+"src": "wiki"
+},
+"Bos taurus": {
+"alt": [],
+"n": "家牛",
+"src": "wiki"
+},
+"Boselaphus tragocamelus": {
+"alt": [],
+"n": "蓝牛羚",
+"src": "wiki"
+},
+"Brachiones przewalskii": {
+"alt": [
+[
+"普氏沙鼠",
+"wiki"
+]
+],
+"n": "短耳沙鼠",
+"src": "col"
+},
+"Brachyteles arachnoides": {
+"alt": [
+[
+"绒毛蜘蛛猴",
+"inat"
+]
+],
+"n": "褐绒毛蛛猴",
+"src": "wiki"
+},
+"Brachyteles hypoxanthus": {
+"alt": [],
+"n": "北绒毛蛛猴",
+"src": "inat"
+},
+"Bradypus crinitus": {
+"alt": [],
+"n": "南鬃懒",
+"src": "inat"
+},
+"Bradypus pygmaeus": {
+"alt": [],
+"n": "侏三趾树懒",
+"src": "wiki"
+},
+"Bradypus torquatus": {
+"alt": [
+[
+"鬃三趾树懒",
+"inat"
+]
+],
+"n": "鬃毛三趾树懒",
+"src": "wiki"
+},
+"Bradypus tridactylus": {
+"alt": [
+[
+"三趾树懒",
+"inat"
+]
+],
+"n": "白喉三趾树懒",
+"src": "wiki"
+},
+"Bradypus variegatus": {
+"alt": [],
+"n": "褐喉树懒",
+"src": "wiki"
+},
+"Bramus lutescens": {
+"alt": [],
+"n": "土黄鼹形田鼠",
+"src": "wiki"
+},
+"Brotomys contractus": {
+"alt": [],
+"n": "多米尼加可食鼠",
+"src": "wiki"
+},
+"Brotomys voratus": {
+"alt": [],
+"n": "多米尼加可食鼠",
+"src": "wiki"
+},
+"Bubalus arnee": {
+"alt": [
+[
+"亚洲野水牛",
+"inat"
+]
+],
+"n": "河水牛",
+"src": "wiki"
+},
+"Bubalus bubalis": {
+"alt": [
+[
+"家水牛",
+"inat"
+]
+],
+"n": "水牛",
+"src": "wiki"
+},
+"Bubalus depressicornis": {
+"alt": [
+[
+"低地倭水牛",
+"inat"
+]
+],
+"n": "低地水牛",
+"src": "wiki"
+},
+"Bubalus mindorensis": {
+"alt": [],
+"n": "民都洛水牛",
+"src": "wiki"
+},
+"Bubalus quarlesi": {
+"alt": [
+[
+"山地水牛",
+"inat"
+]
+],
+"n": "倭水牛",
+"src": "wiki"
+},
+"Budorcas taxicolor": {
+"alt": [
+[
+"羚牛",
+"wiki"
+]
+],
+"n": "喜马拉雅扭角羚",
+"src": "col"
+},
+"Budorcas tibetana": {
+"alt": [
+[
+"藏羚牛",
+"inat"
+]
+],
+"n": "中华扭角羚",
+"src": "col"
+},
+"Bunolagus monticularis": {
+"alt": [],
+"n": "南非山兔",
+"src": "wiki"
+},
+"Burramys parvus": {
+"alt": [],
+"n": "侏袋貂",
+"src": "inat"
+},
+"Cabassous centralis": {
+"alt": [
+[
+"北方裸尾犰狳",
+"inat"
+]
+],
+"n": "五趾裸尾犰狳",
+"src": "wiki"
+},
+"Cabassous chacoensis": {
+"alt": [],
+"n": "查科裸尾犰狳",
+"src": "wiki"
+},
+"Cabassous squamicaudis": {
+"alt": [],
+"n": "护甲广绊犰狳",
+"src": "inat"
+},
+"Cabassous tatouay": {
+"alt": [
+[
+"大裸尾犰狳",
+"inat"
+]
+],
+"n": "阿根廷裸尾犰狳",
+"src": "wiki"
+},
+"Cabassous unicinctus": {
+"alt": [],
+"n": "南方裸尾犰狳",
+"src": "wiki"
+},
+"Cacajao ayresi": {
+"alt": [],
+"n": "阿拉萨秃猴",
+"src": "inat"
+},
+"Cacajao calvus": {
+"alt": [],
+"n": "白秃猴",
+"src": "wiki"
+},
+"Cacajao hosomi": {
+"alt": [],
+"n": "黑头秃猴",
+"src": "inat"
+},
+"Cacajao melanocephalus": {
+"alt": [],
+"n": "黑脸秃猴",
+"src": "inat"
+},
+"Cacajao ucayalii": {
+"alt": [],
+"n": "赤秃猴",
+"src": "inat"
+},
+"Callicebus barbarabrownae": {
+"alt": [],
+"n": "金发伶猴",
+"src": "inat"
+},
+"Callicebus melanochir": {
+"alt": [],
+"n": "巴亚纳伶猴",
+"src": "inat"
+},
+"Callicebus nigrifrons": {
+"alt": [],
+"n": "黑额伶猴",
+"src": "inat"
+},
+"Callicebus personatus": {
+"alt": [],
+"n": "花面伶猴",
+"src": "inat"
+},
+"Callimico goeldii": {
+"alt": [],
+"n": "节尾猴",
+"src": "wiki"
+},
+"Callithrix aurita": {
+"alt": [],
+"n": "白耳狨",
+"src": "wiki"
+},
+"Callithrix flaviceps": {
+"alt": [],
+"n": "黄冠狨",
+"src": "wiki"
+},
+"Callithrix geoffroyi": {
+"alt": [],
+"n": "杰氏狨",
+"src": "inat"
+},
+"Callithrix jacchus": {
+"alt": [],
+"n": "普通狨",
+"src": "wiki"
+},
+"Callithrix kuhlii": {
+"alt": [],
+"n": "库氏狨",
+"src": "inat"
+},
+"Callithrix penicillata": {
+"alt": [],
+"n": "黑羽狨",
+"src": "inat"
+},
+"Callorhinus ursinus": {
+"alt": [],
+"n": "北海狗",
+"src": "col"
+},
+"Callosciurus caniceps": {
+"alt": [],
+"n": "金背松鼠",
+"src": "wiki"
+},
+"Callosciurus erythraeus": {
+"alt": [],
+"n": "赤腹松鼠",
+"src": "col"
+},
+"Callosciurus finlaysonii": {
+"alt": [],
+"n": "白背松鼠",
+"src": "wiki"
+},
+"Callosciurus inornatus": {
+"alt": [
+[
+"印支松鼠",
+"inat"
+]
+],
+"n": "中南松鼠",
+"src": "col"
+},
+"Callosciurus notatus": {
+"alt": [],
+"n": "大蕉松鼠",
+"src": "wiki"
+},
+"Callosciurus phayrei": {
+"alt": [],
+"n": "黄足松鼠",
+"src": "col"
+},
+"Callosciurus prevostii": {
+"alt": [],
+"n": "普氏丽松鼠",
+"src": "inat"
+},
+"Callosciurus pygerythrus": {
+"alt": [],
+"n": "蓝腹松鼠",
+"src": "col"
+},
+"Callosciurus quinquestriatus": {
+"alt": [
+[
+"五纹松鼠",
+"wiki"
+]
+],
+"n": "纹腹松鼠",
+"src": "col"
+},
+"Callospermophilus lateralis": {
+"alt": [
+[
+"金背地松鼠",
+"inat"
+]
+],
+"n": "加利福尼亚金背黄鼠",
+"src": "wiki"
+},
+"Caloprymnus campestris": {
+"alt": [],
+"n": "荒漠袋鼠",
+"src": "wiki"
+},
+"Caluromys derbianus": {
+"alt": [],
+"n": "中美绵负鼠",
+"src": "inat"
+},
+"Caluromys lanatus": {
+"alt": [],
+"n": "丰毛负鼠",
+"src": "inat"
+},
+"Caluromys philander": {
+"alt": [],
+"n": "南美毛负鼠",
+"src": "inat"
+},
+"Caluromysiops irruptus": {
+"alt": [],
+"n": "黑肩负鼠",
+"src": "inat"
+},
+"Calyptophractus retusus": {
+"alt": [],
+"n": "圆头倭犰狳",
+"src": "wiki"
+},
+"Camelus bactrianus": {
+"alt": [
+[
+"双峰驼",
+"inat"
+]
+],
+"n": "双峰骆驼",
+"src": "wiki"
+},
+"Camelus dromedarius": {
+"alt": [
+[
+"单峰驼",
+"inat"
+]
+],
+"n": "单峰骆驼",
+"src": "wiki"
+},
+"Camelus ferus": {
+"alt": [
+[
+"野双峰驼",
+"wiki"
+],
+[
+"野骆驼",
+"inat"
+]
+],
+"n": "双峰驼",
+"src": "col"
+},
+"Canis aureus": {
+"alt": [],
+"n": "亚洲胡狼",
+"src": "wiki"
+},
+"Canis familiaris": {
+"alt": [
+[
+"狗",
+"inat"
+]
+],
+"n": "犬",
+"src": "wiki"
+},
+"Canis latrans": {
+"alt": [],
+"n": "郊狼",
+"src": "wiki"
+},
+"Canis lupaster": {
+"alt": [
+[
+"非洲金狼",
+"inat"
+]
+],
+"n": "非洲狼",
+"src": "wiki"
+},
+"Canis lupus": {
+"alt": [],
+"n": "狼",
+"src": "col"
+},
+"Canis lycaon": {
+"alt": [],
+"n": "东加拿大狼",
+"src": "wiki"
+},
+"Canis rufus": {
+"alt": [],
+"n": "红狼",
+"src": "wiki"
+},
+"Canis simensis": {
+"alt": [],
+"n": "埃塞俄比亚狼",
+"src": "wiki"
+},
+"Cannomys badius": {
+"alt": [],
+"n": "小竹鼠",
+"src": "col"
+},
+"Cansumys canus": {
+"alt": [],
+"n": "甘肃仓鼠",
+"src": "col"
+},
+"Caperea marginata": {
+"alt": [],
+"n": "小露脊鲸",
+"src": "wiki"
+},
+"Capra aegagrus": {
+"alt": [],
+"n": "野山羊",
+"src": "wiki"
+},
+"Capra caucasica": {
+"alt": [
+[
+"西高加索羱羊",
+"inat"
+]
+],
+"n": "高加索羱羊",
+"src": "wiki"
+},
+"Capra cylindricornis": {
+"alt": [],
+"n": "高加索山羊",
+"src": "inat"
+},
+"Capra falconeri": {
+"alt": [],
+"n": "捻角山羊",
+"src": "wiki"
+},
+"Capra hircus": {
+"alt": [
+[
+"山羊",
+"inat"
+]
+],
+"n": "家山羊",
+"src": "wiki"
+},
+"Capra ibex": {
+"alt": [
+[
+"阿尔卑斯羱羊",
+"inat"
+]
+],
+"n": "羱羊",
+"src": "wiki"
+},
+"Capra nubiana": {
+"alt": [],
+"n": "努比亚羱羊",
+"src": "wiki"
+},
+"Capra pyrenaica": {
+"alt": [],
+"n": "西班牙羱羊",
+"src": "wiki"
+},
+"Capra sibirica": {
+"alt": [
+[
+"西伯利亚羱羊",
+"wiki"
+]
+],
+"n": "北山羊",
+"src": "col"
+},
+"Capra walie": {
+"alt": [
+[
+"西敏羱羊",
+"inat"
+]
+],
+"n": "瓦利亚野山羊",
+"src": "wiki"
+},
+"Capreolus capreolus": {
+"alt": [],
+"n": "西方狍",
+"src": "wiki"
+},
+"Capreolus pygargus": {
+"alt": [
+[
+"东方狍",
+"wiki"
+]
+],
+"n": "狍",
+"src": "col"
+},
+"Capricornis crispus": {
+"alt": [],
+"n": "日本鬣羚",
+"src": "wiki"
+},
+"Capricornis rubidus": {
+"alt": [],
+"n": "红鬣羚",
+"src": "col"
+},
+"Capricornis sumatraensis": {
+"alt": [],
+"n": "鬣羚",
+"src": "wiki"
+},
+"Capricornis swinhoei": {
+"alt": [
+[
+"台湾长鬃山羊",
+"wiki"
+]
+],
+"n": "台湾鬣羚",
+"src": "col"
+},
+"Caprolagus hispidus": {
+"alt": [],
+"n": "粗毛兔",
+"src": "wiki"
+},
+"Capromys pilorides": {
+"alt": [],
+"n": "古巴硬毛鼠",
+"src": "wiki"
+},
+"Caracal auratus": {
+"alt": [],
+"n": "非洲金猫",
+"src": "wiki"
+},
+"Caracal caracal": {
+"alt": [],
+"n": "狞猫",
+"src": "wiki"
+},
+"Cardiocranius paradoxus": {
+"alt": [],
+"n": "五趾心颅跳鼠",
+"src": "col"
+},
+"Carlito syrichta": {
+"alt": [],
+"n": "眼镜猴",
+"src": "inat"
+},
+"Carpomys melanurus": {
+"alt": [],
+"n": "大侏儒云鼠",
+"src": "wiki"
+},
+"Carpomys phaeurus": {
+"alt": [],
+"n": "灰吕宋鼠",
+"src": "wiki"
+},
+"Carterodon sulcidens": {
+"alt": [],
+"n": "强齿棘鼠",
+"src": "wiki"
+},
+"Caryomys eva": {
+"alt": [],
+"n": "洮州绒䶄",
+"src": "col"
+},
+"Caryomys inez": {
+"alt": [
+[
+"岢岚绒䶄",
+"wiki"
+],
+[
+"苛岚绒鼠",
+"inat"
+]
+],
+"n": "苛岚绒䶄",
+"src": "col"
+},
+"Casinycteris argynnis": {
+"alt": [],
+"n": "短颚果蝠",
+"src": "wiki"
+},
+"Castor canadensis": {
+"alt": [
+[
+"北美河狸",
+"inat"
+]
+],
+"n": "美洲河狸",
+"src": "wiki"
+},
+"Castor fiber": {
+"alt": [
+[
+"欧亚河狸",
+"wiki"
+]
+],
+"n": "河狸",
+"src": "col"
+},
+"Catopuma badia": {
+"alt": [],
+"n": "婆罗洲金猫",
+"src": "wiki"
+},
+"Catopuma temminckii": {
+"alt": [
+[
+"亚洲金猫",
+"inat"
+]
+],
+"n": "金猫",
+"src": "col"
+},
+"Cavia aperea": {
+"alt": [],
+"n": "巴西豚鼠",
+"src": "inat"
+},
+"Cavia fulgida": {
+"alt": [],
+"n": "艳豚鼠",
+"src": "inat"
+},
+"Cavia intermedia": {
+"alt": [],
+"n": "圣卡塔琳娜豚鼠",
+"src": "wiki"
+},
+"Cavia porcellus": {
+"alt": [],
+"n": "豚鼠",
+"src": "wiki"
+},
+"Cebuella niveiventris": {
+"alt": [],
+"n": "东部倭狨",
+"src": "inat"
+},
+"Cebuella pygmaea": {
+"alt": [
+[
+"侏狨",
+"inat"
+]
+],
+"n": "倭狨",
+"src": "wiki"
+},
+"Cebus albifrons": {
+"alt": [],
+"n": "白额卷尾猴",
+"src": "inat"
+},
+"Cebus capucinus": {
+"alt": [],
+"n": "卷尾猴",
+"src": "wiki"
+},
+"Cebus kaapori": {
+"alt": [],
+"n": "卡波里卷尾猴",
+"src": "inat"
+},
+"Cebus olivaceus": {
+"alt": [],
+"n": "黑带卷尾猴",
+"src": "inat"
+},
+"Cephalopachus bancanus": {
+"alt": [],
+"n": "霍斯菲尔德眼镜猴",
+"src": "inat"
+},
+"Cephalophorus brookei": {
+"alt": [],
+"n": "布鲁克麂羚",
+"src": "inat"
+},
+"Cephalophorus callipygus": {
+"alt": [],
+"n": "青臀小羚羊",
+"src": "inat"
+},
+"Cephalophorus kivuensis": {
+"alt": [],
+"n": "基伍黑额麂羚",
+"src": "inat"
+},
+"Cephalophorus leucogaster": {
+"alt": [],
+"n": "白腹小羚羊",
+"src": "inat"
+},
+"Cephalophorus natalensis": {
+"alt": [],
+"n": "红小羚羊",
+"src": "inat"
+},
+"Cephalophorus niger": {
+"alt": [],
+"n": "黑小羚羊",
+"src": "inat"
+},
+"Cephalophorus nigrifrons": {
+"alt": [],
+"n": "黑脸小羚羊",
+"src": "inat"
+},
+"Cephalophorus ogilbyi": {
+"alt": [
+[
+"奥氏小羚羊",
+"inat"
+]
+],
+"n": "鄂氏麂羚",
+"src": "wiki"
+},
+"Cephalophorus rubidus": {
+"alt": [],
+"n": "红麂羚",
+"src": "inat"
+},
+"Cephalophorus rufilatus": {
+"alt": [],
+"n": "红腰霓羚",
+"src": "inat"
+},
+"Cephalophorus weynsi": {
+"alt": [],
+"n": "韦氏小羚羊",
+"src": "inat"
+},
+"Cephalophula zebra": {
+"alt": [],
+"n": "斑背小羚羊",
+"src": "wiki"
+},
+"Cephalophus dorsalis": {
+"alt": [],
+"n": "骝毛小羚羊",
+"src": "wiki"
+},
+"Cephalophus jentinki": {
+"alt": [
+[
+"詹氏小羚羊",
+"inat"
+]
+],
+"n": "珍氏遁羚",
+"src": "wiki"
+},
+"Cephalophus silvicultor": {
+"alt": [],
+"n": "黄背小羚羊",
+"src": "wiki"
+},
+"Cephalophus spadix": {
+"alt": [],
+"n": "坦桑麂羚",
+"src": "wiki"
+},
+"Cephalorhynchus australis": {
+"alt": [],
+"n": "皮氏斑纹海豚",
+"src": "inat"
+},
+"Cephalorhynchus commersonii": {
+"alt": [
+[
+"花斑喙头海豚",
+"inat"
+]
+],
+"n": "黑白海豚",
+"src": "wiki"
+},
+"Cephalorhynchus cruciger": {
+"alt": [],
+"n": "沙漏斑纹海豚",
+"src": "inat"
+},
+"Cephalorhynchus eutropia": {
+"alt": [
+[
+"黑喙头海豚",
+"inat"
+]
+],
+"n": "黑海豚",
+"src": "wiki"
+},
+"Cephalorhynchus heavisidii": {
+"alt": [],
+"n": "海氏矮海豚",
+"src": "wiki"
+},
+"Cephalorhynchus hectori": {
+"alt": [
+[
+"白头喙头海豚",
+"inat"
+]
+],
+"n": "赫氏矮海豚",
+"src": "wiki"
+},
+"Ceratotherium simum": {
+"alt": [
+[
+"白犀牛",
+"inat"
+]
+],
+"n": "白犀",
+"src": "wiki"
+},
+"Cercocebus agilis": {
+"alt": [],
+"n": "阿吉利白眉猴",
+"src": "inat"
+},
+"Cercocebus atys": {
+"alt": [],
+"n": "白枕白眉猴",
+"src": "inat"
+},
+"Cercocebus chrysogaster": {
+"alt": [],
+"n": "金腹白眉猴",
+"src": "inat"
+},
+"Cercocebus galeritus": {
+"alt": [],
+"n": "冠毛白眉猴",
+"src": "inat"
+},
+"Cercocebus lunulatus": {
+"alt": [],
+"n": "白颈白眉猴",
+"src": "inat"
+},
+"Cercocebus sanjei": {
+"alt": [],
+"n": "桑杰河白眉猴",
+"src": "inat"
+},
+"Cercocebus torquatus": {
+"alt": [],
+"n": "红帽白眉猴",
+"src": "inat"
+},
+"Cercopithecus ascanius": {
+"alt": [
+[
+"红尾长尾猴",
+"inat"
+]
+],
+"n": "红尾猴",
+"src": "wiki"
+},
+"Cercopithecus campbelli": {
+"alt": [],
+"n": "坎氏长尾猴",
+"src": "inat"
+},
+"Cercopithecus cephus": {
+"alt": [],
+"n": "髭长尾猴",
+"src": "inat"
+},
+"Cercopithecus denti": {
+"alt": [],
+"n": "丹氏长尾猴",
+"src": "inat"
+},
+"Cercopithecus diana": {
+"alt": [
+[
+"狄安娜长尾猴",
+"inat"
+]
+],
+"n": "戴安娜长尾猴",
+"src": "wiki"
+},
+"Cercopithecus erythrogaster": {
+"alt": [],
+"n": "赤腹长尾猴",
+"src": "inat"
+},
+"Cercopithecus erythrotis": {
+"alt": [],
+"n": "红耳长尾猴",
+"src": "inat"
+},
+"Cercopithecus hamlyni": {
+"alt": [],
+"n": "枭面长尾猴",
+"src": "inat"
+},
+"Cercopithecus lomamiensis": {
+"alt": [],
+"n": "洛马米长尾猴",
+"src": "wiki"
+},
+"Cercopithecus lowei": {
+"alt": [],
+"n": "洛氏长尾猴",
+"src": "inat"
+},
+"Cercopithecus mitis": {
+"alt": [],
+"n": "青长尾猴",
+"src": "inat"
+},
+"Cercopithecus mona": {
+"alt": [
+[
+"白额长尾猴",
+"inat"
+]
+],
+"n": "白腹长尾猴",
+"src": "wiki"
+},
+"Cercopithecus neglectus": {
+"alt": [],
+"n": "德氏长尾猴",
+"src": "inat"
+},
+"Cercopithecus nictitans": {
+"alt": [],
+"n": "大白鼻长尾猴",
+"src": "inat"
+},
+"Cercopithecus petaurista": {
+"alt": [],
+"n": "小白鼻长尾猴",
+"src": "inat"
+},
+"Cercopithecus pogonias": {
+"alt": [],
+"n": "冠毛长尾猴",
+"src": "inat"
+},
+"Cercopithecus roloway": {
+"alt": [],
+"n": "宽白眉长尾猴",
+"src": "inat"
+},
+"Cercopithecus sclateri": {
+"alt": [],
+"n": "斯氏长尾猴",
+"src": "inat"
+},
+"Cercopithecus wolfi": {
+"alt": [],
+"n": "邬氏长尾猴",
+"src": "inat"
+},
+"Cerdocyon thous": {
+"alt": [],
+"n": "食蟹狐",
+"src": "wiki"
+},
+"Cerradomys maracajuensis": {
+"alt": [],
+"n": "马拉卡茹稻鼠",
+"src": "wiki"
+},
+"Cervus albirostris": {
+"alt": [],
+"n": "白唇鹿",
+"src": "wiki"
+},
+"Cervus canadensis": {
+"alt": [],
+"n": "加拿大马鹿",
+"src": "wiki"
+},
+"Cervus elaphus": {
+"alt": [
+[
+"马鹿",
+"inat"
+]
+],
+"n": "欧洲马鹿",
+"src": "wiki"
+},
+"Cervus hanglu": {
+"alt": [],
+"n": "克什米尔马鹿",
+"src": "inat"
+},
+"Cervus nippon": {
+"alt": [],
+"n": "梅花鹿",
+"src": "col"
+},
+"Chaeropus ecaudatus": {
+"alt": [],
+"n": "豚足袋狸",
+"src": "wiki"
+},
+"Chaetocauda sichuanensis": {
+"alt": [],
+"n": "四川毛尾睡鼠",
+"src": "col"
+},
+"Chaetomys subspinosus": {
+"alt": [],
+"n": "细针豪猪",
+"src": "wiki"
+},
+"Chaetophractus villosus": {
+"alt": [],
+"n": "披毛犰狳",
+"src": "wiki"
+},
+"Cheirogaleus andysabini": {
+"alt": [],
+"n": "蒙塔尼琥珀鼠狐猴",
+"src": "inat"
+},
+"Cheirogaleus crossleyi": {
+"alt": [],
+"n": "克氏鼠狐猴",
+"src": "inat"
+},
+"Cheirogaleus grovesi": {
+"alt": [],
+"n": "格罗夫斯鼠狐猴",
+"src": "inat"
+},
+"Cheirogaleus major": {
+"alt": [],
+"n": "大鼠狐猴",
+"src": "wiki"
+},
+"Cheirogaleus medius": {
+"alt": [],
+"n": "肥尾鼠狐猴",
+"src": "wiki"
+},
+"Cheirogaleus minusculus": {
+"alt": [],
+"n": "小铁灰鼠狐猴",
+"src": "inat"
+},
+"Cheirogaleus shethi": {
+"alt": [],
+"n": "安卡哈那鼠狐猴",
+"src": "inat"
+},
+"Cheirogaleus sibreei": {
+"alt": [],
+"n": "希氏鼠狐猴",
+"src": "inat"
+},
+"Cheiromeles torquatus": {
+"alt": [],
+"n": "黑裸体蝠",
+"src": "inat"
+},
+"Chimaerodipus auritus": {
+"alt": [],
+"n": "奇美跳鼠",
+"src": "col"
+},
+"Chimarrogale himalayica": {
+"alt": [
+[
+"喜马拉雅水麝鼩",
+"wiki"
+]
+],
+"n": "喜马拉雅水鼩",
+"src": "col"
+},
+"Chimarrogale leander": {
+"alt": [],
+"n": "利安德水鼩",
+"src": "col"
+},
+"Chimarrogale styani": {
+"alt": [
+[
+"斯氏水麝鼩",
+"wiki"
+]
+],
+"n": "灰腹水鼩",
+"src": "col"
+},
+"Chimarrogale sumatrana": {
+"alt": [],
+"n": "苏门水鼩",
+"src": "wiki"
+},
+"Chinchilla chinchilla": {
+"alt": [],
+"n": "毛丝鼠",
+"src": "inat"
+},
+"Chinchilla laniger": {
+"alt": [],
+"n": "长尾毛丝鼠",
+"src": "wiki"
+},
+"Chiromyscus chiropus": {
+"alt": [],
+"n": "费氏树鼠",
+"src": "col"
+},
+"Chiromyscus langbianis": {
+"alt": [],
+"n": "南洋鼠",
+"src": "col"
+},
+"Chironax melanocephalus": {
+"alt": [],
+"n": "黑冠果蝠",
+"src": "wiki"
+},
+"Chironectes minimus": {
+"alt": [],
+"n": "蹼足负鼠",
+"src": "wiki"
+},
+"Chiropodomys gliroides": {
+"alt": [],
+"n": "笔尾树鼠",
+"src": "col"
+},
+"Chiropotes albinasus": {
+"alt": [
+[
+"白鼻丛尾猴",
+"inat"
+]
+],
+"n": "白鼻僧面猴",
+"src": "wiki"
+},
+"Chiropotes chiropotes": {
+"alt": [],
+"n": "红背丛尾猴",
+"src": "inat"
+},
+"Chiropotes sagulatus": {
+"alt": [],
+"n": "黑丛尾猴",
+"src": "inat"
+},
+"Chiropotes satanas": {
+"alt": [],
+"n": "黑须丛尾猴",
+"src": "inat"
+},
+"Chiropotes utahicki": {
+"alt": [],
+"n": "犹氏丛尾猴",
+"src": "inat"
+},
+"Chlamyphorus truncatus": {
+"alt": [],
+"n": "倭犰狳",
+"src": "wiki"
+},
+"Chlorocebus aethiops": {
+"alt": [],
+"n": "绿猴",
+"src": "inat"
+},
+"Chlorocebus cynosuros": {
+"alt": [],
+"n": "马尔布鲁克绿猴",
+"src": "inat"
+},
+"Chlorocebus djamdjamensis": {
+"alt": [],
+"n": "贝尔山绿猴",
+"src": "inat"
+},
+"Chlorocebus pygerythrus": {
+"alt": [],
+"n": "青腹绿猴",
+"src": "inat"
+},
+"Chlorocebus sabaeus": {
+"alt": [
+[
+"黑脸绿猴",
+"inat"
+]
+],
+"n": "绿猴",
+"src": "wiki"
+},
+"Chlorocebus tantalus": {
+"alt": [],
+"n": "坦塔罗斯绿猴",
+"src": "inat"
+},
+"Chodsigoa caovansunga": {
+"alt": [],
+"n": "高氏缺齿鼩",
+"src": "col"
+},
+"Chodsigoa dabieshanensis": {
+"alt": [],
+"n": "大别山缺齿鼩",
+"src": "col"
+},
+"Chodsigoa furva": {
+"alt": [],
+"n": "烟黑缺齿鼩",
+"src": "col"
+},
+"Chodsigoa hoffmanni": {
+"alt": [],
+"n": "霍氏缺齿鼩",
+"src": "col"
+},
+"Chodsigoa hypsibia": {
+"alt": [
+[
+"川西长尾鼩",
+"wiki"
+]
+],
+"n": "川西缺齿鼩",
+"src": "col"
+},
+"Chodsigoa parca": {
+"alt": [
+[
+"云南缺齿鼩鼱",
+"inat"
+]
+],
+"n": "云南缺齿鼩",
+"src": "col"
+},
+"Chodsigoa parva": {
+"alt": [
+[
+"小长尾鼩",
+"wiki"
+],
+[
+"滇北长尾鼩",
+"inat"
+]
+],
+"n": "滇北缺齿鼩",
+"src": "col"
+},
+"Chodsigoa salenskii": {
+"alt": [
+[
+"大长尾鼩",
+"wiki"
+]
+],
+"n": "大缺齿鼩",
+"src": "col"
+},
+"Chodsigoa smithii": {
+"alt": [
+[
+"斯氏缺齿鼩鼱",
+"inat"
+]
+],
+"n": "斯氏缺齿鼩",
+"src": "col"
+},
+"Chodsigoa sodalis": {
+"alt": [
+[
+"细尾缺齿鼩鼱",
+"inat"
+]
+],
+"n": "细尾缺齿鼩",
+"src": "col"
+},
+"Choeropsis liberiensis": {
+"alt": [],
+"n": "倭河马",
+"src": "wiki"
+},
+"Choloepus didactylus": {
+"alt": [],
+"n": "二趾树懒",
+"src": "wiki"
+},
+"Choloepus hoffmanni": {
+"alt": [],
+"n": "霍氏树懒",
+"src": "wiki"
+},
+"Chrotogale owstoni": {
+"alt": [
+[
+"缟灵猫",
+"inat"
+]
+],
+"n": "长颌带狸",
+"src": "col"
+},
+"Chrysocyon brachyurus": {
+"alt": [],
+"n": "鬃狼",
+"src": "wiki"
+},
+"Civettictis civetta": {
+"alt": [],
+"n": "非洲灵猫",
+"src": "wiki"
+},
+"Clethrionomys centralis": {
+"alt": [],
+"n": "灰棕背䶄",
+"src": "wiki"
+},
+"Clethrionomys gapperi": {
+"alt": [],
+"n": "后盾田鼠",
+"src": "inat"
+},
+"Clethrionomys glareolus": {
+"alt": [
+[
+"堤岸䶄",
+"inat"
+]
+],
+"n": "堤岸田鼠",
+"src": "wiki"
+},
+"Clethrionomys rutilus": {
+"alt": [],
+"n": "红背䶄",
+"src": "wiki"
+},
+"Cnephaeus bottae": {
+"alt": [],
+"n": "夜棕蝠",
+"src": "inat"
+},
+"Cnephaeus gobiensis": {
+"alt": [
+[
+"戈壁北棕蝠",
+"inat"
+]
+],
+"n": "戈壁棕蝠",
+"src": "wiki"
+},
+"Cnephaeus nilssonii": {
+"alt": [],
+"n": "北棕蝠",
+"src": "wiki"
+},
+"Cnephaeus pachyomus": {
+"alt": [],
+"n": "东方棕蝠",
+"src": "wiki"
+},
+"Cnephaeus pachyotis": {
+"alt": [],
+"n": "肥耳棕蝠",
+"src": "wiki"
+},
+"Cnephaeus serotinus": {
+"alt": [],
+"n": "大棕蝠",
+"src": "wiki"
+},
+"Coelops frithii": {
+"alt": [],
+"n": "无尾蹄蝠",
+"src": "col"
+},
+"Coendou bicolor": {
+"alt": [],
+"n": "双脊树豪猪",
+"src": "inat"
+},
+"Coendou insidiosus": {
+"alt": [],
+"n": "稳坐树豪猪",
+"src": "inat"
+},
+"Coendou mexicanus": {
+"alt": [],
+"n": "墨西哥树豪猪",
+"src": "inat"
+},
+"Coendou nycthemera": {
+"alt": [],
+"n": "库普曼豪猪",
+"src": "inat"
+},
+"Coendou prehensilis": {
+"alt": [],
+"n": "巴西树豪猪",
+"src": "inat"
+},
+"Coendou quichua": {
+"alt": [],
+"n": "厄瓜多尔树豪猪",
+"src": "inat"
+},
+"Coendou rufescens": {
+"alt": [],
+"n": "亚马孙林豪猪",
+"src": "wiki"
+},
+"Colobus angolensis": {
+"alt": [],
+"n": "安哥拉疣猴",
+"src": "inat"
+},
+"Colobus guereza": {
+"alt": [
+[
+"东非黑白疣猴",
+"inat"
+]
+],
+"n": "东黑白疣猴",
+"src": "wiki"
+},
+"Colobus polykomos": {
+"alt": [],
+"n": "西非黑白疣猴",
+"src": "inat"
+},
+"Colobus satanas": {
+"alt": [],
+"n": "黑疣猴",
+"src": "inat"
+},
+"Colobus vellerosus": {
+"alt": [],
+"n": "花斑疣猴",
+"src": "inat"
+},
+"Colomys goslingi": {
+"alt": [],
+"n": "居鼠",
+"src": "wiki"
+},
+"Condylura cristata": {
+"alt": [],
+"n": "星鼻鼹",
+"src": "wiki"
+},
+"Conepatus chinga": {
+"alt": [],
+"n": "智利獾臭鼬",
+"src": "inat"
+},
+"Conepatus leuconotus": {
+"alt": [],
+"n": "白背獾臭鼬",
+"src": "inat"
+},
+"Conepatus semistriatus": {
+"alt": [],
+"n": "墨西哥獾臭鼬",
+"src": "inat"
+},
+"Conilurus albipes": {
+"alt": [],
+"n": "白足澳洲林鼠",
+"src": "wiki"
+},
+"Connochaetes gnou": {
+"alt": [],
+"n": "白尾角马",
+"src": "wiki"
+},
+"Connochaetes taurinus": {
+"alt": [],
+"n": "斑纹角马",
+"src": "wiki"
+},
+"Corynorhinus townsendii": {
+"alt": [],
+"n": "汤氏大耳蝠",
+"src": "inat"
+},
+"Craseomys andersoni": {
+"alt": [],
+"n": "日本䶄",
+"src": "inat"
+},
+"Craseomys regulus": {
+"alt": [],
+"n": "高丽䶄",
+"src": "inat"
+},
+"Craseomys rex": {
+"alt": [],
+"n": "北海道䶄",
+"src": "inat"
+},
+"Craseomys rufocanus": {
+"alt": [],
+"n": "棕背䶄",
+"src": "col"
+},
+"Craseomys smithii": {
+"alt": [],
+"n": "史氏䶄",
+"src": "inat"
+},
+"Craseonycteris thonglongyai": {
+"alt": [],
+"n": "凹脸蝠",
+"src": "wiki"
+},
+"Crateromys paulus": {
+"alt": [],
+"n": "依林岛云鼠",
+"src": "wiki"
+},
+"Cricetomys gambianus": {
+"alt": [],
+"n": "冈比亚袋鼠",
+"src": "wiki"
+},
+"Cricetulus barabensis": {
+"alt": [],
+"n": "黑线仓鼠",
+"src": "col"
+},
+"Cricetulus longicaudatus": {
+"alt": [],
+"n": "长尾仓鼠",
+"src": "col"
+},
+"Cricetulus sokolovi": {
+"alt": [],
+"n": "索氏仓鼠",
+"src": "col"
+},
+"Cricetus cricetus": {
+"alt": [
+[
+"欧洲仓鼠",
+"wiki"
+]
+],
+"n": "原仓鼠",
+"src": "col"
+},
+"Crocidura aleksandrisi": {
+"alt": [],
+"n": "昔兰尼加麝鼩",
+"src": "wiki"
+},
+"Crocidura allex": {
+"alt": [],
+"n": "东非高地麝鼩",
+"src": "wiki"
+},
+"Crocidura andamanensis": {
+"alt": [],
+"n": "安达曼麝鼩",
+"src": "wiki"
+},
+"Crocidura anhuiensis": {
+"alt": [],
+"n": "安徽麝鼩",
+"src": "col"
+},
+"Crocidura arabica": {
+"alt": [],
+"n": "阿拉伯麝鼩",
+"src": "wiki"
+},
+"Crocidura armenica": {
+"alt": [],
+"n": "亚美尼亚麝鼩",
+"src": "wiki"
+},
+"Crocidura attenuata": {
+"alt": [],
+"n": "灰麝鼩",
+"src": "col"
+},
+"Crocidura baluensis": {
+"alt": [],
+"n": "京那巴鲁麝鼩",
+"src": "wiki"
+},
+"Crocidura dracula": {
+"alt": [
+[
+"长尾大麝鼩",
+"wiki"
+]
+],
+"n": "白尾梢大麝鼩",
+"src": "col"
+},
+"Crocidura dsinezumi": {
+"alt": [],
+"n": "日本麝鼩",
+"src": "inat"
+},
+"Crocidura fuliginosa": {
+"alt": [],
+"n": "白尾梢麝鼩",
+"src": "inat"
+},
+"Crocidura horsfieldii": {
+"alt": [],
+"n": "南小麝鼩",
+"src": "wiki"
+},
+"Crocidura huangshanensis": {
+"alt": [],
+"n": "东阳江麝鼩",
+"src": "inat"
+},
+"Crocidura indochinensis": {
+"alt": [
+[
+"南小麝鼩",
+"inat"
+]
+],
+"n": "印支小麝鼩",
+"src": "col"
+},
+"Crocidura lasiura": {
+"alt": [],
+"n": "大麝鼩",
+"src": "col"
+},
+"Crocidura leucodon": {
+"alt": [],
+"n": "白齿麝鼩",
+"src": "wiki"
+},
+"Crocidura medogensis": {
+"alt": [],
+"n": "墨脱麝鼩",
+"src": "col"
+},
+"Crocidura rapax": {
+"alt": [],
+"n": "华南中麝鼩",
+"src": "col"
+},
+"Crocidura russula": {
+"alt": [],
+"n": "中麝鼩",
+"src": "wiki"
+},
+"Crocidura shantungensis": {
+"alt": [],
+"n": "山东小麝鼩",
+"src": "col"
+},
+"Crocidura sibirica": {
+"alt": [],
+"n": "西伯利亚麝鼩",
+"src": "col"
+},
+"Crocidura suaveolens": {
+"alt": [],
+"n": "北小麝鼩",
+"src": "col"
+},
+"Crocidura tadae": {
+"alt": [],
+"n": "台湾长尾麝鼩",
+"src": "col"
+},
+"Crocidura tanakae": {
+"alt": [
+[
+"台湾长尾麝鼩",
+"inat"
+]
+],
+"n": "台湾灰麝鼩",
+"src": "col"
+},
+"Crocidura trichura": {
+"alt": [],
+"n": "圣诞岛白齿鼩",
+"src": "wiki"
+},
+"Crocidura vorax": {
+"alt": [],
+"n": "西南中麝鼩",
+"src": "col"
+},
+"Crocidura wuchihensis": {
+"alt": [
+[
+"海南中麝鼩",
+"wiki"
+]
+],
+"n": "五指山小麝鼩",
+"src": "col"
+},
+"Crocidura zhadaensis": {
+"alt": [],
+"n": "札达麝鼩",
+"src": "col"
+},
+"Crocuta crocuta": {
+"alt": [],
+"n": "斑鬣狗",
+"src": "wiki"
+},
+"Crossarchus alexandri": {
+"alt": [],
+"n": "刚果长毛獴",
+"src": "inat"
+},
+"Crossarchus ansorgei": {
+"alt": [],
+"n": "安氏长毛獴",
+"src": "inat"
+},
+"Crossarchus obscurus": {
+"alt": [],
+"n": "暗长毛獴",
+"src": "inat"
+},
+"Crossarchus platycephalus": {
+"alt": [],
+"n": "扁头长毛獴",
+"src": "inat"
+},
+"Cryptochloris wintoni": {
+"alt": [],
+"n": "德温顿金鼹鼠",
+"src": "wiki"
+},
+"Cryptoprocta ferox": {
+"alt": [
+[
+"马岛獴",
+"inat"
+]
+],
+"n": "马岛长尾狸猫",
+"src": "wiki"
+},
+"Cuniculus paca": {
+"alt": [
+[
+"斑豚鼠",
+"inat"
+]
+],
+"n": "驼鼠",
+"src": "wiki"
+},
+"Cuniculus taczanowskii": {
+"alt": [],
+"n": "高地无尾刺豚鼠",
+"src": "inat"
+},
+"Cuon alpinus": {
+"alt": [],
+"n": "豺",
+"src": "col"
+},
+"Cyclopes didactylus": {
+"alt": [],
+"n": "侏食蚁兽",
+"src": "wiki"
+},
+"Cyclopes thomasi": {
+"alt": [],
+"n": "托马斯侏食蚁兽",
+"src": "inat"
+},
+"Cynictis penicillata": {
+"alt": [],
+"n": "笔尾獴",
+"src": "wiki"
+},
+"Cynocephalus volans": {
+"alt": [
+[
+"菲律宾鼯猴",
+"inat"
+]
+],
+"n": "鼯猴",
+"src": "wiki"
+},
+"Cynogale bennettii": {
+"alt": [],
+"n": "獭狸猫",
+"src": "wiki"
+},
+"Cynomys gunnisoni": {
+"alt": [],
+"n": "古氏土拨鼠",
+"src": "inat"
+},
+"Cynomys leucurus": {
+"alt": [],
+"n": "白尾土拨鼠",
+"src": "inat"
+},
+"Cynomys ludovicianus": {
+"alt": [],
+"n": "黑尾草原犬鼠",
+"src": "wiki"
+},
+"Cynomys mexicanus": {
+"alt": [],
+"n": "墨西哥草原犬鼠",
+"src": "wiki"
+},
+"Cynomys parvidens": {
+"alt": [],
+"n": "犹他草原犬鼠",
+"src": "inat"
+},
+"Cynopterus brachyotis": {
+"alt": [],
+"n": "短耳犬蝠",
+"src": "col"
+},
+"Cynopterus sphinx": {
+"alt": [],
+"n": "犬蝠",
+"src": "col"
+},
+"Cystophora cristata": {
+"alt": [],
+"n": "冠海豹",
+"src": "wiki"
+},
+"Dacnomys millardi": {
+"alt": [],
+"n": "大齿鼠",
+"src": "col"
+},
+"Dactylopsila megalura": {
+"alt": [],
+"n": "大尾袋貂",
+"src": "wiki"
+},
+"Dactylopsila tatei": {
+"alt": [],
+"n": "费岛袋貂",
+"src": "wiki"
+},
+"Dama dama": {
+"alt": [],
+"n": "黇鹿",
+"src": "wiki"
+},
+"Dama mesopotamica": {
+"alt": [],
+"n": "波斯黇鹿",
+"src": "wiki"
+},
+"Damaliscus lunatus": {
+"alt": [],
+"n": "转角牛羚",
+"src": "wiki"
+},
+"Damaliscus pygargus": {
+"alt": [],
+"n": "白纹牛羚",
+"src": "wiki"
+},
+"Dasyphractus vellerosus": {
+"alt": [],
+"n": "长毛犰狳",
+"src": "inat"
+},
+"Dasyprocta azarae": {
+"alt": [],
+"n": "南美刺豚鼠",
+"src": "inat"
+},
+"Dasyprocta coibae": {
+"alt": [],
+"n": "魁巴刺豚鼠",
+"src": "inat"
+},
+"Dasyprocta fuliginosa": {
+"alt": [],
+"n": "灰刺豚鼠",
+"src": "inat"
+},
+"Dasyprocta guamara": {
+"alt": [],
+"n": "沼刺豚鼠",
+"src": "inat"
+},
+"Dasyprocta kalinowskii": {
+"alt": [],
+"n": "加氏刺豚鼠",
+"src": "inat"
+},
+"Dasyprocta leporina": {
+"alt": [],
+"n": "兔形刺豚鼠",
+"src": "inat"
+},
+"Dasyprocta mexicana": {
+"alt": [],
+"n": "墨西哥刺豚鼠",
+"src": "inat"
+},
+"Dasyprocta prymnolopha": {
+"alt": [],
+"n": "顶冠刺豚鼠",
+"src": "inat"
+},
+"Dasyprocta punctata": {
+"alt": [],
+"n": "中美毛臀刺鼠",
+"src": "wiki"
+},
+"Dasyprocta variegata": {
+"alt": [],
+"n": "褐刺豚鼠",
+"src": "inat"
+},
+"Dasypus fenestratus": {
+"alt": [],
+"n": "九带犰狳",
+"src": "wiki"
+},
+"Dasypus guianensis": {
+"alt": [],
+"n": "九带犰狳",
+"src": "wiki"
+},
+"Dasypus kappleri": {
+"alt": [],
+"n": "凯氏犰狳",
+"src": "wiki"
+},
+"Dasypus mazzai": {
+"alt": [],
+"n": "耶佩斯犰狳",
+"src": "wiki"
+},
+"Dasypus mexicanus": {
+"alt": [],
+"n": "墨西哥九带犰狳",
+"src": "inat"
+},
+"Dasypus novemcinctus": {
+"alt": [],
+"n": "九带犰狳",
+"src": "wiki"
+},
+"Dasypus pilosus": {
+"alt": [],
+"n": "多毛犰狳",
+"src": "wiki"
+},
+"Dasypus sabanicola": {
+"alt": [],
+"n": "沼泽犰狳",
+"src": "wiki"
+},
+"Dasypus septemcinctus": {
+"alt": [],
+"n": "七带犰狳",
+"src": "wiki"
+},
+"Dasyurus maculatus": {
+"alt": [],
+"n": "斑尾虎鼬",
+"src": "wiki"
+},
+"Dasyurus viverrinus": {
+"alt": [
+[
+"袋鼬",
+"inat"
+]
+],
+"n": "东袋鼬",
+"src": "wiki"
+},
+"Daubentonia madagascariensis": {
+"alt": [],
+"n": "指猴",
+"src": "wiki"
+},
+"Delphinapterus leucas": {
+"alt": [],
+"n": "白鲸",
+"src": "wiki"
+},
+"Delphinus bairdii": {
+"alt": [],
+"n": "真海豚",
+"src": "wiki"
+},
+"Delphinus delphis": {
+"alt": [
+[
+"短吻真海豚",
+"inat"
+]
+],
+"n": "真海豚",
+"src": "col"
+},
+"Dendrohyrax arboreus": {
+"alt": [],
+"n": "南树蹄兔",
+"src": "inat"
+},
+"Dendrohyrax dorsalis": {
+"alt": [],
+"n": "西树蹄兔",
+"src": "inat"
+},
+"Dendrohyrax interfluvialis": {
+"alt": [],
+"n": "贝宁树蹄兔",
+"src": "inat"
+},
+"Dendrohyrax validus": {
+"alt": [],
+"n": "东树蹄兔",
+"src": "inat"
+},
+"Dendrolagus bennettianus": {
+"alt": [],
+"n": "班氏树袋鼠",
+"src": "inat"
+},
+"Dendrolagus dorianus": {
+"alt": [],
+"n": "多丽树袋鼠",
+"src": "inat"
+},
+"Dendrolagus goodfellowi": {
+"alt": [],
+"n": "古氏树袋鼠",
+"src": "wiki"
+},
+"Dendrolagus inustus": {
+"alt": [],
+"n": "灰树袋鼠",
+"src": "wiki"
+},
+"Dendrolagus lumholtzi": {
+"alt": [],
+"n": "拉姆氏树袋鼠",
+"src": "inat"
+},
+"Dendrolagus matschiei": {
+"alt": [],
+"n": "赤树袋鼠",
+"src": "inat"
+},
+"Dendrolagus mayri": {
+"alt": [],
+"n": "梅氏树袋鼠",
+"src": "inat"
+},
+"Dendrolagus mbaiso": {
+"alt": [],
+"n": "白腹树袋鼠",
+"src": "wiki"
+},
+"Dendrolagus notatus": {
+"alt": [],
+"n": "纹树袋鼠",
+"src": "inat"
+},
+"Dendrolagus pulcherrimus": {
+"alt": [],
+"n": "金披凤树袋鼠",
+"src": "inat"
+},
+"Dendrolagus scottae": {
+"alt": [
+[
+"斯氏树袋鼠",
+"inat"
+]
+],
+"n": "史氏树袋鼠",
+"src": "wiki"
+},
+"Dendrolagus spadix": {
+"alt": [],
+"n": "棕树袋鼠",
+"src": "inat"
+},
+"Dendrolagus stellarum": {
+"alt": [],
+"n": "星树袋鼠",
+"src": "inat"
+},
+"Dendrolagus ursinus": {
+"alt": [
+[
+"拟熊树袋鼠",
+"inat"
+]
+],
+"n": "熊形树袋鼠",
+"src": "wiki"
+},
+"Desmana moschata": {
+"alt": [],
+"n": "俄罗斯麝鼹",
+"src": "inat"
+},
+"Desmodilliscus braueri": {
+"alt": [],
+"n": "兜沙鼠",
+"src": "wiki"
+},
+"Desmodillus auricularis": {
+"alt": [],
+"n": "短耳沙鼠",
+"src": "wiki"
+},
+"Desmodus rotundus": {
+"alt": [
+[
+"圆铰齿蝠",
+"inat"
+]
+],
+"n": "吸血蝠",
+"src": "wiki"
+},
+"Diaemus youngii": {
+"alt": [],
+"n": "扬氏嗜血蝠",
+"src": "inat"
+},
+"Dicerorhinus sumatrensis": {
+"alt": [],
+"n": "苏门答腊犀",
+"src": "wiki"
+},
+"Diceros bicornis": {
+"alt": [],
+"n": "黑犀",
+"src": "wiki"
+},
+"Didelphis albiventris": {
+"alt": [],
+"n": "白耳负鼠",
+"src": "inat"
+},
+"Didelphis aurita": {
+"alt": [],
+"n": "大耳负鼠",
+"src": "inat"
+},
+"Didelphis imperfecta": {
+"alt": [],
+"n": "圭亚那白耳负鼠",
+"src": "inat"
+},
+"Didelphis marsupialis": {
+"alt": [],
+"n": "黑耳负鼠",
+"src": "inat"
+},
+"Didelphis pernigra": {
+"alt": [],
+"n": "安第斯白耳负鼠",
+"src": "inat"
+},
+"Didelphis virginiana": {
+"alt": [],
+"n": "北美负鼠",
+"src": "wiki"
+},
+"Dinomys branickii": {
+"alt": [
+[
+"花背豚鼠",
+"inat"
+]
+],
+"n": "长尾豚鼠",
+"src": "wiki"
+},
+"Diphylla ecaudata": {
+"alt": [],
+"n": "无尾双叶蝠",
+"src": "inat"
+},
+"Diplogale hosei": {
+"alt": [],
+"n": "霍氏缟灵猫",
+"src": "wiki"
+},
+"Diplothrix legata": {
+"alt": [],
+"n": "琉球长毛鼠",
+"src": "inat"
+},
+"Dipodomys agilis": {
+"alt": [],
+"n": "敏更格卢鼠",
+"src": "inat"
+},
+"Dipodomys californicus": {
+"alt": [],
+"n": "加州更格卢鼠",
+"src": "inat"
+},
+"Dipodomys compactus": {
+"alt": [],
+"n": "戎更格卢鼠",
+"src": "inat"
+},
+"Dipodomys deserti": {
+"alt": [],
+"n": "荒漠更格卢鼠",
+"src": "inat"
+},
+"Dipodomys elator": {
+"alt": [],
+"n": "得州更格卢鼠",
+"src": "inat"
+},
+"Dipodomys heermanni": {
+"alt": [],
+"n": "海氏更格卢鼠",
+"src": "inat"
+},
+"Dipodomys ingens": {
+"alt": [],
+"n": "大更格卢鼠",
+"src": "inat"
+},
+"Dipodomys merriami": {
+"alt": [],
+"n": "梅氏跳囊鼠",
+"src": "inat"
+},
+"Dipodomys microps": {
+"alt": [],
+"n": "凿齿更格卢鼠",
+"src": "inat"
+},
+"Dipodomys nelsoni": {
+"alt": [],
+"n": "纳氏更格卢鼠",
+"src": "inat"
+},
+"Dipodomys nitratoides": {
+"alt": [],
+"n": "弗雷兹诺更格卢鼠",
+"src": "inat"
+},
+"Dipodomys ordii": {
+"alt": [],
+"n": "奥氏更格卢鼠",
+"src": "inat"
+},
+"Dipodomys phillipsii": {
+"alt": [],
+"n": "菲氏更格卢鼠",
+"src": "inat"
+},
+"Dipodomys spectabilis": {
+"alt": [],
+"n": "旗尾更格卢鼠",
+"src": "inat"
+},
+"Dipodomys stephensi": {
+"alt": [],
+"n": "史氏更格卢鼠",
+"src": "inat"
+},
+"Dipodomys venustus": {
+"alt": [],
+"n": "狭脸更格卢鼠",
+"src": "inat"
+},
+"Dipus deasyi": {
+"alt": [],
+"n": "塔里木跳鼠",
+"src": "col"
+},
+"Dipus sagitta": {
+"alt": [],
+"n": "三趾跳鼠",
+"src": "col"
+},
+"Dobsonia minor": {
+"alt": [],
+"n": "小裸背果蝠",
+"src": "inat"
+},
+"Dobsonia moluccensis": {
+"alt": [],
+"n": "大裸背果蝠",
+"src": "inat"
+},
+"Dolichotis patagonum": {
+"alt": [],
+"n": "阿根廷长耳豚鼠",
+"src": "inat"
+},
+"Dolichotis salinicola": {
+"alt": [],
+"n": "巴拉圭长耳豚鼠",
+"src": "inat"
+},
+"Dologale dybowskii": {
+"alt": [],
+"n": "草原獴",
+"src": "wiki"
+},
+"Dorcatragus megalotis": {
+"alt": [],
+"n": "大耳羚",
+"src": "wiki"
+},
+"Dremomys gularis": {
+"alt": [],
+"n": "橙喉长吻松鼠",
+"src": "col"
+},
+"Dremomys lokriah": {
+"alt": [],
+"n": "橙腹长吻松鼠",
+"src": "col"
+},
+"Dremomys pernyi": {
+"alt": [],
+"n": "珀氏长吻松鼠",
+"src": "col"
+},
+"Dremomys pyrrhomerus": {
+"alt": [],
+"n": "红腿长吻松鼠",
+"src": "col"
+},
+"Dremomys rufigenis": {
+"alt": [],
+"n": "红颊长吻松鼠",
+"src": "col"
+},
+"Dromiciops gliroides": {
+"alt": [],
+"n": "南猊",
+"src": "wiki"
+},
+"Dryomys laniger": {
+"alt": [],
+"n": "亚洲林睡鼠",
+"src": "inat"
+},
+"Dryomys nitedula": {
+"alt": [],
+"n": "林睡鼠",
+"src": "col"
+},
+"Dugong dugon": {
+"alt": [],
+"n": "儒艮",
+"src": "col"
+},
+"Dusicyon australis": {
+"alt": [],
+"n": "福克兰狼",
+"src": "wiki"
+},
+"Dyacopterus spadiceus": {
+"alt": [],
+"n": "棕榈果蝠",
+"src": "wiki"
+},
+"Dymecodon pilirostris": {
+"alt": [],
+"n": "毛吻鼩鼹",
+"src": "inat"
+},
+"Echinops telfairi": {
+"alt": [],
+"n": "小马岛猬",
+"src": "inat"
+},
+"Echinosorex gymnura": {
+"alt": [],
+"n": "刺氏鼩猬",
+"src": "wiki"
+},
+"Echymipera kalubu": {
+"alt": [],
+"n": "刺袋狸",
+"src": "inat"
+},
+"Ectophylla alba": {
+"alt": [
+[
+"洪都拉斯白蝠",
+"inat"
+]
+],
+"n": "洪都拉斯白蝙蝠",
+"src": "wiki"
+},
+"Eidolon dupreanum": {
+"alt": [],
+"n": "马岛黄毛果蝠",
+"src": "inat"
+},
+"Eidolon helvum": {
+"alt": [],
+"n": "黄毛果蝠",
+"src": "inat"
+},
+"Eira barbara": {
+"alt": [],
+"n": "狐鼬",
+"src": "wiki"
+},
+"Elaphodus cephalophus": {
+"alt": [],
+"n": "毛冠鹿",
+"src": "col"
+},
+"Elaphurus davidianus": {
+"alt": [],
+"n": "麋鹿",
+"src": "col"
+},
+"Elephantulus edwardii": {
+"alt": [],
+"n": "埃氏象鼩",
+"src": "inat"
+},
+"Elephantulus myurus": {
+"alt": [],
+"n": "开普象鼩",
+"src": "inat"
+},
+"Elephas maximus": {
+"alt": [],
+"n": "亚洲象",
+"src": "col"
+},
+"Eliomys melanurus": {
+"alt": [],
+"n": "黑园睡鼠",
+"src": "inat"
+},
+"Eliomys munbyanus": {
+"alt": [],
+"n": "马格里布园睡鼠",
+"src": "inat"
+},
+"Eliomys quercinus": {
+"alt": [
+[
+"园睡鼠",
+"inat"
+]
+],
+"n": "花园睡鼠",
+"src": "wiki"
+},
+"Ellobius talpinus": {
+"alt": [],
+"n": "鼹形田鼠",
+"src": "col"
+},
+"Ellobius tancrei": {
+"alt": [],
+"n": "坦氏鼹形田鼠",
+"src": "inat"
+},
+"Enhydra lutris": {
+"alt": [],
+"n": "海獭",
+"src": "wiki"
+},
+"Eoglaucomys fimbriatus": {
+"alt": [],
+"n": "喀什米尔飞鼠",
+"src": "inat"
+},
+"Eolagurus luteus": {
+"alt": [],
+"n": "黄兔尾鼠",
+"src": "col"
+},
+"Eolagurus przewalskii": {
+"alt": [
+[
+"蒙古黄兔尾鼠",
+"wiki"
+],
+[
+"帕氏兔尾鼠",
+"inat"
+]
+],
+"n": "蒙古兔尾鼠",
+"src": "col"
+},
+"Eonycteris spelaea": {
+"alt": [
+[
+"长舌果蝠",
+"wiki"
+]
+],
+"n": "大长舌果蝠",
+"src": "col"
+},
+"Eospalax baileyi": {
+"alt": [],
+"n": "高原鼢鼠",
+"src": "col"
+},
+"Eospalax cansus": {
+"alt": [],
+"n": "甘肃鼢鼠",
+"src": "col"
+},
+"Eospalax fontanierii": {
+"alt": [],
+"n": "中华鼢鼠",
+"src": "col"
+},
+"Eospalax muliensis": {
+"alt": [],
+"n": "木里鼢鼠",
+"src": "col"
+},
+"Eospalax rothschildi": {
+"alt": [],
+"n": "罗氏鼢鼠",
+"src": "col"
+},
+"Eospalax rufescens": {
+"alt": [],
+"n": "秦岭鼢鼠",
+"src": "col"
+},
+"Eospalax smithii": {
+"alt": [],
+"n": "斯氏鼢鼠",
+"src": "col"
+},
+"Eothenomys colurnus": {
+"alt": [],
+"n": "福建绒鼠",
+"src": "col"
+},
+"Eothenomys eleusis": {
+"alt": [],
+"n": "滇绒鼠",
+"src": "col"
+},
+"Eothenomys melanogaster": {
+"alt": [],
+"n": "黑腹绒鼠",
+"src": "col"
+},
+"Eozapus setchuanus": {
+"alt": [
+[
+"林跳鼠",
+"wiki"
+]
+],
+"n": "四川林跳鼠",
+"src": "col"
+},
+"Episoriculus baileyi": {
+"alt": [],
+"n": "米什米长尾鼩鼱",
+"src": "col"
+},
+"Episoriculus caudatus": {
+"alt": [
+[
+"长尾鼩",
+"wiki"
+]
+],
+"n": "褐腹长尾鼩鼱",
+"src": "col"
+},
+"Episoriculus leucops": {
+"alt": [
+[
+"印度长尾鼩",
+"wiki"
+]
+],
+"n": "大长尾鼩鼱",
+"src": "col"
+},
+"Episoriculus macrurus": {
+"alt": [
+[
+"缅甸长尾鼩",
+"wiki"
+]
+],
+"n": "小长尾鼩鼱",
+"src": "col"
+},
+"Episoriculus sacratus": {
+"alt": [],
+"n": "灰腹长尾鼩鼱",
+"src": "col"
+},
+"Episoriculus soluensis": {
+"alt": [],
+"n": "尼泊尔长尾鼩鼱",
+"src": "col"
+},
+"Epixerus ebii": {
+"alt": [],
+"n": "非洲棕榈松鼠",
+"src": "wiki"
+},
+"Eptesicus fuscus": {
+"alt": [],
+"n": "大棕蝠",
+"src": "inat"
+},
+"Equus africanus": {
+"alt": [],
+"n": "非洲野驴",
+"src": "wiki"
+},
+"Equus asinus": {
+"alt": [],
+"n": "驴",
+"src": "wiki"
+},
+"Equus caballus": {
+"alt": [],
+"n": "马",
+"src": "wiki"
+},
+"Equus ferus": {
+"alt": [
+[
+"普氏野马",
+"inat"
+]
+],
+"n": "野马",
+"src": "col"
+},
+"Equus grevyi": {
+"alt": [],
+"n": "细纹斑马",
+"src": "wiki"
+},
+"Equus hemionus": {
+"alt": [
+[
+"亚洲野驴",
+"wiki"
+]
+],
+"n": "蒙古野驴",
+"src": "col"
+},
+"Equus kiang": {
+"alt": [
+[
+"西藏野驴",
+"wiki"
+]
+],
+"n": "藏野驴",
+"src": "col"
+},
+"Equus quagga": {
+"alt": [],
+"n": "平原斑马",
+"src": "wiki"
+},
+"Equus zebra": {
+"alt": [],
+"n": "山斑马",
+"src": "wiki"
+},
+"Eremodipus lichtensteini": {
+"alt": [],
+"n": "荒漠跳鼠",
+"src": "wiki"
+},
+"Erethizon dorsatum": {
+"alt": [],
+"n": "北美豪猪",
+"src": "wiki"
+},
+"Erignathus barbatus": {
+"alt": [],
+"n": "髯海豹",
+"src": "col"
+},
+"Erinaceus amurensis": {
+"alt": [],
+"n": "东北刺猬",
+"src": "col"
+},
+"Erinaceus concolor": {
+"alt": [],
+"n": "东欧刺猬",
+"src": "inat"
+},
+"Erinaceus europaeus": {
+"alt": [
+[
+"欧洲刺猬",
+"inat"
+]
+],
+"n": "西欧刺猬",
+"src": "wiki"
+},
+"Erinaceus roumanicus": {
+"alt": [
+[
+"北部白胸猬",
+"inat"
+]
+],
+"n": "北白胸刺猬",
+"src": "wiki"
+},
+"Erythrocebus baumstarki": {
+"alt": [],
+"n": "南部赤猴",
+"src": "inat"
+},
+"Erythrocebus patas": {
+"alt": [],
+"n": "赤猴",
+"src": "wiki"
+},
+"Erythrocebus poliophaeus": {
+"alt": [],
+"n": "尼罗河赤猴",
+"src": "inat"
+},
+"Eschrichtius robustus": {
+"alt": [],
+"n": "灰鲸",
+"src": "col"
+},
+"Eubalaena australis": {
+"alt": [],
+"n": "南露脊鲸",
+"src": "wiki"
+},
+"Eubalaena glacialis": {
+"alt": [
+[
+"黑露脊鲸",
+"inat"
+]
+],
+"n": "北大西洋露脊鲸",
+"src": "wiki"
+},
+"Eubalaena japonica": {
+"alt": [],
+"n": "北太平洋露脊鲸",
+"src": "col"
+},
+"Euchoreutes naso": {
+"alt": [],
+"n": "长耳跳鼠",
+"src": "col"
+},
+"Eudiscopus denticulus": {
+"alt": [],
+"n": "盘足蝠",
+"src": "col"
+},
+"Eudorcas albonotata": {
+"alt": [],
+"n": "蒙盖拉瞪羚",
+"src": "inat"
+},
+"Eudorcas rufifrons": {
+"alt": [],
+"n": "赤额瞪羚",
+"src": "wiki"
+},
+"Eudorcas rufina": {
+"alt": [],
+"n": "红瞪羚",
+"src": "wiki"
+},
+"Eudorcas thomsonii": {
+"alt": [],
+"n": "汤氏瞪羚",
+"src": "wiki"
+},
+"Eudorcas tilonura": {
+"alt": [],
+"n": "厄立特里亚瞪羚",
+"src": "inat"
+},
+"Eulemur albifrons": {
+"alt": [],
+"n": "白头美狐猴",
+"src": "inat"
+},
+"Eulemur cinereiceps": {
+"alt": [],
+"n": "灰头美狐猴",
+"src": "inat"
+},
+"Eulemur collaris": {
+"alt": [],
+"n": "红领美狐猴",
+"src": "inat"
+},
+"Eulemur coronatus": {
+"alt": [],
+"n": "冠美狐猴",
+"src": "inat"
+},
+"Eulemur flavifrons": {
+"alt": [],
+"n": "蓝眼黑美狐猴",
+"src": "inat"
+},
+"Eulemur fulvus": {
+"alt": [
+[
+"褐美狐猴",
+"inat"
+]
+],
+"n": "褐狐猴",
+"src": "wiki"
+},
+"Eulemur macaco": {
+"alt": [],
+"n": "黑美狐猴",
+"src": "inat"
+},
+"Eulemur mongoz": {
+"alt": [],
+"n": "獴美狐猴",
+"src": "inat"
+},
+"Eulemur rubriventer": {
+"alt": [],
+"n": "红腹美狐猴",
+"src": "inat"
+},
+"Eulemur rufifrons": {
+"alt": [],
+"n": "红额狐猴",
+"src": "inat"
+},
+"Eulemur rufus": {
+"alt": [],
+"n": "红额美狐猴",
+"src": "inat"
+},
+"Eulemur sanfordi": {
+"alt": [],
+"n": "桑氏美狐猴",
+"src": "inat"
+},
+"Eumetopias jubatus": {
+"alt": [],
+"n": "北海狮",
+"src": "col"
+},
+"Euoticus elegantulus": {
+"alt": [],
+"n": "西非尖爪丛猴",
+"src": "inat"
+},
+"Euoticus pallidus": {
+"alt": [],
+"n": "北方尖爪丛猴",
+"src": "inat"
+},
+"Eupetaurus cinereus": {
+"alt": [],
+"n": "绒鼯鼠",
+"src": "wiki"
+},
+"Eupetaurus nivamons": {
+"alt": [
+[
+"雪山羊绒鼯鼠",
+"wiki"
+]
+],
+"n": "云南绒毛鼯鼠",
+"src": "col"
+},
+"Eupetaurus tibetensis": {
+"alt": [
+[
+"西藏羊绒鼯鼠",
+"inat"
+]
+],
+"n": "西藏绒毛鼯鼠",
+"src": "col"
+},
+"Euphractus sexcinctus": {
+"alt": [],
+"n": "六带犰狳",
+"src": "wiki"
+},
+"Eupleres goudotii": {
+"alt": [
+[
+"食蚁狸",
+"inat"
+]
+],
+"n": "尖吻灵猫",
+"src": "wiki"
+},
+"Euroscaptor grandis": {
+"alt": [
+[
+"巨鼹",
+"wiki"
+]
+],
+"n": "宽齿鼹",
+"src": "col"
+},
+"Euroscaptor klossi": {
+"alt": [],
+"n": "克氏鼹",
+"src": "inat"
+},
+"Euroscaptor kuznetsovi": {
+"alt": [
+[
+"库氏长吻鼹",
+"inat"
+]
+],
+"n": "库氏鼹",
+"src": "col"
+},
+"Euroscaptor longirostris": {
+"alt": [],
+"n": "长吻鼹",
+"src": "col"
+},
+"Euroscaptor micrurus": {
+"alt": [],
+"n": "短尾鼹",
+"src": "col"
+},
+"Euroscaptor orlovi": {
+"alt": [],
+"n": "奥氏鼹",
+"src": "col"
+},
+"Euroscaptor parvidens": {
+"alt": [],
+"n": "小齿鼹",
+"src": "inat"
+},
+"Euryzygomatomys spinosus": {
+"alt": [],
+"n": "宽弓棘鼠",
+"src": "wiki"
+},
+"Eutamias sibiricus": {
+"alt": [],
+"n": "花鼠",
+"src": "wiki"
+},
+"Exilisciurus exilis": {
+"alt": [],
+"n": "侏儒松鼠",
+"src": "inat"
+},
+"Exilisciurus whiteheadi": {
+"alt": [],
+"n": "怀氏侏松鼠",
+"src": "inat"
+},
+"Felis bieti": {
+"alt": [],
+"n": "荒漠猫",
+"src": "col"
+},
+"Felis catus": {
+"alt": [
+[
+"家猫",
+"inat"
+]
+],
+"n": "猫",
+"src": "wiki"
+},
+"Felis chaus": {
+"alt": [],
+"n": "丛林猫",
+"src": "col"
+},
+"Felis lybica": {
+"alt": [],
+"n": "亚非野猫",
+"src": "wiki"
+},
+"Felis margarita": {
+"alt": [
+[
+"沙丘猫",
+"inat"
+]
+],
+"n": "沙漠猫",
+"src": "wiki"
+},
+"Felis nigripes": {
+"alt": [],
+"n": "黑足猫",
+"src": "wiki"
+},
+"Felis silvestris": {
+"alt": [
+[
+"欧亚野猫",
+"inat"
+]
+],
+"n": "斑猫",
+"src": "wiki"
+},
+"Felovia vae": {
+"alt": [],
+"n": "沟齿梳趾鼠",
+"src": "wiki"
+},
+"Feresa attenuata": {
+"alt": [],
+"n": "小虎鲸",
+"src": "col"
+},
+"Fossa fossana": {
+"alt": [
+[
+"马岛缟狸",
+"inat"
+]
+],
+"n": "马岛灵猫",
+"src": "wiki"
+},
+"Funambulus palmarum": {
+"alt": [],
+"n": "印度棕榈松鼠",
+"src": "inat"
+},
+"Funambulus pennantii": {
+"alt": [],
+"n": "五线棕榈松鼠",
+"src": "inat"
+},
+"Galago gallarum": {
+"alt": [],
+"n": "索马里婴猴",
+"src": "inat"
+},
+"Galago matschiei": {
+"alt": [],
+"n": "扎伊尔婴猴",
+"src": "inat"
+},
+"Galago moholi": {
+"alt": [],
+"n": "蓬尾婴猴",
+"src": "inat"
+},
+"Galago senegalensis": {
+"alt": [
+[
+"塞内加尔婴猴",
+"inat"
+]
+],
+"n": "婴猴",
+"src": "wiki"
+},
+"Galagoides thomasi": {
+"alt": [],
+"n": "索马里婴猴",
+"src": "inat"
+},
+"Galemys pyrenaicus": {
+"alt": [],
+"n": "比利牛斯鼬鼹",
+"src": "wiki"
+},
+"Galeopterus variegatus": {
+"alt": [
+[
+"马来鼯猴",
+"inat"
+]
+],
+"n": "巽他鼯猴",
+"src": "wiki"
+},
+"Galictis cuja": {
+"alt": [],
+"n": "小巢鼬",
+"src": "inat"
+},
+"Galictis vittata": {
+"alt": [],
+"n": "大巢鼬",
+"src": "wiki"
+},
+"Galidia elegans": {
+"alt": [],
+"n": "环尾獴",
+"src": "wiki"
+},
+"Galidictis fasciata": {
+"alt": [],
+"n": "宽尾獴",
+"src": "inat"
+},
+"Gazella arabica": {
+"alt": [],
+"n": "阿拉伯瞪羚",
+"src": "wiki"
+},
+"Gazella bennettii": {
+"alt": [],
+"n": "印度瞪羚",
+"src": "wiki"
+},
+"Gazella cuvieri": {
+"alt": [],
+"n": "居氏瞪羚",
+"src": "wiki"
+},
+"Gazella dorcas": {
+"alt": [],
+"n": "小鹿瞪羚",
+"src": "wiki"
+},
+"Gazella gazella": {
+"alt": [],
+"n": "山瞪羚",
+"src": "wiki"
+},
+"Gazella leptoceros": {
+"alt": [],
+"n": "细角瞪羚",
+"src": "wiki"
+},
+"Gazella marica": {
+"alt": [],
+"n": "阿拉伯沙瞪羚",
+"src": "inat"
+},
+"Gazella spekei": {
+"alt": [],
+"n": "斯氏瞪羚",
+"src": "wiki"
+},
+"Gazella subgutturosa": {
+"alt": [],
+"n": "鹅喉羚",
+"src": "col"
+},
+"Genetta abyssinica": {
+"alt": [
+[
+"埃塞俄比亚獛",
+"inat"
+]
+],
+"n": "阿比西尼亚獛",
+"src": "wiki"
+},
+"Genetta angolensis": {
+"alt": [],
+"n": "安哥拉獛",
+"src": "inat"
+},
+"Genetta bourloni": {
+"alt": [],
+"n": "布氏獛",
+"src": "inat"
+},
+"Genetta cristata": {
+"alt": [],
+"n": "冠獛",
+"src": "inat"
+},
+"Genetta felina": {
+"alt": [],
+"n": "猫獛",
+"src": "inat"
+},
+"Genetta fieldiana": {
+"alt": [],
+"n": "斑獛",
+"src": "inat"
+},
+"Genetta genetta": {
+"alt": [],
+"n": "小斑獛",
+"src": "wiki"
+},
+"Genetta johnstoni": {
+"alt": [],
+"n": "约氏獛",
+"src": "inat"
+},
+"Genetta pardina": {
+"alt": [],
+"n": "豹纹獛",
+"src": "inat"
+},
+"Genetta piscivora": {
+"alt": [],
+"n": "水獛",
+"src": "wiki"
+},
+"Genetta poensis": {
+"alt": [],
+"n": "王獛",
+"src": "inat"
+},
+"Genetta servalina": {
+"alt": [],
+"n": "薮猫獛",
+"src": "inat"
+},
+"Genetta thierryi": {
+"alt": [],
+"n": "瑟氏獛",
+"src": "inat"
+},
+"Genetta tigrina": {
+"alt": [],
+"n": "大斑獛",
+"src": "inat"
+},
+"Genetta victoriae": {
+"alt": [],
+"n": "大林獛",
+"src": "inat"
+},
+"Geocapromys columbianus": {
+"alt": [],
+"n": "古巴兔子",
+"src": "wiki"
+},
+"Geocapromys thoracatus": {
+"alt": [],
+"n": "胸甲硬毛鼠",
+"src": "wiki"
+},
+"Geomys bursarius": {
+"alt": [],
+"n": "平原囊鼠",
+"src": "inat"
+},
+"Geomys pinetis": {
+"alt": [],
+"n": "东南囊鼠",
+"src": "inat"
+},
+"Georychus capensis": {
+"alt": [],
+"n": "岬鼠",
+"src": "wiki"
+},
+"Geosciurus inauris": {
+"alt": [],
+"n": "南非地松鼠",
+"src": "wiki"
+},
+"Gerbilliscus afer": {
+"alt": [],
+"n": "非洲大沙鼠",
+"src": "wiki"
+},
+"Giraffa camelopardalis": {
+"alt": [
+[
+"北方长颈鹿",
+"inat"
+]
+],
+"n": "努比亚长颈鹿",
+"src": "wiki"
+},
+"Giraffa giraffa": {
+"alt": [],
+"n": "南方长颈鹿",
+"src": "wiki"
+},
+"Giraffa reticulata": {
+"alt": [],
+"n": "网纹长颈鹿",
+"src": "wiki"
+},
+"Giraffa tippelskirchi": {
+"alt": [],
+"n": "马赛长颈鹿",
+"src": "wiki"
+},
+"Glaucomys sabrinus": {
+"alt": [],
+"n": "北方鼯鼠",
+"src": "wiki"
+},
+"Glaucomys volans": {
+"alt": [],
+"n": "北美飞鼠",
+"src": "inat"
+},
+"Glirulus japonicus": {
+"alt": [],
+"n": "日本睡鼠",
+"src": "wiki"
+},
+"Glis glis": {
+"alt": [],
+"n": "睡鼠",
+"src": "wiki"
+},
+"Glis persicus": {
+"alt": [],
+"n": "伊朗睡鼠",
+"src": "inat"
+},
+"Glischropus tylopus": {
+"alt": [],
+"n": "粗指盘蝠",
+"src": "inat"
+},
+"Globicephala macrorhynchus": {
+"alt": [],
+"n": "短肢领航鲸",
+"src": "col"
+},
+"Globicephala melas": {
+"alt": [],
+"n": "长肢领航鲸",
+"src": "wiki"
+},
+"Glossophaga soricina": {
+"alt": [],
+"n": "鼩形长舌蝠",
+"src": "inat"
+},
+"Gorilla beringei": {
+"alt": [
+[
+"东非大猩猩",
+"inat"
+]
+],
+"n": "东部大猩猩",
+"src": "wiki"
+},
+"Gorilla gorilla": {
+"alt": [
+[
+"西非大猩猩",
+"inat"
+]
+],
+"n": "西部大猩猩",
+"src": "wiki"
+},
+"Grampus griseus": {
+"alt": [
+[
+"灰海豚",
+"inat"
+]
+],
+"n": "里氏海豚",
+"src": "col"
+},
+"Graphiurus kelleni": {
+"alt": [],
+"n": "卡伦睡鼠",
+"src": "inat"
+},
+"Graphiurus lorraineus": {
+"alt": [],
+"n": "萨伊睡鼠",
+"src": "inat"
+},
+"Graphiurus microtis": {
+"alt": [],
+"n": "小睡鼠",
+"src": "inat"
+},
+"Graphiurus murinus": {
+"alt": [],
+"n": "非洲睡鼠",
+"src": "inat"
+},
+"Graphiurus ocularis": {
+"alt": [],
+"n": "黑白睡鼠",
+"src": "inat"
+},
+"Gulo gulo": {
+"alt": [],
+"n": "貂熊",
+"src": "col"
+},
+"Gymnobelideus leadbeateri": {
+"alt": [],
+"n": "利氏袋鼯",
+"src": "wiki"
+},
+"Hadromys humei": {
+"alt": [
+[
+"休氏壮鼠",
+"inat"
+]
+],
+"n": "休氏硕鼠",
+"src": "wiki"
+},
+"Hadromys yunnanensis": {
+"alt": [],
+"n": "云南壮鼠",
+"src": "col"
+},
+"Halichoerus grypus": {
+"alt": [],
+"n": "灰海豹",
+"src": "wiki"
+},
+"Hapalemur alaotrensis": {
+"alt": [],
+"n": "阿劳特拉湖驯狐猴",
+"src": "inat"
+},
+"Hapalemur aureus": {
+"alt": [],
+"n": "金竹驯狐猴",
+"src": "inat"
+},
+"Hapalemur griseus": {
+"alt": [],
+"n": "灰驯狐猴",
+"src": "inat"
+},
+"Hapalemur occidentalis": {
+"alt": [],
+"n": "桑河驯狐猴",
+"src": "inat"
+},
+"Hapalomys delacouri": {
+"alt": [
+[
+"拟狨鼠",
+"wiki"
+]
+],
+"n": "小狨鼠",
+"src": "col"
+},
+"Hapalomys longicaudatus": {
+"alt": [
+[
+"长尾狨鼠",
+"inat"
+]
+],
+"n": "狨鼠",
+"src": "wiki"
+},
+"Haplonycteris fischeri": {
+"alt": [],
+"n": "简果蝠",
+"src": "wiki"
+},
+"Harpiocephalus harpia": {
+"alt": [
+[
+"毛翼管鼻蝠",
+"wiki"
+]
+],
+"n": "毛翼蝠",
+"src": "col"
+},
+"Harpiola isodon": {
+"alt": [],
+"n": "金芒蝠",
+"src": "col"
+},
+"Helarctos malayanus": {
+"alt": [],
+"n": "马来熊",
+"src": "col"
+},
+"Heliophobius argenteocinereus": {
+"alt": [],
+"n": "霜鼠",
+"src": "wiki"
+},
+"Helogale hirtula": {
+"alt": [],
+"n": "索马里侏獴",
+"src": "inat"
+},
+"Helogale parvula": {
+"alt": [],
+"n": "侏獴",
+"src": "wiki"
+},
+"Hemicentetes semispinosus": {
+"alt": [],
+"n": "低地纹马岛猬",
+"src": "inat"
+},
+"Hemiechinus auritus": {
+"alt": [],
+"n": "大耳猬",
+"src": "col"
+},
+"Hemiechinus collaris": {
+"alt": [],
+"n": "印度长耳刺猬",
+"src": "inat"
+},
+"Hemigalus derbyanus": {
+"alt": [],
+"n": "缟椰子猫",
+"src": "wiki"
+},
+"Hemitragus jemlahicus": {
+"alt": [
+[
+"喜玛拉雅塔尔羊",
+"wiki"
+],
+[
+"喜马拉雅塔尔羊",
+"inat"
+]
+],
+"n": "塔尔羊",
+"src": "col"
+},
+"Herpailurus yagouaroundi": {
+"alt": [],
+"n": "细腰猫",
+"src": "wiki"
+},
+"Herpestes flavescens": {
+"alt": [],
+"n": "貂獴",
+"src": "inat"
+},
+"Herpestes ichneumon": {
+"alt": [],
+"n": "埃及獴",
+"src": "wiki"
+},
+"Herpestes ochraceus": {
+"alt": [],
+"n": "索马里貂獴",
+"src": "inat"
+},
+"Herpestes pulverulentus": {
+"alt": [],
+"n": "蓬灰貂獴",
+"src": "inat"
+},
+"Herpestes sanguineus": {
+"alt": [],
+"n": "草地貂獴",
+"src": "inat"
+},
+"Heterocephalus glaber": {
+"alt": [
+[
+"裸滨鼠",
+"inat"
+]
+],
+"n": "裸鼹鼠",
+"src": "wiki"
+},
+"Heterohyrax brucei": {
+"alt": [],
+"n": "黄斑岩蹄兔",
+"src": "inat"
+},
+"Hexolobodon phenax": {
+"alt": [],
+"n": "伪硬毛鼠",
+"src": "wiki"
+},
+"Hippocamelus antisensis": {
+"alt": [],
+"n": "秘鲁马驼鹿",
+"src": "inat"
+},
+"Hippocamelus bisulcus": {
+"alt": [],
+"n": "智利马驼鹿",
+"src": "wiki"
+},
+"Hippopotamus amphibius": {
+"alt": [],
+"n": "河马",
+"src": "wiki"
+},
+"Hipposideros armiger": {
+"alt": [
+[
+"大马蹄蝠",
+"inat"
+]
+],
+"n": "大蹄蝠",
+"src": "col"
+},
+"Hipposideros bicolor": {
+"alt": [],
+"n": "双色蹄蝠",
+"src": "wiki"
+},
+"Hipposideros caffer": {
+"alt": [],
+"n": "南非蹄蝠",
+"src": "wiki"
+},
+"Hipposideros cineraceus": {
+"alt": [
+[
+"小蹄蝠",
+"inat"
+]
+],
+"n": "灰小蹄蝠",
+"src": "wiki"
+},
+"Hipposideros fulvus": {
+"alt": [],
+"n": "大耳小蹄蝠",
+"src": "col"
+},
+"Hipposideros gentilis": {
+"alt": [
+[
+"小蹄蝠",
+"inat"
+]
+],
+"n": "安氏小蹄蝠",
+"src": "col"
+},
+"Hipposideros lankadiva": {
+"alt": [],
+"n": "印度蹄蝠",
+"src": "inat"
+},
+"Hipposideros larvatus": {
+"alt": [],
+"n": "中蹄蝠",
+"src": "wiki"
+},
+"Hipposideros lylei": {
+"alt": [],
+"n": "莱氏蹄蝠",
+"src": "col"
+},
+"Hipposideros pomona": {
+"alt": [],
+"n": "小蹄蝠",
+"src": "wiki"
+},
+"Hipposideros swinhoii": {
+"alt": [],
+"n": "普氏蹄蝠",
+"src": "wiki"
+},
+"Hippotragus equinus": {
+"alt": [],
+"n": "马羚",
+"src": "wiki"
+},
+"Hippotragus leucophaeus": {
+"alt": [],
+"n": "蓝马羚",
+"src": "wiki"
+},
+"Hippotragus niger": {
+"alt": [],
+"n": "黑马羚",
+"src": "wiki"
+},
+"Histriophoca fasciata": {
+"alt": [
+[
+"带纹海豹",
+"inat"
+]
+],
+"n": "环海豹",
+"src": "wiki"
+},
+"Homo sapiens": {
+"alt": [
+[
+"智人",
+"inat"
+]
+],
+"n": "人",
+"src": "wiki"
+},
+"Hoolock hoolock": {
+"alt": [],
+"n": "西白眉长臂猿",
+"src": "col"
+},
+"Hoolock leuconedys": {
+"alt": [],
+"n": "东白眉长臂猿",
+"src": "wiki"
+},
+"Hoolock tianxing": {
+"alt": [
+[
+"天行长臂猿",
+"inat"
+]
+],
+"n": "高黎贡白眉长臂猿",
+"src": "col"
+},
+"Hoplomys gymnurus": {
+"alt": [],
+"n": "盔棘鼠",
+"src": "wiki"
+},
+"Hyaena hyaena": {
+"alt": [
+[
+"缟鬣狗",
+"inat"
+]
+],
+"n": "条纹鬣狗",
+"src": "wiki"
+},
+"Hydrictis maculicollis": {
+"alt": [],
+"n": "斑颈水獭",
+"src": "inat"
+},
+"Hydrochoerus hydrochaeris": {
+"alt": [],
+"n": "水豚",
+"src": "wiki"
+},
+"Hydrochoerus isthmius": {
+"alt": [],
+"n": "小水豚",
+"src": "wiki"
+},
+"Hydrodamalis gigas": {
+"alt": [],
+"n": "大海牛",
+"src": "wiki"
+},
+"Hydromys chrysogaster": {
+"alt": [],
+"n": "澳洲水鼠",
+"src": "inat"
+},
+"Hydropotes inermis": {
+"alt": [],
+"n": "獐",
+"src": "col"
+},
+"Hydrurga leptonyx": {
+"alt": [],
+"n": "豹海豹",
+"src": "wiki"
+},
+"Hyemoschus aquaticus": {
+"alt": [],
+"n": "水鼷鹿",
+"src": "wiki"
+},
+"Hylobates abbotti": {
+"alt": [],
+"n": "阿氏灰长臂猿",
+"src": "inat"
+},
+"Hylobates agilis": {
+"alt": [],
+"n": "黑掌长臂猿",
+"src": "wiki"
+},
+"Hylobates albibarbis": {
+"alt": [
+[
+"白须长臂猿",
+"inat"
+]
+],
+"n": "婆罗洲白须长臂猿",
+"src": "wiki"
+},
+"Hylobates funereus": {
+"alt": [],
+"n": "东婆罗洲灰长臂猿",
+"src": "inat"
+},
+"Hylobates klossii": {
+"alt": [
+[
+"克氏长臂猿",
+"inat"
+]
+],
+"n": "侏儒长臂猿",
+"src": "wiki"
+},
+"Hylobates lar": {
+"alt": [],
+"n": "白掌长臂猿",
+"src": "col"
+},
+"Hylobates moloch": {
+"alt": [],
+"n": "银白长臂猿",
+"src": "inat"
+},
+"Hylobates muelleri": {
+"alt": [],
+"n": "灰长臂猿",
+"src": "wiki"
+},
+"Hylobates pileatus": {
+"alt": [],
+"n": "戴帽长臂猿",
+"src": "inat"
+},
+"Hylochoerus meinertzhageni": {
+"alt": [],
+"n": "大林猪",
+"src": "wiki"
+},
+"Hylomys peguensis": {
+"alt": [
+[
+"北短尾毛猬",
+"inat"
+]
+],
+"n": "缅甸毛猬",
+"src": "col"
+},
+"Hylomys suillus": {
+"alt": [
+[
+"中国毛猬",
+"inat"
+]
+],
+"n": "小毛猬",
+"src": "wiki"
+},
+"Hylopetes alboniger": {
+"alt": [],
+"n": "黑白飞鼠",
+"src": "col"
+},
+"Hylopetes phayrei": {
+"alt": [],
+"n": "海南小飞鼠",
+"src": "col"
+},
+"Hyperoodon ampullatus": {
+"alt": [],
+"n": "北瓶鼻鲸",
+"src": "wiki"
+},
+"Hyperoodon planifrons": {
+"alt": [],
+"n": "南瓶鼻鲸",
+"src": "wiki"
+},
+"Hypogeomys antimena": {
+"alt": [],
+"n": "马岛鼠",
+"src": "inat"
+},
+"Hypsignathus monstrosus": {
+"alt": [],
+"n": "锤头果蝠",
+"src": "wiki"
+},
+"Hypsiprymnodon moschatus": {
+"alt": [],
+"n": "麝袋鼠",
+"src": "wiki"
+},
+"Hypsugo affinis": {
+"alt": [],
+"n": "茶褐伏翼",
+"src": "col"
+},
+"Hypsugo cadornae": {
+"alt": [],
+"n": "卡氏伏翼",
+"src": "wiki"
+},
+"Hypsugo mordax": {
+"alt": [],
+"n": "大灰伏翼",
+"src": "wiki"
+},
+"Hypsugo pulveratus": {
+"alt": [],
+"n": "灰伏翼",
+"src": "col"
+},
+"Hypsugo savii": {
+"alt": [],
+"n": "萨氏伏翼",
+"src": "col"
+},
+"Hystrix africaeaustralis": {
+"alt": [],
+"n": "开普敦豪猪",
+"src": "inat"
+},
+"Hystrix brachyura": {
+"alt": [
+[
+"东亚豪猪",
+"inat"
+]
+],
+"n": "马来豪猪",
+"src": "col"
+},
+"Hystrix crassispinis": {
+"alt": [],
+"n": "粗棘印尼豪猪",
+"src": "inat"
+},
+"Hystrix cristata": {
+"alt": [],
+"n": "非洲冕豪猪",
+"src": "wiki"
+},
+"Hystrix indica": {
+"alt": [],
+"n": "印度豪猪",
+"src": "wiki"
+},
+"Hystrix javanica": {
+"alt": [],
+"n": "爪哇豪猪",
+"src": "inat"
+},
+"Hystrix pumila": {
+"alt": [
+[
+"巴拉望豪猪",
+"inat"
+]
+],
+"n": "菲律宾小豪猪",
+"src": "wiki"
+},
+"Hystrix sumatrae": {
+"alt": [],
+"n": "苏门答腊豪猪",
+"src": "inat"
+},
+"Ia io": {
+"alt": [],
+"n": "南蝠",
+"src": "col"
+},
+"Ichneumia albicauda": {
+"alt": [],
+"n": "白尾獴",
+"src": "wiki"
+},
+"Ictidomys tridecemlineatus": {
+"alt": [],
+"n": "十三线地松鼠",
+"src": "inat"
+},
+"Ictonyx striatus": {
+"alt": [],
+"n": "非洲艾虎",
+"src": "wiki"
+},
+"Idiurus macrotis": {
+"alt": [],
+"n": "长耳鳞尾松鼠",
+"src": "wiki"
+},
+"Indopacetus pacificus": {
+"alt": [
+[
+"朗氏印太喙鲸",
+"wiki"
+]
+],
+"n": "朗氏喙鲸",
+"src": "col"
+},
+"Indri indri": {
+"alt": [],
+"n": "大狐猴",
+"src": "wiki"
+},
+"Inia araguaiaensis": {
+"alt": [],
+"n": "阿拉瓜亚亚河豚",
+"src": "inat"
+},
+"Inia boliviensis": {
+"alt": [],
+"n": "玻利维亚河豚",
+"src": "inat"
+},
+"Inia geoffrensis": {
+"alt": [],
+"n": "亚马逊河豚",
+"src": "wiki"
+},
+"Inia humboldtiana": {
+"alt": [
+[
+"奥里诺科河豚",
+"inat"
+]
+],
+"n": "亚马逊河豚",
+"src": "wiki"
+},
+"Isolobodon montanus": {
+"alt": [],
+"n": "高山波多鼠",
+"src": "wiki"
+},
+"Isolobodon portoricensis": {
+"alt": [],
+"n": "波多黎各鼠",
+"src": "wiki"
+},
+"Isoodon auratus": {
+"alt": [],
+"n": "金背袋狸",
+"src": "inat"
+},
+"Isoodon macrourus": {
+"alt": [],
+"n": "长尾袋狸",
+"src": "inat"
+},
+"Isoodon obesulus": {
+"alt": [],
+"n": "短鼻袋狸",
+"src": "inat"
+},
+"Jaculus jaculus": {
+"alt": [],
+"n": "非洲跳鼠",
+"src": "wiki"
+},
+"Kannabateomys amblyonyx": {
+"alt": [],
+"n": "苇棘鼠",
+"src": "wiki"
+},
+"Kerivoula furva": {
+"alt": [
+[
+"玄彩蝠",
+"inat"
+]
+],
+"n": "暗褐彩蝠",
+"src": "col"
+},
+"Kerivoula hardwickii": {
+"alt": [],
+"n": "哈氏彩蝠",
+"src": "wiki"
+},
+"Kerivoula picta": {
+"alt": [],
+"n": "彩蝠",
+"src": "col"
+},
+"Kerivoula titania": {
+"alt": [],
+"n": "泰坦尼亚彩蝠",
+"src": "wiki"
+},
+"Kerodon acrobata": {
+"alt": [],
+"n": "攀岩豚鼠",
+"src": "inat"
+},
+"Kerodon rupestris": {
+"alt": [],
+"n": "岩豚鼠",
+"src": "wiki"
+},
+"Kobus ellipsiprymnus": {
+"alt": [],
+"n": "水羚",
+"src": "wiki"
+},
+"Kobus kob": {
+"alt": [],
+"n": "赤羚",
+"src": "wiki"
+},
+"Kobus leche": {
+"alt": [],
+"n": "驴羚",
+"src": "wiki"
+},
+"Kobus megaceros": {
+"alt": [
+[
+"沼水羚",
+"inat"
+]
+],
+"n": "大角驴羚",
+"src": "wiki"
+},
+"Kobus vardonii": {
+"alt": [],
+"n": "瓦氏赤羚",
+"src": "wiki"
+},
+"Kogia breviceps": {
+"alt": [],
+"n": "小抹香鲸",
+"src": "col"
+},
+"Kogia sima": {
+"alt": [],
+"n": "侏抹香鲸",
+"src": "col"
+},
+"Lagenodelphis hosei": {
+"alt": [
+[
+"砂拉越海豚",
+"wiki"
+]
+],
+"n": "弗氏海豚",
+"src": "col"
+},
+"Lagenorhynchus albirostris": {
+"alt": [],
+"n": "白喙斑纹海豚",
+"src": "wiki"
+},
+"Lagidium viscacia": {
+"alt": [],
+"n": "山绒鼠",
+"src": "inat"
+},
+"Lagorchestes asomatus": {
+"alt": [],
+"n": "小兔袋鼠",
+"src": "wiki"
+},
+"Lagorchestes conspicillatus": {
+"alt": [],
+"n": "眼镜兔袋鼠",
+"src": "inat"
+},
+"Lagorchestes hirsutus": {
+"alt": [],
+"n": "蓬毛兔袋鼠",
+"src": "wiki"
+},
+"Lagorchestes leporides": {
+"alt": [],
+"n": "东部小袋鼠",
+"src": "wiki"
+},
+"Lagostrophus fasciatus": {
+"alt": [],
+"n": "纹兔袋鼠",
+"src": "wiki"
+},
+"Lagothrix flavicauda": {
+"alt": [],
+"n": "黄尾绒毛猴",
+"src": "inat"
+},
+"Lagothrix lagothricha": {
+"alt": [],
+"n": "绒毛猴",
+"src": "inat"
+},
+"Lagurus lagurus": {
+"alt": [],
+"n": "草原兔尾鼠",
+"src": "col"
+},
+"Lama glama": {
+"alt": [],
+"n": "大羊驼",
+"src": "wiki"
+},
+"Lama guanicoe": {
+"alt": [],
+"n": "原驼",
+"src": "wiki"
+},
+"Lama pacos": {
+"alt": [],
+"n": "羊驼",
+"src": "inat"
+},
+"Lama vicugna": {
+"alt": [
+[
+"骆马",
+"inat"
+]
+],
+"n": "小羊驼",
+"src": "wiki"
+},
+"Laonastes aenigmamus": {
+"alt": [],
+"n": "老挝岩鼠",
+"src": "wiki"
+},
+"Lasiopodomys brandtii": {
+"alt": [],
+"n": "布氏田鼠",
+"src": "col"
+},
+"Lasiopodomys mandarinus": {
+"alt": [],
+"n": "棕色田鼠",
+"src": "col"
+},
+"Lasiorhinus krefftii": {
+"alt": [
+[
+"北方毛鼻袋熊",
+"inat"
+]
+],
+"n": "昆士兰毛吻袋熊",
+"src": "wiki"
+},
+"Lasiorhinus latifrons": {
+"alt": [],
+"n": "毛鼻袋熊",
+"src": "wiki"
+},
+"Lasiurus borealis": {
+"alt": [],
+"n": "赤蓬毛蝠",
+"src": "inat"
+},
+"Lasiurus cinereus": {
+"alt": [],
+"n": "灰蓬毛蝠",
+"src": "inat"
+},
+"Lasiurus semotus": {
+"alt": [],
+"n": "夏威夷灰白蝙蝠",
+"src": "wiki"
+},
+"Latidens salimalii": {
+"alt": [],
+"n": "偏齿果蝠",
+"src": "wiki"
+},
+"Lemmus amurensis": {
+"alt": [],
+"n": "阿穆尔旅鼠",
+"src": "inat"
+},
+"Lemmus lemmus": {
+"alt": [],
+"n": "挪威旅鼠",
+"src": "inat"
+},
+"Lemmus novosibiricus": {
+"alt": [],
+"n": "弗兰格尔岛旅鼠",
+"src": "inat"
+},
+"Lemmus sibiricus": {
+"alt": [],
+"n": "西伯利亚旅鼠",
+"src": "inat"
+},
+"Lemmus trimucronatus": {
+"alt": [],
+"n": "北美棕旅鼠",
+"src": "inat"
+},
+"Lemur catta": {
+"alt": [],
+"n": "环尾狐猴",
+"src": "wiki"
+},
+"Leontopithecus caissara": {
+"alt": [],
+"n": "黑脸狮面狨",
+"src": "inat"
+},
+"Leontopithecus chrysomelas": {
+"alt": [],
+"n": "金头狮面狨",
+"src": "inat"
+},
+"Leontopithecus chrysopygus": {
+"alt": [],
+"n": "黑狮面狨",
+"src": "inat"
+},
+"Leontopithecus rosalia": {
+"alt": [],
+"n": "金狮面狨",
+"src": "wiki"
+},
+"Leopardus braccatus": {
+"alt": [
+[
+"南美湿地猫",
+"inat"
+]
+],
+"n": "潘塔纳尔猫",
+"src": "wiki"
+},
+"Leopardus colocola": {
+"alt": [
+[
+"南美草原虎猫",
+"inat"
+]
+],
+"n": "南美草原猫",
+"src": "wiki"
+},
+"Leopardus fasciatus": {
+"alt": [
+[
+"乌拉圭草原猫",
+"inat"
+]
+],
+"n": "南美草原猫",
+"src": "wiki"
+},
+"Leopardus garleppi": {
+"alt": [],
+"n": "玻利维亚潘帕斯猫",
+"src": "inat"
+},
+"Leopardus geoffroyi": {
+"alt": [],
+"n": "乔氏猫",
+"src": "wiki"
+},
+"Leopardus guigna": {
+"alt": [],
+"n": "南美林猫",
+"src": "wiki"
+},
+"Leopardus guttulus": {
+"alt": [],
+"n": "南美小斑虎猫",
+"src": "inat"
+},
+"Leopardus jacobita": {
+"alt": [
+[
+"安第斯山虎猫",
+"inat"
+]
+],
+"n": "山原猫",
+"src": "wiki"
+},
+"Leopardus pajeros": {
+"alt": [
+[
+"潘帕斯猫",
+"inat"
+]
+],
+"n": "南美草原猫",
+"src": "wiki"
+},
+"Leopardus pardalis": {
+"alt": [],
+"n": "虎猫",
+"src": "wiki"
+},
+"Leopardus pardinoides": {
+"alt": [],
+"n": "云纹虎猫",
+"src": "inat"
+},
+"Leopardus tigrinus": {
+"alt": [],
+"n": "小斑虎猫",
+"src": "wiki"
+},
+"Leopardus wiedii": {
+"alt": [],
+"n": "长尾虎猫",
+"src": "wiki"
+},
+"Leopoldamys edwardsi": {
+"alt": [
+[
+"白腹巨鼠",
+"inat"
+]
+],
+"n": "小泡巨鼠",
+"src": "col"
+},
+"Leopoldamys neilli": {
+"alt": [],
+"n": "耐氏大鼠",
+"src": "col"
+},
+"Leopoldamys sabanus": {
+"alt": [],
+"n": "长尾大鼠",
+"src": "inat"
+},
+"Lepilemur aeeclis": {
+"alt": [],
+"n": "安塔菲鼬狐猴",
+"src": "inat"
+},
+"Lepilemur edwardsi": {
+"alt": [],
+"n": "埃氏鼬狐猴",
+"src": "inat"
+},
+"Lepilemur leucopus": {
+"alt": [],
+"n": "白足鼬狐猴",
+"src": "inat"
+},
+"Lepilemur ruficaudatus": {
+"alt": [],
+"n": "棕尾鼬狐猴",
+"src": "inat"
+},
+"Lepilemur sahamalaza": {
+"alt": [],
+"n": "撒哈马拉扎鼬狐猴",
+"src": "inat"
+},
+"Leporillus apicalis": {
+"alt": [],
+"n": "白尾巢兔鼠",
+"src": "wiki"
+},
+"Leporillus conditor": {
+"alt": [],
+"n": "刺巢鼠",
+"src": "wiki"
+},
+"Leptailurus serval": {
+"alt": [],
+"n": "薮猫",
+"src": "wiki"
+},
+"Leptonychotes weddellii": {
+"alt": [],
+"n": "韦德尔氏海豹",
+"src": "wiki"
+},
+"Lepus alleni": {
+"alt": [],
+"n": "羚羊兔",
+"src": "wiki"
+},
+"Lepus americanus": {
+"alt": [],
+"n": "白靴兔",
+"src": "wiki"
+},
+"Lepus arcticus": {
+"alt": [],
+"n": "北极兔",
+"src": "wiki"
+},
+"Lepus brachyurus": {
+"alt": [],
+"n": "日本兔",
+"src": "inat"
+},
+"Lepus californicus": {
+"alt": [],
+"n": "黑尾长耳大野兔",
+"src": "wiki"
+},
+"Lepus capensis": {
+"alt": [],
+"n": "草兔",
+"src": "wiki"
+},
+"Lepus castroviejoi": {
+"alt": [],
+"n": "西班牙兔",
+"src": "inat"
+},
+"Lepus comus": {
+"alt": [],
+"n": "云南兔",
+"src": "col"
+},
+"Lepus coreanus": {
+"alt": [
+[
+"韩国野兔",
+"inat"
+]
+],
+"n": "高丽兔",
+"src": "col"
+},
+"Lepus corsicanus": {
+"alt": [],
+"n": "科西嘉岛野兔",
+"src": "inat"
+},
+"Lepus europaeus": {
+"alt": [],
+"n": "欧洲野兔",
+"src": "wiki"
+},
+"Lepus fagani": {
+"alt": [],
+"n": "埃塞俄比亚野兔",
+"src": "inat"
+},
+"Lepus flavigularis": {
+"alt": [],
+"n": "黄喉兔",
+"src": "wiki"
+},
+"Lepus granatensis": {
+"alt": [],
+"n": "格拉纳达野兔",
+"src": "wiki"
+},
+"Lepus habessinicus": {
+"alt": [],
+"n": "阿比西尼亚野兔",
+"src": "inat"
+},
+"Lepus hainanus": {
+"alt": [],
+"n": "海南兔",
+"src": "col"
+},
+"Lepus mandshuricus": {
+"alt": [],
+"n": "东北兔",
+"src": "col"
+},
+"Lepus microtis": {
+"alt": [],
+"n": "非洲大草原野兔",
+"src": "inat"
+},
+"Lepus nigricollis": {
+"alt": [],
+"n": "印度野兔",
+"src": "inat"
+},
+"Lepus oiostolus": {
+"alt": [
+[
+"高原兔",
+"wiki"
+]
+],
+"n": "灰尾兔",
+"src": "col"
+},
+"Lepus othus": {
+"alt": [],
+"n": "阿拉斯加兔",
+"src": "inat"
+},
+"Lepus peguensis": {
+"alt": [],
+"n": "缅甸野兔",
+"src": "wiki"
+},
+"Lepus saxatilis": {
+"alt": [],
+"n": "薮兔",
+"src": "wiki"
+},
+"Lepus sinensis": {
+"alt": [],
+"n": "华南兔",
+"src": "col"
+},
+"Lepus starcki": {
+"alt": [],
+"n": "埃塞俄比亚高原兔",
+"src": "inat"
+},
+"Lepus tibetanus": {
+"alt": [],
+"n": "中亚兔",
+"src": "col"
+},
+"Lepus timidus": {
+"alt": [],
+"n": "雪兔",
+"src": "col"
+},
+"Lepus tolai": {
+"alt": [],
+"n": "蒙古兔",
+"src": "col"
+},
+"Lepus townsendii": {
+"alt": [],
+"n": "白尾兔",
+"src": "inat"
+},
+"Lepus yarkandensis": {
+"alt": [],
+"n": "塔里木兔",
+"src": "col"
+},
+"Lestoros inca": {
+"alt": [],
+"n": "秘鲁鼩负鼠",
+"src": "wiki"
+},
+"Leucocephalophus adersi": {
+"alt": [
+[
+"艾氏小羚羊",
+"inat"
+]
+],
+"n": "桑岛麂羚",
+"src": "wiki"
+},
+"Leucopleurus acutus": {
+"alt": [],
+"n": "白腰斑纹海豚",
+"src": "inat"
+},
+"Liberiictis kuhni": {
+"alt": [],
+"n": "库氏獴",
+"src": "wiki"
+},
+"Lipotes vexillifer": {
+"alt": [
+[
+"白暨豚",
+"inat"
+]
+],
+"n": "白𬶨豚",
+"src": "col"
+},
+"Lissodelphis borealis": {
+"alt": [],
+"n": "北露脊海豚",
+"src": "inat"
+},
+"Lissodelphis peronii": {
+"alt": [],
+"n": "南露脊海豚",
+"src": "inat"
+},
+"Litocranius walleri": {
+"alt": [],
+"n": "长颈羚",
+"src": "wiki"
+},
+"Lobodon carcinophaga": {
+"alt": [],
+"n": "食蟹海豹",
+"src": "wiki"
+},
+"Lonchothrix emiliae": {
+"alt": [],
+"n": "箭毛棘鼠",
+"src": "wiki"
+},
+"Lontra canadensis": {
+"alt": [],
+"n": "北美水獭",
+"src": "wiki"
+},
+"Lontra felina": {
+"alt": [],
+"n": "秘鲁水獭",
+"src": "wiki"
+},
+"Lontra longicaudis": {
+"alt": [],
+"n": "长尾水獭",
+"src": "wiki"
+},
+"Lontra provocax": {
+"alt": [],
+"n": "智利水獭",
+"src": "wiki"
+},
+"Lophocebus albigena": {
+"alt": [],
+"n": "灰颊冠白睑猴",
+"src": "inat"
+},
+"Lophocebus aterrimus": {
+"alt": [],
+"n": "黑冠白睑猴",
+"src": "inat"
+},
+"Lophocebus ugandae": {
+"alt": [],
+"n": "乌干达冠白睑猴",
+"src": "inat"
+},
+"Loris lydekkerianus": {
+"alt": [],
+"n": "灰懒猴",
+"src": "inat"
+},
+"Loris tardigradus": {
+"alt": [
+[
+"脊懒猴",
+"inat"
+]
+],
+"n": "蜂猴",
+"src": "wiki"
+},
+"Loxodonta africana": {
+"alt": [],
+"n": "非洲草原象",
+"src": "wiki"
+},
+"Loxodonta cyclotis": {
+"alt": [],
+"n": "非洲森林象",
+"src": "wiki"
+},
+"Lupulella adusta": {
+"alt": [],
+"n": "侧纹胡狼",
+"src": "wiki"
+},
+"Lupulella mesomelas": {
+"alt": [],
+"n": "黑背胡狼",
+"src": "wiki"
+},
+"Lutra capensis": {
+"alt": [],
+"n": "非洲小爪水獭",
+"src": "inat"
+},
+"Lutra cinerea": {
+"alt": [
+[
+"小爪水獭",
+"inat"
+]
+],
+"n": "亚洲小爪水獭",
+"src": "wiki"
+},
+"Lutra congica": {
+"alt": [],
+"n": "刚果小爪水獭",
+"src": "wiki"
+},
+"Lutra lutra": {
+"alt": [
+[
+"水獭",
+"inat"
+]
+],
+"n": "欧亚水獭",
+"src": "col"
+},
+"Lutra nippon": {
+"alt": [],
+"n": "日本水獭",
+"src": "wiki"
+},
+"Lutra perspicillata": {
+"alt": [],
+"n": "江獭",
+"src": "wiki"
+},
+"Lutra sumatrana": {
+"alt": [],
+"n": "毛鼻水獭",
+"src": "wiki"
+},
+"Lutreolina crassicaudata": {
+"alt": [
+[
+"粗尾负鼠",
+"inat"
+]
+],
+"n": "粗尾獭负鼠",
+"src": "wiki"
+},
+"Lycalopex culpaeus": {
+"alt": [],
+"n": "山狐",
+"src": "wiki"
+},
+"Lycalopex fulvipes": {
+"alt": [],
+"n": "达尔文狐",
+"src": "wiki"
+},
+"Lycalopex grisea": {
+"alt": [
+[
+"南美灰狐",
+"inat"
+]
+],
+"n": "阿根廷狐",
+"src": "wiki"
+},
+"Lycalopex gymnocerca": {
+"alt": [],
+"n": "河狐",
+"src": "wiki"
+},
+"Lycalopex sechurae": {
+"alt": [],
+"n": "秘鲁狐",
+"src": "inat"
+},
+"Lycalopex vetula": {
+"alt": [
+[
+"巴西高地狐",
+"inat"
+]
+],
+"n": "高地狐",
+"src": "wiki"
+},
+"Lycaon pictus": {
+"alt": [],
+"n": "非洲野犬",
+"src": "wiki"
+},
+"Lyncodon patagonicus": {
+"alt": [],
+"n": "草原鼬",
+"src": "wiki"
+},
+"Lynx canadensis": {
+"alt": [],
+"n": "加拿大猞猁",
+"src": "wiki"
+},
+"Lynx lynx": {
+"alt": [
+[
+"欧亚猞猁",
+"inat"
+]
+],
+"n": "猞猁",
+"src": "col"
+},
+"Lynx pardinus": {
+"alt": [],
+"n": "伊比利亚猞猁",
+"src": "wiki"
+},
+"Lynx rufus": {
+"alt": [],
+"n": "短尾猫",
+"src": "wiki"
+},
+"Lyroderma lyra": {
+"alt": [],
+"n": "印度假吸血蝠",
+"src": "wiki"
+},
+"Macaca arctoides": {
+"alt": [
+[
+"短尾猴",
+"wiki"
+]
+],
+"n": "红面猴",
+"src": "col"
+},
+"Macaca assamensis": {
+"alt": [],
+"n": "熊猴",
+"src": "col"
+},
+"Macaca cyclopis": {
+"alt": [],
+"n": "台湾猕猴",
+"src": "col"
+},
+"Macaca fascicularis": {
+"alt": [
+[
+"长尾猕猴",
+"inat"
+]
+],
+"n": "食蟹猕猴",
+"src": "wiki"
+},
+"Macaca fuscata": {
+"alt": [],
+"n": "日本猕猴",
+"src": "wiki"
+},
+"Macaca hecki": {
+"alt": [],
+"n": "黑克猕猴",
+"src": "inat"
+},
+"Macaca leonina": {
+"alt": [
+[
+"北方豚尾猕猴",
+"wiki"
+]
+],
+"n": "北豚尾猴",
+"src": "col"
+},
+"Macaca leucogenys": {
+"alt": [],
+"n": "白颊猕猴",
+"src": "col"
+},
+"Macaca maura": {
+"alt": [],
+"n": "灰肢猕猴",
+"src": "inat"
+},
+"Macaca mulatta": {
+"alt": [
+[
+"普通猕猴",
+"wiki"
+]
+],
+"n": "猕猴",
+"src": "col"
+},
+"Macaca munzala": {
+"alt": [],
+"n": "藏南猕猴",
+"src": "col"
+},
+"Macaca nemestrina": {
+"alt": [
+[
+"南方豚尾猕猴",
+"inat"
+]
+],
+"n": "豚尾猕猴",
+"src": "wiki"
+},
+"Macaca nigra": {
+"alt": [
+[
+"黑冠猕猴",
+"inat"
+]
+],
+"n": "黑猴",
+"src": "wiki"
+},
+"Macaca nigrescens": {
+"alt": [],
+"n": "浅黑猕猴",
+"src": "inat"
+},
+"Macaca ochreata": {
+"alt": [],
+"n": "穿靴猕猴",
+"src": "wiki"
+},
+"Macaca pagensis": {
+"alt": [],
+"n": "明打威猕猴",
+"src": "wiki"
+},
+"Macaca radiata": {
+"alt": [],
+"n": "冠毛猕猴",
+"src": "inat"
+},
+"Macaca selai": {
+"alt": [],
+"n": "塞拉猕猴",
+"src": "inat"
+},
+"Macaca siberu": {
+"alt": [],
+"n": "西比路猕猴",
+"src": "wiki"
+},
+"Macaca silenus": {
+"alt": [],
+"n": "狮尾猴",
+"src": "wiki"
+},
+"Macaca sinica": {
+"alt": [],
+"n": "斯里兰卡猕猴",
+"src": "wiki"
+},
+"Macaca sylvanus": {
+"alt": [
+[
+"地中海猕猴",
+"inat"
+]
+],
+"n": "巴巴里猕猴",
+"src": "wiki"
+},
+"Macaca thibetana": {
+"alt": [],
+"n": "藏酋猴",
+"src": "col"
+},
+"Macaca tonkeana": {
+"alt": [],
+"n": "汤基猕猴",
+"src": "inat"
+},
+"Macrogalidia musschenbroekii": {
+"alt": [],
+"n": "马氏灵猫",
+"src": "wiki"
+},
+"Macroglossus sobrinus": {
+"alt": [],
+"n": "安氏长舌果蝠",
+"src": "col"
+},
+"Macropus fuliginosus": {
+"alt": [
+[
+"西部灰大袋鼠",
+"inat"
+]
+],
+"n": "西部灰袋鼠",
+"src": "wiki"
+},
+"Macropus giganteus": {
+"alt": [],
+"n": "东部灰大袋鼠",
+"src": "wiki"
+},
+"Macrotis lagotis": {
+"alt": [],
+"n": "兔耳袋狸",
+"src": "wiki"
+},
+"Macrotis leucura": {
+"alt": [],
+"n": "小兔形袋狸",
+"src": "wiki"
+},
+"Madoqua cavendishi": {
+"alt": [],
+"n": "卡文迪什犬羚",
+"src": "inat"
+},
+"Madoqua damarensis": {
+"alt": [],
+"n": "达马拉犬羚",
+"src": "inat"
+},
+"Madoqua guentheri": {
+"alt": [],
+"n": "艮氏犬羚",
+"src": "inat"
+},
+"Madoqua kirkii": {
+"alt": [],
+"n": "柯氏犬羚",
+"src": "wiki"
+},
+"Madoqua piacentinii": {
+"alt": [],
+"n": "皮氏犬羚",
+"src": "inat"
+},
+"Madoqua saltiana": {
+"alt": [],
+"n": "林犬羚",
+"src": "inat"
+},
+"Madoqua thomasi": {
+"alt": [],
+"n": "托马斯犬羚",
+"src": "inat"
+},
+"Makalata didelphoides": {
+"alt": [],
+"n": "胄树棘鼠",
+"src": "wiki"
+},
+"Mandrillus leucophaeus": {
+"alt": [],
+"n": "鬼狒",
+"src": "wiki"
+},
+"Mandrillus sphinx": {
+"alt": [],
+"n": "山魈",
+"src": "wiki"
+},
+"Manis aurita": {
+"alt": [],
+"n": "中华穿山甲",
+"src": "inat"
+},
+"Manis crassicaudata": {
+"alt": [],
+"n": "印度穿山甲",
+"src": "wiki"
+},
+"Manis culionensis": {
+"alt": [],
+"n": "菲律宾穿山甲",
+"src": "wiki"
+},
+"Manis javanica": {
+"alt": [
+[
+"马来亚穿山甲",
+"inat"
+]
+],
+"n": "马来穿山甲",
+"src": "col"
+},
+"Manis pentadactyla": {
+"alt": [],
+"n": "中华穿山甲",
+"src": "col"
+},
+"Marmosops handleyi": {
+"alt": [],
+"n": "汉氏细负鼠",
+"src": "wiki"
+},
+"Marmota baibacina": {
+"alt": [],
+"n": "灰旱獭",
+"src": "col"
+},
+"Marmota bobak": {
+"alt": [
+[
+"旱獭",
+"inat"
+]
+],
+"n": "草原旱獭",
+"src": "wiki"
+},
+"Marmota broweri": {
+"alt": [],
+"n": "阿拉斯加旱獭",
+"src": "wiki"
+},
+"Marmota caligata": {
+"alt": [],
+"n": "花白旱獭",
+"src": "inat"
+},
+"Marmota camtschatica": {
+"alt": [],
+"n": "堪察加旱獭",
+"src": "inat"
+},
+"Marmota caudata": {
+"alt": [],
+"n": "长尾旱獭",
+"src": "col"
+},
+"Marmota flaviventris": {
+"alt": [],
+"n": "黄腹旱獭",
+"src": "wiki"
+},
+"Marmota himalayana": {
+"alt": [],
+"n": "喜马拉雅旱獭",
+"src": "col"
+},
+"Marmota marmota": {
+"alt": [],
+"n": "阿尔卑斯旱獭",
+"src": "wiki"
+},
+"Marmota menzbieri": {
+"alt": [],
+"n": "门兹比尔旱獭",
+"src": "inat"
+},
+"Marmota monax": {
+"alt": [],
+"n": "美洲旱獭",
+"src": "wiki"
+},
+"Marmota olympus": {
+"alt": [],
+"n": "奥林匹亚旱獭",
+"src": "inat"
+},
+"Marmota sibirica": {
+"alt": [
+[
+"蒙古旱獭",
+"wiki"
+]
+],
+"n": "西伯利亚旱獭",
+"src": "col"
+},
+"Marmota vancouverensis": {
+"alt": [],
+"n": "温哥华岛旱獭",
+"src": "inat"
+},
+"Martes americana": {
+"alt": [],
+"n": "美洲貂",
+"src": "wiki"
+},
+"Martes caurina": {
+"alt": [],
+"n": "太平洋貂",
+"src": "inat"
+},
+"Martes flavigula": {
+"alt": [],
+"n": "黄喉貂",
+"src": "col"
+},
+"Martes foina": {
+"alt": [],
+"n": "石貂",
+"src": "col"
+},
+"Martes gwatkinsii": {
+"alt": [],
+"n": "格氏貂",
+"src": "wiki"
+},
+"Martes martes": {
+"alt": [],
+"n": "松貂",
+"src": "wiki"
+},
+"Martes melampus": {
+"alt": [],
+"n": "日本貂",
+"src": "inat"
+},
+"Martes zibellina": {
+"alt": [],
+"n": "紫貂",
+"src": "col"
+},
+"Massoutiera mzabi": {
+"alt": [],
+"n": "撒哈拉梳趾鼠",
+"src": "wiki"
+},
+"Mazama americana": {
+"alt": [],
+"n": "赤短角鹿",
+"src": "wiki"
+},
+"Mazama jucunda": {
+"alt": [],
+"n": "矮红短角鹿",
+"src": "inat"
+},
+"Mazama nanus": {
+"alt": [],
+"n": "倭短角鹿",
+"src": "inat"
+},
+"Mazama temama": {
+"alt": [],
+"n": "中美洲短角鹿",
+"src": "inat"
+},
+"Megaderma spasma": {
+"alt": [],
+"n": "马来假吸血蝠",
+"src": "col"
+},
+"Megaerops ecaudatus": {
+"alt": [],
+"n": "无尾果蝠",
+"src": "wiki"
+},
+"Megaerops niphanae": {
+"alt": [],
+"n": "泰国无尾果蝠",
+"src": "wiki"
+},
+"Megaladapis madagascariensis": {
+"alt": [],
+"n": "巨狐猴",
+"src": "wiki"
+},
+"Megalomys desmarestii": {
+"alt": [],
+"n": "安地列斯巨稻鼠",
+"src": "wiki"
+},
+"Megalomys luciae": {
+"alt": [],
+"n": "圣卢西亚巨稻鼠",
+"src": "wiki"
+},
+"Megaptera novaeangliae": {
+"alt": [],
+"n": "大翅鲸",
+"src": "col"
+},
+"Megascapheus bottae": {
+"alt": [],
+"n": "勃氏堆土鼠",
+"src": "inat"
+},
+"Meles amurensis": {
+"alt": [],
+"n": "亚洲狗獾",
+"src": "wiki"
+},
+"Meles anakuma": {
+"alt": [
+[
+"日本獾",
+"inat"
+]
+],
+"n": "日本狗獾",
+"src": "wiki"
+},
+"Meles canescens": {
+"alt": [],
+"n": "高加索狗獾",
+"src": "wiki"
+},
+"Meles leucurus": {
+"alt": [
+[
+"狗獾",
+"inat"
+]
+],
+"n": "亚洲狗獾",
+"src": "col"
+},
+"Meles meles": {
+"alt": [
+[
+"獾",
+"inat"
+]
+],
+"n": "欧洲狗獾",
+"src": "wiki"
+},
+"Mellivora capensis": {
+"alt": [],
+"n": "蜜獾",
+"src": "wiki"
+},
+"Melogale cucphuongensis": {
+"alt": [
+[
+"越南鼬獾",
+"wiki"
+],
+[
+"菊芳鼬獾",
+"inat"
+]
+],
+"n": "长尾鼬獾",
+"src": "col"
+},
+"Melogale everetti": {
+"alt": [],
+"n": "伊氏鼬獾",
+"src": "inat"
+},
+"Melogale moschata": {
+"alt": [],
+"n": "鼬獾",
+"src": "col"
+},
+"Melogale orientalis": {
+"alt": [],
+"n": "缅甸鼬獾",
+"src": "inat"
+},
+"Melogale personata": {
+"alt": [
+[
+"大齿鼬獾",
+"inat"
+]
+],
+"n": "缅甸鼬獾",
+"src": "col"
+},
+"Melogale subaurantiaca": {
+"alt": [],
+"n": "台湾鼬獾",
+"src": "inat"
+},
+"Melomys cervinipes": {
+"alt": [],
+"n": "黄足裸尾鼠",
+"src": "inat"
+},
+"Melomys rubicola": {
+"alt": [],
+"n": "珊瑚裸尾鼠",
+"src": "wiki"
+},
+"Melursus ursinus": {
+"alt": [],
+"n": "懒熊",
+"src": "wiki"
+},
+"Menetes berdmorei": {
+"alt": [
+[
+"条纹松鼠",
+"wiki"
+]
+],
+"n": "线松鼠",
+"src": "col"
+},
+"Mephitis macroura": {
+"alt": [],
+"n": "大尾臭鼬",
+"src": "inat"
+},
+"Mephitis mephitis": {
+"alt": [
+[
+"条纹臭鼬",
+"inat"
+]
+],
+"n": "臭鼬",
+"src": "wiki"
+},
+"Meriones hurrianae": {
+"alt": [],
+"n": "印度沙鼠",
+"src": "inat"
+},
+"Meriones libycus": {
+"alt": [],
+"n": "红尾沙鼠",
+"src": "col"
+},
+"Meriones meridianus": {
+"alt": [],
+"n": "子午沙鼠",
+"src": "col"
+},
+"Meriones psammophilus": {
+"alt": [],
+"n": "郑氏沙鼠",
+"src": "inat"
+},
+"Meriones tamariscinus": {
+"alt": [],
+"n": "柽柳沙鼠",
+"src": "col"
+},
+"Meriones unguiculatus": {
+"alt": [],
+"n": "长爪沙鼠",
+"src": "col"
+},
+"Mesechinus dauuricus": {
+"alt": [],
+"n": "达乌尔猬",
+"src": "col"
+},
+"Mesechinus hughi": {
+"alt": [
+[
+"林猬",
+"wiki"
+]
+],
+"n": "侯氏猬",
+"src": "col"
+},
+"Mesechinus miodon": {
+"alt": [],
+"n": "小齿猬",
+"src": "col"
+},
+"Mesechinus orientalis": {
+"alt": [
+[
+"华东林猬",
+"inat"
+]
+],
+"n": "东方林猬",
+"src": "col"
+},
+"Mesechinus wangi": {
+"alt": [],
+"n": "高黎贡林猬",
+"src": "col"
+},
+"Mesocapromys angelcabrerai": {
+"alt": [],
+"n": "卡布雷拉硬毛鼠",
+"src": "wiki"
+},
+"Mesocapromys sanfelipensis": {
+"alt": [],
+"n": "古巴粘巢硬毛鼠",
+"src": "wiki"
+},
+"Mesocricetus auratus": {
+"alt": [
+[
+"黄金仓鼠",
+"inat"
+]
+],
+"n": "叙利亚仓鼠",
+"src": "wiki"
+},
+"Mesocricetus brandti": {
+"alt": [],
+"n": "布氏中仓鼠",
+"src": "inat"
+},
+"Mesocricetus newtoni": {
+"alt": [],
+"n": "罗马尼亚仓鼠",
+"src": "inat"
+},
+"Mesocricetus raddei": {
+"alt": [],
+"n": "高加索中仓鼠",
+"src": "inat"
+},
+"Mesoplodon bidens": {
+"alt": [
+[
+"梭氏中喙鲸",
+"inat"
+]
+],
+"n": "索氏中喙鲸",
+"src": "wiki"
+},
+"Mesoplodon bowdoini": {
+"alt": [],
+"n": "安氏中喙鲸",
+"src": "wiki"
+},
+"Mesoplodon carlhubbsi": {
+"alt": [],
+"n": "哈氏中喙鲸",
+"src": "wiki"
+},
+"Mesoplodon densirostris": {
+"alt": [],
+"n": "柏氏中喙鲸",
+"src": "col"
+},
+"Mesoplodon eueu": {
+"alt": [],
+"n": "拉氏中喙鲸",
+"src": "inat"
+},
+"Mesoplodon europaeus": {
+"alt": [
+[
+"杰氏中喙鲸",
+"inat"
+]
+],
+"n": "热氏中喙鲸",
+"src": "wiki"
+},
+"Mesoplodon ginkgodens": {
+"alt": [],
+"n": "银杏齿中喙鲸",
+"src": "col"
+},
+"Mesoplodon grayi": {
+"alt": [
+[
+"哥氏中喙鲸",
+"inat"
+]
+],
+"n": "格氏中喙鲸",
+"src": "wiki"
+},
+"Mesoplodon hectori": {
+"alt": [
+[
+"贺氏中喙鲸",
+"inat"
+]
+],
+"n": "赫氏中喙鲸",
+"src": "wiki"
+},
+"Mesoplodon hotaula": {
+"alt": [],
+"n": "霍氏中喙鲸",
+"src": "inat"
+},
+"Mesoplodon layardii": {
+"alt": [],
+"n": "长齿中喙鲸",
+"src": "wiki"
+},
+"Mesoplodon mirus": {
+"alt": [],
+"n": "特鲁氏中喙鲸",
+"src": "wiki"
+},
+"Mesoplodon perrini": {
+"alt": [],
+"n": "佩氏中喙鲸",
+"src": "inat"
+},
+"Mesoplodon peruvianus": {
+"alt": [
+[
+"小中喙鲸",
+"inat"
+]
+],
+"n": "秘鲁中喙鲸",
+"src": "wiki"
+},
+"Mesoplodon stejnegeri": {
+"alt": [],
+"n": "史氏中喙鲸",
+"src": "wiki"
+},
+"Mesoplodon traversii": {
+"alt": [],
+"n": "铲齿中喙鲸",
+"src": "wiki"
+},
+"Mico argentatus": {
+"alt": [],
+"n": "银狨",
+"src": "inat"
+},
+"Mico chrysoleucos": {
+"alt": [],
+"n": "黄肢狨",
+"src": "inat"
+},
+"Mico emiliae": {
+"alt": [],
+"n": "艾氏狨",
+"src": "inat"
+},
+"Mico humeralifer": {
+"alt": [],
+"n": "白肩狨",
+"src": "inat"
+},
+"Mico intermedius": {
+"alt": [],
+"n": "贺氏狨",
+"src": "inat"
+},
+"Mico leucippe": {
+"alt": [],
+"n": "白狨",
+"src": "inat"
+},
+"Mico marcai": {
+"alt": [],
+"n": "马氏狨",
+"src": "inat"
+},
+"Mico melanurus": {
+"alt": [],
+"n": "黑尾狨",
+"src": "inat"
+},
+"Mico munduruku": {
+"alt": [],
+"n": "蒙杜鲁库狨猴",
+"src": "inat"
+},
+"Mico nigriceps": {
+"alt": [],
+"n": "黑头狨",
+"src": "inat"
+},
+"Microcebus arnholdi": {
+"alt": [],
+"n": "阿诺德倭狐猴",
+"src": "inat"
+},
+"Microcebus berthae": {
+"alt": [],
+"n": "贝氏倭狐猴",
+"src": "inat"
+},
+"Microcebus danfossi": {
+"alt": [],
+"n": "丹佛斯倭狐猴",
+"src": "inat"
+},
+"Microcebus gerpi": {
+"alt": [],
+"n": "赫佩倭狐猴",
+"src": "inat"
+},
+"Microcebus griseorufus": {
+"alt": [],
+"n": "红灰倭狐猴",
+"src": "inat"
+},
+"Microcebus jollyae": {
+"alt": [],
+"n": "乔利倭狐猴",
+"src": "inat"
+},
+"Microcebus lehilahytsara": {
+"alt": [],
+"n": "古德曼倭狐猴",
+"src": "inat"
+},
+"Microcebus macarthurii": {
+"alt": [],
+"n": "麦克阿瑟倭狐猴",
+"src": "inat"
+},
+"Microcebus mamiratra": {
+"alt": [],
+"n": "克莱尔倭狐猴",
+"src": "inat"
+},
+"Microcebus margotmarshae": {
+"alt": [],
+"n": "玛戈马什倭狐猴",
+"src": "inat"
+},
+"Microcebus murinus": {
+"alt": [
+[
+"小嘴狐猴",
+"inat"
+]
+],
+"n": "倭狐猴",
+"src": "wiki"
+},
+"Microcebus myoxinus": {
+"alt": [],
+"n": "侏儒倭狐猴",
+"src": "inat"
+},
+"Microcebus rufus": {
+"alt": [],
+"n": "赤褐倭狐猴",
+"src": "inat"
+},
+"Microcebus sambiranensis": {
+"alt": [],
+"n": "桑河倭狐猴",
+"src": "inat"
+},
+"Microcebus simmonsi": {
+"alt": [],
+"n": "西蒙倭狐猴",
+"src": "inat"
+},
+"Microcebus tanosi": {
+"alt": [],
+"n": "塔诺西倭狐猴",
+"src": "inat"
+},
+"Microcebus tavaratra": {
+"alt": [],
+"n": "北赤褐倭狐猴",
+"src": "inat"
+},
+"Microdillus peeli": {
+"alt": [],
+"n": "索马里侏儒沙鼠",
+"src": "wiki"
+},
+"Micromys erythrotis": {
+"alt": [],
+"n": "红耳巢鼠",
+"src": "col"
+},
+"Micromys minutus": {
+"alt": [],
+"n": "巢鼠",
+"src": "col"
+},
+"Micromys pygmaeus": {
+"alt": [],
+"n": "四川巢鼠",
+"src": "col"
+},
+"Microsciurus alfari": {
+"alt": [],
+"n": "中美倭松鼠",
+"src": "inat"
+},
+"Microsciurus flaviventer": {
+"alt": [],
+"n": "黄腹倭松鼠",
+"src": "inat"
+},
+"Microsciurus mimulus": {
+"alt": [],
+"n": "西方倭松鼠",
+"src": "inat"
+},
+"Microsciurus santanderensis": {
+"alt": [],
+"n": "圣塔倭松鼠",
+"src": "inat"
+},
+"Microtus agrestis": {
+"alt": [],
+"n": "黑田鼠",
+"src": "col"
+},
+"Microtus arvalis": {
+"alt": [],
+"n": "普通田鼠",
+"src": "wiki"
+},
+"Microtus cabrerae": {
+"alt": [],
+"n": "卡氏田鼠",
+"src": "inat"
+},
+"Microtus californicus": {
+"alt": [],
+"n": "加州田鼠",
+"src": "inat"
+},
+"Microtus daghestanicus": {
+"alt": [],
+"n": "达吉斯坦松田鼠",
+"src": "wiki"
+},
+"Microtus ilaeus": {
+"alt": [],
+"n": "伊犁田鼠",
+"src": "col"
+},
+"Microtus lavernedii": {
+"alt": [],
+"n": "黑田鼠",
+"src": "wiki"
+},
+"Microtus obscurus": {
+"alt": [],
+"n": "普通田鼠",
+"src": "wiki"
+},
+"Microtus pennsylvanicus": {
+"alt": [],
+"n": "草原田鼠",
+"src": "inat"
+},
+"Microtus rozianus": {
+"alt": [],
+"n": "黑田鼠",
+"src": "wiki"
+},
+"Microtus socialis": {
+"alt": [],
+"n": "社田鼠",
+"src": "col"
+},
+"Microtus xanthognathus": {
+"alt": [],
+"n": "黄颊田鼠",
+"src": "inat"
+},
+"Microtus yuldaschi": {
+"alt": [],
+"n": "帕米尔松田鼠",
+"src": "inat"
+},
+"Mictomicrotus liangshanensis": {
+"alt": [],
+"n": "凉山沟牙田鼠",
+"src": "inat"
+},
+"Mictomys borealis": {
+"alt": [],
+"n": "北泽旅鼠",
+"src": "inat"
+},
+"Miniopterus fuliginosus": {
+"alt": [],
+"n": "亚洲长翼蝠",
+"src": "col"
+},
+"Miniopterus fuscus": {
+"alt": [],
+"n": "琉球长翼蝠",
+"src": "inat"
+},
+"Miniopterus magnater": {
+"alt": [
+[
+"几内亚长翼蝠",
+"wiki"
+]
+],
+"n": "大长翼蝠",
+"src": "col"
+},
+"Miniopterus pusillus": {
+"alt": [],
+"n": "南长翼蝠",
+"src": "col"
+},
+"Miniopterus schreibersii": {
+"alt": [
+[
+"普通长翼蝠",
+"inat"
+]
+],
+"n": "长翼蝠",
+"src": "wiki"
+},
+"Miopithecus ogouensis": {
+"alt": [],
+"n": "加蓬侏长尾猴",
+"src": "inat"
+},
+"Miopithecus talapoin": {
+"alt": [],
+"n": "侏长尾猴",
+"src": "inat"
+},
+"Mirostrellus joffrei": {
+"alt": [],
+"n": "霞飞蝠",
+"src": "inat"
+},
+"Mirounga angustirostris": {
+"alt": [],
+"n": "北象海豹",
+"src": "wiki"
+},
+"Mirounga leonina": {
+"alt": [],
+"n": "南象海豹",
+"src": "wiki"
+},
+"Mirza coquereli": {
+"alt": [],
+"n": "科氏倭狐猴",
+"src": "inat"
+},
+"Mogera hainana": {
+"alt": [
+[
+"华南缺齿鼹",
+"inat"
+]
+],
+"n": "海南缺齿鼹",
+"src": "col"
+},
+"Mogera imaizumii": {
+"alt": [],
+"n": "东日本鼹鼠",
+"src": "inat"
+},
+"Mogera insularis": {
+"alt": [
+[
+"小缺齿鼹",
+"wiki"
+]
+],
+"n": "海岛缺齿鼹",
+"src": "col"
+},
+"Mogera kanoana": {
+"alt": [
+[
+"台湾高山鼹鼠",
+"wiki"
+]
+],
+"n": "台湾缺齿鼹",
+"src": "col"
+},
+"Mogera latouchei": {
+"alt": [],
+"n": "华南缺齿鼹",
+"src": "col"
+},
+"Mogera robusta": {
+"alt": [
+[
+"壮鼹",
+"wiki"
+],
+[
+"缺齿鼹",
+"inat"
+]
+],
+"n": "大缺齿鼹",
+"src": "col"
+},
+"Mogera uchidai": {
+"alt": [
+[
+"钓鱼岛鼹",
+"inat"
+]
+],
+"n": "钓鱼台鼹",
+"src": "wiki"
+},
+"Mogera wogura": {
+"alt": [
+[
+"小缺齿鼹",
+"inat"
+]
+],
+"n": "日本缺齿鼹",
+"src": "wiki"
+},
+"Monachus monachus": {
+"alt": [
+[
+"僧海豹",
+"inat"
+]
+],
+"n": "地中海僧海豹",
+"src": "wiki"
+},
+"Monodelphis unistriata": {
+"alt": [],
+"n": "单带短尾负鼠",
+"src": "wiki"
+},
+"Monodon monoceros": {
+"alt": [
+[
+"一角鲸",
+"inat"
+]
+],
+"n": "独角鲸",
+"src": "wiki"
+},
+"Mops plicatus": {
+"alt": [],
+"n": "皱唇犬吻蝠",
+"src": "wiki"
+},
+"Mormopterus acetabulosus": {
+"alt": [],
+"n": "纳塔尔犬吻蝠",
+"src": "inat"
+},
+"Moschiola indica": {
+"alt": [],
+"n": "印度斑鼷鹿",
+"src": "inat"
+},
+"Moschiola kathygre": {
+"alt": [],
+"n": "黄纹鼷鹿",
+"src": "inat"
+},
+"Moschiola meminna": {
+"alt": [],
+"n": "斑鼷鹿",
+"src": "inat"
+},
+"Moschus anhuiensis": {
+"alt": [],
+"n": "安徽麝",
+"src": "col"
+},
+"Moschus berezovskii": {
+"alt": [],
+"n": "林麝",
+"src": "col"
+},
+"Moschus chrysogaster": {
+"alt": [],
+"n": "马麝",
+"src": "col"
+},
+"Moschus cupreus": {
+"alt": [],
+"n": "克什米尔麝",
+"src": "inat"
+},
+"Moschus fuscus": {
+"alt": [],
+"n": "黑麝",
+"src": "col"
+},
+"Moschus leucogaster": {
+"alt": [],
+"n": "喜马拉雅麝",
+"src": "col"
+},
+"Moschus moschiferus": {
+"alt": [],
+"n": "原麝",
+"src": "col"
+},
+"Mungos gambianus": {
+"alt": [],
+"n": "冈比亚缟獴",
+"src": "inat"
+},
+"Mungos mungo": {
+"alt": [],
+"n": "缟獴",
+"src": "wiki"
+},
+"Mungotictis decemlineata": {
+"alt": [],
+"n": "窄纹獴",
+"src": "wiki"
+},
+"Muntiacus atherodes": {
+"alt": [],
+"n": "婆罗洲黄麂",
+"src": "inat"
+},
+"Muntiacus crinifrons": {
+"alt": [],
+"n": "黑麂",
+"src": "col"
+},
+"Muntiacus feae": {
+"alt": [],
+"n": "菲氏麂",
+"src": "col"
+},
+"Muntiacus gongshanensis": {
+"alt": [],
+"n": "贡山麂",
+"src": "col"
+},
+"Muntiacus muntjak": {
+"alt": [
+[
+"苏门达腊麂",
+"inat"
+]
+],
+"n": "赤麂",
+"src": "wiki"
+},
+"Muntiacus puhoatensis": {
+"alt": [],
+"n": "朴氏麂",
+"src": "inat"
+},
+"Muntiacus putaoensis": {
+"alt": [],
+"n": "叶麂",
+"src": "wiki"
+},
+"Muntiacus reevesi": {
+"alt": [
+[
+"山羌",
+"wiki"
+]
+],
+"n": "小麂",
+"src": "col"
+},
+"Muntiacus rooseveltorum": {
+"alt": [],
+"n": "罗氏麂",
+"src": "inat"
+},
+"Muntiacus truongsonensis": {
+"alt": [],
+"n": "长山麂",
+"src": "inat"
+},
+"Muntiacus vaginalis": {
+"alt": [],
+"n": "赤麂",
+"src": "col"
+},
+"Muntiacus vuquangensis": {
+"alt": [
+[
+"大麂",
+"inat"
+]
+],
+"n": "越南大麂",
+"src": "wiki"
+},
+"Murina aurata": {
+"alt": [
+[
+"小管鼻蝠",
+"wiki"
+]
+],
+"n": "金管鼻蝠",
+"src": "col"
+},
+"Murina bicolor": {
+"alt": [],
+"n": "黄胸管鼻蝠",
+"src": "col"
+},
+"Murina chrysochaetes": {
+"alt": [],
+"n": "金毛管鼻蝠",
+"src": "col"
+},
+"Murina cyclotis": {
+"alt": [
+[
+"管鼻蝠",
+"inat"
+]
+],
+"n": "圆耳管鼻蝠",
+"src": "col"
+},
+"Murina eleryi": {
+"alt": [],
+"n": "艾氏管鼻蝠",
+"src": "col"
+},
+"Murina feae": {
+"alt": [],
+"n": "菲氏管鼻蝠",
+"src": "col"
+},
+"Murina fusca": {
+"alt": [
+[
+"东北管鼻蝠",
+"wiki"
+]
+],
+"n": "暗色管鼻蝠",
+"src": "col"
+},
+"Murina gracilis": {
+"alt": [],
+"n": "姬管鼻蝠",
+"src": "col"
+},
+"Murina harrisoni": {
+"alt": [],
+"n": "哈氏管鼻蝠",
+"src": "col"
+},
+"Murina hilgendorfi": {
+"alt": [],
+"n": "东北管鼻蝠",
+"src": "col"
+},
+"Murina huttonii": {
+"alt": [],
+"n": "中管鼻蝠",
+"src": "col"
+},
+"Murina jinchui": {
+"alt": [],
+"n": "锦矗管鼻蝠",
+"src": "col"
+},
+"Murina leucogaster": {
+"alt": [],
+"n": "白腹管鼻蝠",
+"src": "col"
+},
+"Murina liboensis": {
+"alt": [],
+"n": "荔波管鼻蝠",
+"src": "col"
+},
+"Murina lorelieae": {
+"alt": [],
+"n": "罗蕾莱管鼻蝠",
+"src": "col"
+},
+"Murina puta": {
+"alt": [],
+"n": "台湾管鼻蝠",
+"src": "col"
+},
+"Murina recondita": {
+"alt": [],
+"n": "隐姬管鼻蝠",
+"src": "col"
+},
+"Murina shuipuensis": {
+"alt": [],
+"n": "水甫管鼻蝠",
+"src": "col"
+},
+"Murina tubinaris": {
+"alt": [],
+"n": "克什米尔管鼻蝠",
+"src": "inat"
+},
+"Murina ussuriensis": {
+"alt": [],
+"n": "乌苏里管鼻蝠",
+"src": "col"
+},
+"Murina yuanyang": {
+"alt": [],
+"n": "元阳管鼻蝠",
+"src": "col"
+},
+"Murina yushuensis": {
+"alt": [],
+"n": "玉树管鼻蝠",
+"src": "col"
+},
+"Mus booduga": {
+"alt": [],
+"n": "印度小鼠",
+"src": "inat"
+},
+"Mus caroli": {
+"alt": [
+[
+"田鼷鼠",
+"wiki"
+]
+],
+"n": "卡氏小鼠",
+"src": "col"
+},
+"Mus cervicolor": {
+"alt": [
+[
+"仔鹿鼠",
+"wiki"
+]
+],
+"n": "仔鹿小鼠",
+"src": "col"
+},
+"Mus cookii": {
+"alt": [],
+"n": "丛林小鼠",
+"src": "col"
+},
+"Mus famulus": {
+"alt": [],
+"n": "丛林鼠",
+"src": "wiki"
+},
+"Mus minutoides": {
+"alt": [],
+"n": "非洲侏儒鼠",
+"src": "wiki"
+},
+"Mus musculus": {
+"alt": [
+[
+"小鼠",
+"inat"
+]
+],
+"n": "小家鼠",
+"src": "col"
+},
+"Mus pahari": {
+"alt": [],
+"n": "锡金小鼠",
+"src": "col"
+},
+"Mus phillipsi": {
+"alt": [],
+"n": "菲氏小鼠",
+"src": "wiki"
+},
+"Mus shortridgei": {
+"alt": [],
+"n": "肖氏小家鼠",
+"src": "inat"
+},
+"Muscardinus avellanarius": {
+"alt": [],
+"n": "榛睡鼠",
+"src": "wiki"
+},
+"Mustela aistoodonnivalis": {
+"alt": [],
+"n": "缺齿伶鼬",
+"src": "col"
+},
+"Mustela altaica": {
+"alt": [],
+"n": "香鼬",
+"src": "col"
+},
+"Mustela erminea": {
+"alt": [],
+"n": "白鼬",
+"src": "wiki"
+},
+"Mustela eversmanii": {
+"alt": [],
+"n": "艾鼬",
+"src": "col"
+},
+"Mustela furo": {
+"alt": [],
+"n": "雪貂",
+"src": "wiki"
+},
+"Mustela haidarum": {
+"alt": [],
+"n": "海达鼬",
+"src": "inat"
+},
+"Mustela itatsi": {
+"alt": [],
+"n": "日本鼬",
+"src": "inat"
+},
+"Mustela kathiah": {
+"alt": [],
+"n": "黄腹鼬",
+"src": "col"
+},
+"Mustela lutreola": {
+"alt": [
+[
+"欧洲鼬",
+"inat"
+]
+],
+"n": "欧洲水鼬",
+"src": "wiki"
+},
+"Mustela lutreolina": {
+"alt": [],
+"n": "印尼山鼬",
+"src": "inat"
+},
+"Mustela mopbie": {
+"alt": [],
+"n": "马边鼬",
+"src": "inat"
+},
+"Mustela nigripes": {
+"alt": [],
+"n": "黑足鼬",
+"src": "wiki"
+},
+"Mustela nivalis": {
+"alt": [],
+"n": "伶鼬",
+"src": "col"
+},
+"Mustela nudipes": {
+"alt": [],
+"n": "马来鼬",
+"src": "inat"
+},
+"Mustela putorius": {
+"alt": [
+[
+"林鼬",
+"inat"
+]
+],
+"n": "欧洲鼬",
+"src": "wiki"
+},
+"Mustela richardsonii": {
+"alt": [],
+"n": "美洲鼬",
+"src": "inat"
+},
+"Mustela sibirica": {
+"alt": [],
+"n": "黄鼬",
+"src": "col"
+},
+"Mustela strigidorsa": {
+"alt": [],
+"n": "纹鼬",
+"src": "col"
+},
+"Mydaus javanensis": {
+"alt": [],
+"n": "巽他臭獾",
+"src": "inat"
+},
+"Mydaus marchei": {
+"alt": [],
+"n": "臭獾",
+"src": "inat"
+},
+"Myocastor coypus": {
+"alt": [],
+"n": "海狸鼠",
+"src": "wiki"
+},
+"Myoictis melas": {
+"alt": [],
+"n": "三纹袋鼬",
+"src": "wiki"
+},
+"Myopus schisticolor": {
+"alt": [
+[
+"黑足旅鼠",
+"wiki"
+]
+],
+"n": "林旅鼠",
+"src": "col"
+},
+"Myosciurus pumilio": {
+"alt": [],
+"n": "非洲小松鼠",
+"src": "wiki"
+},
+"Myospalax aspalax": {
+"alt": [],
+"n": "草原鼢鼠",
+"src": "col"
+},
+"Myospalax epsilanus": {
+"alt": [],
+"n": "东北鼢鼠",
+"src": "wiki"
+},
+"Myospalax myospalax": {
+"alt": [],
+"n": "阿尔泰鼢鼠",
+"src": "wiki"
+},
+"Myospalax psilurus": {
+"alt": [],
+"n": "东北鼢鼠",
+"src": "col"
+},
+"Myotis adversus": {
+"alt": [],
+"n": "郝氏鼠耳蝠",
+"src": "wiki"
+},
+"Myotis altarium": {
+"alt": [],
+"n": "西南鼠耳蝠",
+"src": "col"
+},
+"Myotis annectans": {
+"alt": [],
+"n": "缺齿鼠耳蝠",
+"src": "col"
+},
+"Myotis attenboroughi": {
+"alt": [],
+"n": "艾登堡鼠耳蝠",
+"src": "wiki"
+},
+"Myotis badius": {
+"alt": [],
+"n": "栗鼠耳蝠",
+"src": "col"
+},
+"Myotis blythii": {
+"alt": [
+[
+"尖耳鼠耳蝠",
+"inat"
+]
+],
+"n": "狭耳鼠耳蝠",
+"src": "col"
+},
+"Myotis bombinus": {
+"alt": [
+[
+"嗡声鼠耳蝠",
+"inat"
+]
+],
+"n": "远东鼠耳蝠",
+"src": "col"
+},
+"Myotis brandtii": {
+"alt": [],
+"n": "布氏鼠耳蝠",
+"src": "wiki"
+},
+"Myotis capaccinii": {
+"alt": [],
+"n": "节鼠耳蝠",
+"src": "wiki"
+},
+"Myotis chinensis": {
+"alt": [],
+"n": "中华鼠耳蝠",
+"src": "col"
+},
+"Myotis dasycneme": {
+"alt": [
+[
+"沼泽鼠耳蝠",
+"inat"
+]
+],
+"n": "沼鼠耳蝠",
+"src": "wiki"
+},
+"Myotis daubentonii": {
+"alt": [],
+"n": "水鼠耳蝠",
+"src": "wiki"
+},
+"Myotis davidii": {
+"alt": [],
+"n": "大卫鼠耳蝠",
+"src": "col"
+},
+"Myotis fimbriatus": {
+"alt": [],
+"n": "毛腿鼠耳蝠",
+"src": "col"
+},
+"Myotis formosus": {
+"alt": [
+[
+"绯鼠耳蝠",
+"wiki"
+]
+],
+"n": "金黄鼠耳蝠",
+"src": "col"
+},
+"Myotis frater": {
+"alt": [],
+"n": "长尾鼠耳蝠",
+"src": "col"
+},
+"Myotis hasseltii": {
+"alt": [],
+"n": "小巨足鼠耳蝠",
+"src": "col"
+},
+"Myotis horsfieldii": {
+"alt": [
+[
+"爪哇鼠耳蝠",
+"wiki"
+]
+],
+"n": "霍氏鼠耳蝠",
+"src": "col"
+},
+"Myotis hoveli": {
+"alt": [],
+"n": "纳氏鼠耳蝠",
+"src": "wiki"
+},
+"Myotis ikonnikovi": {
+"alt": [],
+"n": "伊氏鼠耳蝠",
+"src": "col"
+},
+"Myotis indochinensis": {
+"alt": [],
+"n": "印支鼠耳蝠",
+"src": "col"
+},
+"Myotis laniger": {
+"alt": [
+[
+"绒鼠耳蝠",
+"inat"
+]
+],
+"n": "华南水鼠耳蝠",
+"src": "col"
+},
+"Myotis longipes": {
+"alt": [],
+"n": "长指鼠耳蝠",
+"src": "wiki"
+},
+"Myotis lucifugus": {
+"alt": [
+[
+"莹鼠耳蝠",
+"inat"
+]
+],
+"n": "小棕蝠",
+"src": "wiki"
+},
+"Myotis macrodactylus": {
+"alt": [
+[
+"日本鼠耳蝠",
+"wiki"
+]
+],
+"n": "大趾鼠耳蝠",
+"src": "col"
+},
+"Myotis montivagus": {
+"alt": [
+[
+"云南鼠耳蝠",
+"wiki"
+]
+],
+"n": "山地鼠耳蝠",
+"src": "col"
+},
+"Myotis muricola": {
+"alt": [
+[
+"喜马拉雅鼠耳蝠",
+"wiki"
+]
+],
+"n": "喜山鼠耳蝠",
+"src": "col"
+},
+"Myotis myotis": {
+"alt": [],
+"n": "大鼠耳蝠",
+"src": "wiki"
+},
+"Myotis mystacinus": {
+"alt": [],
+"n": "须鼠耳蝠",
+"src": "wiki"
+},
+"Myotis nattereri": {
+"alt": [],
+"n": "纳氏鼠耳蝠",
+"src": "wiki"
+},
+"Myotis nipalensis": {
+"alt": [],
+"n": "尼泊尔鼠耳蝠",
+"src": "wiki"
+},
+"Myotis pequinius": {
+"alt": [],
+"n": "北京鼠耳蝠",
+"src": "col"
+},
+"Myotis petax": {
+"alt": [],
+"n": "东亚水鼠耳蝠",
+"src": "col"
+},
+"Myotis pilosus": {
+"alt": [],
+"n": "大足鼠耳蝠",
+"src": "col"
+},
+"Myotis rufoniger": {
+"alt": [],
+"n": "渡濑氏鼠耳蝠",
+"src": "col"
+},
+"Myotis secundus": {
+"alt": [],
+"n": "长趾鼠耳蝠",
+"src": "inat"
+},
+"Myotis sicarius": {
+"alt": [],
+"n": "刺鼠耳蝠",
+"src": "inat"
+},
+"Myotis siligorensis": {
+"alt": [],
+"n": "高颅鼠耳蝠",
+"src": "wiki"
+},
+"Myotis soror": {
+"alt": [],
+"n": "红棕鼠耳蝠",
+"src": "inat"
+},
+"Myotis tschuliensis": {
+"alt": [],
+"n": "纳氏鼠耳蝠",
+"src": "wiki"
+},
+"Myrmecobius fasciatus": {
+"alt": [],
+"n": "袋食蚁兽",
+"src": "wiki"
+},
+"Myrmecophaga tridactyla": {
+"alt": [],
+"n": "大食蚁兽",
+"src": "wiki"
+},
+"Mystacina robusta": {
+"alt": [],
+"n": "强壮短尾蝠",
+"src": "wiki"
+},
+"Naemorhedus baileyi": {
+"alt": [
+[
+"红斑羚",
+"wiki"
+]
+],
+"n": "赤斑羚",
+"src": "col"
+},
+"Naemorhedus caudatus": {
+"alt": [],
+"n": "长尾斑羚",
+"src": "col"
+},
+"Naemorhedus cranbrooki": {
+"alt": [],
+"n": "红斑羚",
+"src": "wiki"
+},
+"Naemorhedus evansi": {
+"alt": [
+[
+"华南山羚",
+"wiki"
+]
+],
+"n": "缅甸斑羚",
+"src": "col"
+},
+"Naemorhedus goral": {
+"alt": [],
+"n": "喜马拉雅斑羚",
+"src": "col"
+},
+"Naemorhedus griseus": {
+"alt": [
+[
+"华南山羚",
+"wiki"
+]
+],
+"n": "中华斑羚",
+"src": "col"
+},
+"Nandinia binotata": {
+"alt": [
+[
+"双斑狸",
+"inat"
+]
+],
+"n": "非洲椰子猫",
+"src": "wiki"
+},
+"Nanger dama": {
+"alt": [
+[
+"鹿瞪羚",
+"inat"
+]
+],
+"n": "苍羚",
+"src": "wiki"
+},
+"Nanger granti": {
+"alt": [],
+"n": "葛氏瞪羚",
+"src": "wiki"
+},
+"Nanger notatus": {
+"alt": [],
+"n": "葛氏瞪羚",
+"src": "wiki"
+},
+"Nanger petersii": {
+"alt": [],
+"n": "葛氏瞪羚",
+"src": "wiki"
+},
+"Nanger soemmerringii": {
+"alt": [],
+"n": "索马里苍羚",
+"src": "inat"
+},
+"Nannosciurus melanotis": {
+"alt": [],
+"n": "黑耳矮松鼠",
+"src": "wiki"
+},
+"Nanonycteris veldkampii": {
+"alt": [],
+"n": "侏果蝠",
+"src": "wiki"
+},
+"Napaeozapus insignis": {
+"alt": [],
+"n": "缘木林跳鼠",
+"src": "wiki"
+},
+"Nasalis larvatus": {
+"alt": [],
+"n": "长鼻猴",
+"src": "wiki"
+},
+"Nasua narica": {
+"alt": [],
+"n": "白鼻浣熊",
+"src": "wiki"
+},
+"Nasua nasua": {
+"alt": [
+[
+"南浣熊",
+"inat"
+]
+],
+"n": "南美浣熊",
+"src": "wiki"
+},
+"Nasua olivacea": {
+"alt": [],
+"n": "长鼻浣熊",
+"src": "wiki"
+},
+"Natalus mexicanus": {
+"alt": [],
+"n": "墨西哥长腿蝠",
+"src": "inat"
+},
+"Nectogale elegans": {
+"alt": [
+[
+"蹼小麝鼩",
+"wiki"
+]
+],
+"n": "蹼足鼩",
+"src": "col"
+},
+"Neodon bershulaensis": {
+"alt": [],
+"n": "伯舒拉松田鼠",
+"src": "col"
+},
+"Neodon bomiensis": {
+"alt": [],
+"n": "波密松田鼠",
+"src": "col"
+},
+"Neodon chayuensis": {
+"alt": [],
+"n": "察隅松田鼠",
+"src": "col"
+},
+"Neodon clarkei": {
+"alt": [
+[
+"克氏田鼠",
+"wiki"
+]
+],
+"n": "克氏松田鼠",
+"src": "col"
+},
+"Neodon forresti": {
+"alt": [],
+"n": "云南松田鼠",
+"src": "col"
+},
+"Neodon fuscus": {
+"alt": [],
+"n": "青海松田鼠",
+"src": "col"
+},
+"Neodon irene": {
+"alt": [],
+"n": "高原松田鼠",
+"src": "col"
+},
+"Neodon leucurus": {
+"alt": [],
+"n": "白尾松田鼠",
+"src": "col"
+},
+"Neodon liaoruii": {
+"alt": [],
+"n": "廖氏松田鼠",
+"src": "col"
+},
+"Neodon linzhiensis": {
+"alt": [],
+"n": "林芝松田鼠",
+"src": "col"
+},
+"Neodon medogensis": {
+"alt": [],
+"n": "墨脱松田鼠",
+"src": "col"
+},
+"Neodon namchabarwaensis": {
+"alt": [],
+"n": "南迦巴瓦松田鼠",
+"src": "col"
+},
+"Neodon nyalamensis": {
+"alt": [],
+"n": "聂拉木松田鼠",
+"src": "col"
+},
+"Neodon shergylaensis": {
+"alt": [],
+"n": "色季拉松田鼠",
+"src": "col"
+},
+"Neodon sikimensis": {
+"alt": [],
+"n": "锡金松田鼠",
+"src": "col"
+},
+"Neofelis diardi": {
+"alt": [
+[
+"马来云豹",
+"inat"
+]
+],
+"n": "巽他云豹",
+"src": "wiki"
+},
+"Neofelis nebulosa": {
+"alt": [],
+"n": "云豹",
+"src": "col"
+},
+"Neofiber alleni": {
+"alt": [],
+"n": "圆尾麝鼠",
+"src": "wiki"
+},
+"Neogale africana": {
+"alt": [],
+"n": "亚马逊鼬",
+"src": "inat"
+},
+"Neogale felipei": {
+"alt": [],
+"n": "南美山鼬",
+"src": "inat"
+},
+"Neogale frenata": {
+"alt": [],
+"n": "长尾鼬",
+"src": "inat"
+},
+"Neogale macrodon": {
+"alt": [],
+"n": "海貂",
+"src": "wiki"
+},
+"Neogale vison": {
+"alt": [],
+"n": "美洲水鼬",
+"src": "wiki"
+},
+"Neohylomys hainanensis": {
+"alt": [
+[
+"海南新毛猬",
+"wiki"
+]
+],
+"n": "海南毛猬",
+"src": "col"
+},
+"Neomonachus schauinslandi": {
+"alt": [],
+"n": "夏威夷僧海豹",
+"src": "wiki"
+},
+"Neomonachus tropicalis": {
+"alt": [],
+"n": "加勒比僧海豹",
+"src": "wiki"
+},
+"Neomys fodiens": {
+"alt": [],
+"n": "水鼩鼱",
+"src": "col"
+},
+"Neophoca cinerea": {
+"alt": [],
+"n": "澳洲海狮",
+"src": "wiki"
+},
+"Neophocaena asiaeorientalis": {
+"alt": [
+[
+"窄脊江豚",
+"wiki"
+]
+],
+"n": "长江江豚",
+"src": "col"
+},
+"Neophocaena phocaenoides": {
+"alt": [
+[
+"印度洋江豚",
+"inat"
+]
+],
+"n": "印太江豚",
+"src": "col"
+},
+"Neophocaena sunameri": {
+"alt": [],
+"n": "东亚江豚",
+"src": "col"
+},
+"Neopteryx frosti": {
+"alt": [],
+"n": "细齿狐蝠",
+"src": "wiki"
+},
+"Neoromicia zuluensis": {
+"alt": [],
+"n": "祖鲁棕蝠",
+"src": "wiki"
+},
+"Neotamias alpinus": {
+"alt": [],
+"n": "高山花栗鼠",
+"src": "inat"
+},
+"Neotamias amoenus": {
+"alt": [],
+"n": "黄松花栗鼠",
+"src": "wiki"
+},
+"Neotamias bulleri": {
+"alt": [],
+"n": "布勒花栗鼠",
+"src": "inat"
+},
+"Neotamias canipes": {
+"alt": [],
+"n": "灰足花栗鼠",
+"src": "inat"
+},
+"Neotamias cinereicollis": {
+"alt": [],
+"n": "灰领花栗鼠",
+"src": "inat"
+},
+"Neotamias dorsalis": {
+"alt": [],
+"n": "克里夫花栗鼠",
+"src": "inat"
+},
+"Neotamias durangae": {
+"alt": [],
+"n": "杜兰戈花栗鼠",
+"src": "inat"
+},
+"Neotamias merriami": {
+"alt": [],
+"n": "梅里亚姆花栗鼠",
+"src": "inat"
+},
+"Neotamias minimus": {
+"alt": [],
+"n": "侏花鼠",
+"src": "inat"
+},
+"Neotamias obscurus": {
+"alt": [],
+"n": "加州花栗鼠",
+"src": "inat"
+},
+"Neotamias palmeri": {
+"alt": [],
+"n": "帕尔默花栗鼠",
+"src": "inat"
+},
+"Neotamias panamintinus": {
+"alt": [],
+"n": "帕纳明特花栗鼠",
+"src": "inat"
+},
+"Neotamias quadrimaculatus": {
+"alt": [],
+"n": "长耳花栗鼠",
+"src": "inat"
+},
+"Neotamias quadrivittatus": {
+"alt": [],
+"n": "风琴山花栗鼠",
+"src": "inat"
+},
+"Neotamias ruficaudus": {
+"alt": [],
+"n": "红尾花栗鼠",
+"src": "inat"
+},
+"Neotamias rufus": {
+"alt": [],
+"n": "霍皮花栗鼠",
+"src": "inat"
+},
+"Neotamias senex": {
+"alt": [],
+"n": "艾伦花栗鼠",
+"src": "inat"
+},
+"Neotamias siskiyou": {
+"alt": [],
+"n": "锡斯基尤花栗鼠",
+"src": "inat"
+},
+"Neotamias sonomae": {
+"alt": [],
+"n": "索诺玛花栗鼠",
+"src": "inat"
+},
+"Neotamias speciosus": {
+"alt": [],
+"n": "丽花鼠",
+"src": "inat"
+},
+"Neotamias townsendii": {
+"alt": [],
+"n": "汤森花栗鼠",
+"src": "inat"
+},
+"Neotamias umbrinus": {
+"alt": [],
+"n": "乌因塔花栗鼠",
+"src": "inat"
+},
+"Neotetracus sinensis": {
+"alt": [],
+"n": "中国鼩猬",
+"src": "col"
+},
+"Neotoma albigula": {
+"alt": [],
+"n": "白喉林鼠",
+"src": "inat"
+},
+"Neotoma bryanti": {
+"alt": [],
+"n": "布塞林鼠",
+"src": "inat"
+},
+"Neotoma cinerea": {
+"alt": [],
+"n": "狐尾林鼠",
+"src": "inat"
+},
+"Neotoma floridana": {
+"alt": [],
+"n": "美东林鼠",
+"src": "inat"
+},
+"Neotoma fuscipes": {
+"alt": [],
+"n": "暗足林鼠",
+"src": "inat"
+},
+"Neotoma lepida": {
+"alt": [],
+"n": "荒漠林鼠",
+"src": "inat"
+},
+"Neotoma micropus": {
+"alt": [],
+"n": "细足林鼠",
+"src": "inat"
+},
+"Neotragus pygmaeus": {
+"alt": [
+[
+"皇家岛羚",
+"inat"
+]
+],
+"n": "倭新小羚",
+"src": "wiki"
+},
+"Nesokia indica": {
+"alt": [],
+"n": "印度地鼠",
+"src": "col"
+},
+"Nesolagus netscheri": {
+"alt": [],
+"n": "苏门答腊兔",
+"src": "wiki"
+},
+"Nesolagus timminsi": {
+"alt": [],
+"n": "越南纹兔",
+"src": "wiki"
+},
+"Nesophontes edithae": {
+"alt": [],
+"n": "波多黎各岛鼯",
+"src": "wiki"
+},
+"Nesophontes longirostris": {
+"alt": [],
+"n": "西古巴岛鼯",
+"src": "wiki"
+},
+"Nesophontes major": {
+"alt": [],
+"n": "大岛鼯",
+"src": "wiki"
+},
+"Nesophontes micrus": {
+"alt": [],
+"n": "西古巴岛鼯",
+"src": "wiki"
+},
+"Nesophontes paramicrus": {
+"alt": [],
+"n": "圣米歇尔岛鼯",
+"src": "wiki"
+},
+"Nesophontes zamicrus": {
+"alt": [],
+"n": "海地岛鼯",
+"src": "wiki"
+},
+"Nesoryzomys darwini": {
+"alt": [],
+"n": "达尔文稻鼠",
+"src": "wiki"
+},
+"Nesoryzomys indefessus": {
+"alt": [],
+"n": "山稻鼠",
+"src": "wiki"
+},
+"Nesotragus batesi": {
+"alt": [],
+"n": "贝氏岛羚",
+"src": "inat"
+},
+"Nesotragus moschatus": {
+"alt": [],
+"n": "桑岛新小羚",
+"src": "wiki"
+},
+"Neurotrichus gibbsii": {
+"alt": [],
+"n": "北美鼩鼹",
+"src": "inat"
+},
+"Nilgiritragus hylocrius": {
+"alt": [],
+"n": "尼尔吉里塔尔羊",
+"src": "inat"
+},
+"Niviventer andersoni": {
+"alt": [],
+"n": "安氏白腹鼠",
+"src": "col"
+},
+"Niviventer brahma": {
+"alt": [],
+"n": "梵鼠",
+"src": "col"
+},
+"Niviventer bukit": {
+"alt": [],
+"n": "短尾社鼠",
+"src": "col"
+},
+"Niviventer confucianus": {
+"alt": [
+[
+"社鼠",
+"inat"
+]
+],
+"n": "北社鼠",
+"src": "col"
+},
+"Niviventer coninga": {
+"alt": [
+[
+"白腹鼠",
+"wiki"
+]
+],
+"n": "台湾白腹鼠",
+"src": "col"
+},
+"Niviventer cremoriventer": {
+"alt": [
+[
+"褐尾鼠",
+"inat"
+]
+],
+"n": "黑尾鼠",
+"src": "wiki"
+},
+"Niviventer culturatus": {
+"alt": [
+[
+"高山白腹鼠",
+"wiki"
+]
+],
+"n": "台湾社鼠",
+"src": "col"
+},
+"Niviventer eha": {
+"alt": [],
+"n": "灰腹鼠",
+"src": "col"
+},
+"Niviventer excelsior": {
+"alt": [],
+"n": "川西白腹鼠",
+"src": "col"
+},
+"Niviventer fengi": {
+"alt": [],
+"n": "冯氏白腹鼠",
+"src": "col"
+},
+"Niviventer fulvescens": {
+"alt": [],
+"n": "针毛鼠",
+"src": "col"
+},
+"Niviventer gladiusmaculus": {
+"alt": [],
+"n": "剑纹小社鼠",
+"src": "col"
+},
+"Niviventer huang": {
+"alt": [],
+"n": "华南针毛鼠",
+"src": "col"
+},
+"Niviventer lotipes": {
+"alt": [],
+"n": "海南社鼠",
+"src": "col"
+},
+"Niviventer mekongis": {
+"alt": [],
+"n": "湄公针毛鼠",
+"src": "col"
+},
+"Niviventer niviventer": {
+"alt": [
+[
+"社鼠",
+"wiki"
+],
+[
+"白腹鼠",
+"inat"
+]
+],
+"n": "喜马拉雅社鼠",
+"src": "col"
+},
+"Niviventer pianmaensis": {
+"alt": [],
+"n": "片马社鼠",
+"src": "col"
+},
+"Niviventer sacer": {
+"alt": [],
+"n": "山东社鼠",
+"src": "col"
+},
+"Niviventer tenaster": {
+"alt": [],
+"n": "缅甸山鼠",
+"src": "inat"
+},
+"Noctilio albiventris": {
+"alt": [],
+"n": "白腹夜蝠",
+"src": "inat"
+},
+"Noctilio leporinus": {
+"alt": [],
+"n": "兔唇夜蝠",
+"src": "inat"
+},
+"Nomascus annamensis": {
+"alt": [],
+"n": "北黄颊长臂猿",
+"src": "inat"
+},
+"Nomascus concolor": {
+"alt": [
+[
+"黑冠长臂猿",
+"wiki"
+]
+],
+"n": "西黑冠长臂猿",
+"src": "col"
+},
+"Nomascus gabriellae": {
+"alt": [
+[
+"红颊长臂猿",
+"inat"
+]
+],
+"n": "红颊黑猿",
+"src": "wiki"
+},
+"Nomascus hainanus": {
+"alt": [],
+"n": "海南长臂猿",
+"src": "col"
+},
+"Nomascus leucogenys": {
+"alt": [
+[
+"北方白颊长臂猿",
+"wiki"
+],
+[
+"白颊长臂猿",
+"inat"
+]
+],
+"n": "北白颊长臂猿",
+"src": "col"
+},
+"Nomascus nasutus": {
+"alt": [
+[
+"东部黑冠长臂猿",
+"wiki"
+]
+],
+"n": "东黑冠长臂猿",
+"src": "col"
+},
+"Nomascus siki": {
+"alt": [],
+"n": "南方白颊长臂猿",
+"src": "inat"
+},
+"Notamacropus agilis": {
+"alt": [],
+"n": "沙大袋鼠",
+"src": "inat"
+},
+"Notamacropus dorsalis": {
+"alt": [],
+"n": "黑纹大袋鼠",
+"src": "inat"
+},
+"Notamacropus eugenii": {
+"alt": [],
+"n": "尤金袋鼠",
+"src": "inat"
+},
+"Notamacropus greyi": {
+"alt": [],
+"n": "图拉克袋鼠",
+"src": "wiki"
+},
+"Notamacropus irma": {
+"alt": [],
+"n": "西大袋鼠",
+"src": "inat"
+},
+"Notamacropus parma": {
+"alt": [
+[
+"圆盾大袋鼠",
+"inat"
+]
+],
+"n": "帕尔马沙袋鼠",
+"src": "wiki"
+},
+"Notamacropus parryi": {
+"alt": [],
+"n": "帕氏大袋鼠",
+"src": "inat"
+},
+"Notamacropus rufogriseus": {
+"alt": [],
+"n": "红颈袋鼠",
+"src": "inat"
+},
+"Nothocricetulus migratorius": {
+"alt": [],
+"n": "灰仓鼠",
+"src": "col"
+},
+"Notiomys edwardsii": {
+"alt": [],
+"n": "阿根廷长爪鼠",
+"src": "wiki"
+},
+"Notomys amplus": {
+"alt": [],
+"n": "短尾蹿鼠",
+"src": "wiki"
+},
+"Notomys longicaudatus": {
+"alt": [],
+"n": "长尾弹鼠",
+"src": "wiki"
+},
+"Notomys macrotis": {
+"alt": [],
+"n": "大耳窜鼠",
+"src": "wiki"
+},
+"Notomys mordax": {
+"alt": [],
+"n": "咬人蹿鼠",
+"src": "wiki"
+},
+"Notoryctes typhlops": {
+"alt": [],
+"n": "南方袋鼹",
+"src": "wiki"
+},
+"Nyctalus aviator": {
+"alt": [
+[
+"日本山蝠",
+"wiki"
+]
+],
+"n": "大山蝠",
+"src": "col"
+},
+"Nyctalus lasiopterus": {
+"alt": [],
+"n": "毛翼山蝠",
+"src": "wiki"
+},
+"Nyctalus noctula": {
+"alt": [],
+"n": "褐山蝠",
+"src": "col"
+},
+"Nyctalus plancyi": {
+"alt": [
+[
+"绒山蝠",
+"inat"
+]
+],
+"n": "中华山蝠",
+"src": "col"
+},
+"Nyctereutes procyonoides": {
+"alt": [],
+"n": "貉",
+"src": "col"
+},
+"Nyctereutes viverrinus": {
+"alt": [],
+"n": "日本貉",
+"src": "wiki"
+},
+"Nycteris javanica": {
+"alt": [],
+"n": "爪哇夜凹脸蝠",
+"src": "inat"
+},
+"Nycticebus bancanus": {
+"alt": [],
+"n": "邦加懒猴",
+"src": "inat"
+},
+"Nycticebus bengalensis": {
+"alt": [],
+"n": "蜂猴",
+"src": "col"
+},
+"Nycticebus borneanus": {
+"alt": [],
+"n": "加里曼丹蜂猴",
+"src": "inat"
+},
+"Nycticebus coucang": {
+"alt": [
+[
+"间蜂猴",
+"inat"
+]
+],
+"n": "懒猴",
+"src": "wiki"
+},
+"Nycticebus hilleri": {
+"alt": [],
+"n": "苏门答腊蜂猴",
+"src": "inat"
+},
+"Nycticebus javanicus": {
+"alt": [],
+"n": "爪哇懒猴",
+"src": "inat"
+},
+"Nycticebus kayan": {
+"alt": [],
+"n": "加央河懒猴",
+"src": "inat"
+},
+"Nycticebus menagensis": {
+"alt": [],
+"n": "菲律宾蜂猴",
+"src": "inat"
+},
+"Nyctimene sanctacrucis": {
+"alt": [],
+"n": "圣克鲁斯管鼻果蝠",
+"src": "wiki"
+},
+"Ochotona alpina": {
+"alt": [
+[
+"鼠兔",
+"inat"
+]
+],
+"n": "高山鼠兔",
+"src": "col"
+},
+"Ochotona argentata": {
+"alt": [],
+"n": "贺兰山鼠兔",
+"src": "col"
+},
+"Ochotona cansus": {
+"alt": [],
+"n": "间颅鼠兔",
+"src": "col"
+},
+"Ochotona collaris": {
+"alt": [],
+"n": "斑颈鼠兔",
+"src": "inat"
+},
+"Ochotona coreana": {
+"alt": [],
+"n": "长白山鼠兔",
+"src": "col"
+},
+"Ochotona curzoniae": {
+"alt": [],
+"n": "高原鼠兔",
+"src": "col"
+},
+"Ochotona dauurica": {
+"alt": [],
+"n": "达乌尔鼠兔",
+"src": "col"
+},
+"Ochotona erythrotis": {
+"alt": [],
+"n": "红耳鼠兔",
+"src": "col"
+},
+"Ochotona flatcalvariam": {
+"alt": [],
+"n": "扁颅鼠兔",
+"src": "col"
+},
+"Ochotona forresti": {
+"alt": [],
+"n": "灰颈鼠兔",
+"src": "col"
+},
+"Ochotona galunglaensis": {
+"alt": [],
+"n": "嘎隆拉山鼠兔",
+"src": "inat"
+},
+"Ochotona huanglongensis": {
+"alt": [],
+"n": "黄龙鼠兔",
+"src": "col"
+},
+"Ochotona hyperborea": {
+"alt": [],
+"n": "东北鼠兔",
+"src": "wiki"
+},
+"Ochotona iliensis": {
+"alt": [],
+"n": "伊犁鼠兔",
+"src": "col"
+},
+"Ochotona koslowi": {
+"alt": [
+[
+"柯氏鼠兔",
+"wiki"
+]
+],
+"n": "突颅鼠兔",
+"src": "col"
+},
+"Ochotona ladacensis": {
+"alt": [],
+"n": "拉达克鼠兔",
+"src": "col"
+},
+"Ochotona legbona": {
+"alt": [],
+"n": "勒布鼠兔",
+"src": "inat"
+},
+"Ochotona macrotis": {
+"alt": [],
+"n": "大耳鼠兔",
+"src": "col"
+},
+"Ochotona mantchurica": {
+"alt": [],
+"n": "满洲里鼠兔",
+"src": "col"
+},
+"Ochotona nubrica": {
+"alt": [
+[
+"努布拉鼠兔",
+"inat"
+]
+],
+"n": "奴布拉鼠兔",
+"src": "col"
+},
+"Ochotona pallasii": {
+"alt": [
+[
+"蒙古鼠兔",
+"inat"
+]
+],
+"n": "帕氏鼠兔",
+"src": "col"
+},
+"Ochotona princeps": {
+"alt": [],
+"n": "北美鼠兔",
+"src": "inat"
+},
+"Ochotona pusilla": {
+"alt": [],
+"n": "草原鼠兔",
+"src": "wiki"
+},
+"Ochotona qionglaiensis": {
+"alt": [],
+"n": "邛崃鼠兔",
+"src": "inat"
+},
+"Ochotona roylii": {
+"alt": [],
+"n": "灰鼠兔",
+"src": "col"
+},
+"Ochotona rufescens": {
+"alt": [],
+"n": "阿富汗鼠兔",
+"src": "inat"
+},
+"Ochotona rutila": {
+"alt": [],
+"n": "红鼠兔",
+"src": "col"
+},
+"Ochotona sacraria": {
+"alt": [
+[
+"藏鼠兔",
+"wiki"
+]
+],
+"n": "峨眉鼠兔",
+"src": "col"
+},
+"Ochotona sikimaria": {
+"alt": [],
+"n": "锡金鼠兔",
+"src": "col"
+},
+"Ochotona syrinx": {
+"alt": [],
+"n": "秦岭鼠兔",
+"src": "col"
+},
+"Ochotona thibetana": {
+"alt": [],
+"n": "藏鼠兔",
+"src": "col"
+},
+"Ochotona thomasi": {
+"alt": [],
+"n": "狭颅鼠兔",
+"src": "col"
+},
+"Ochrotomys nuttalli": {
+"alt": [],
+"n": "赭鼠",
+"src": "wiki"
+},
+"Octodontomys gliroides": {
+"alt": [],
+"n": "八齿山鼠",
+"src": "wiki"
+},
+"Octomys mimax": {
+"alt": [],
+"n": "阿根廷胶鼠",
+"src": "wiki"
+},
+"Odobenus rosmarus": {
+"alt": [],
+"n": "海象",
+"src": "wiki"
+},
+"Odocoileus hemionus": {
+"alt": [
+[
+"黑尾鹿",
+"inat"
+]
+],
+"n": "骡鹿",
+"src": "wiki"
+},
+"Odocoileus pandora": {
+"alt": [],
+"n": "尤卡坦短角鹿",
+"src": "inat"
+},
+"Odocoileus virginianus": {
+"alt": [],
+"n": "白尾鹿",
+"src": "wiki"
+},
+"Okapia johnstoni": {
+"alt": [
+[
+"霍加狓",
+"inat"
+]
+],
+"n": "㺢㹢狓",
+"src": "wiki"
+},
+"Olallamys albicauda": {
+"alt": [],
+"n": "白尾竹丛鼠",
+"src": "wiki"
+},
+"Olallamys edax": {
+"alt": [],
+"n": "贪竹丛鼠",
+"src": "wiki"
+},
+"Oligoryzomys longicaudatus": {
+"alt": [],
+"n": "长尾侏儒稻鼠",
+"src": "wiki"
+},
+"Ommatophoca rossii": {
+"alt": [
+[
+"罗斯海豹",
+"inat"
+]
+],
+"n": "大眼海豹",
+"src": "wiki"
+},
+"Ondatra zibethicus": {
+"alt": [],
+"n": "麝鼠",
+"src": "wiki"
+},
+"Onychogalea lunata": {
+"alt": [],
+"n": "新月甲尾袋鼠",
+"src": "wiki"
+},
+"Onychomys arenicola": {
+"alt": [],
+"n": "沙栖爪鼠",
+"src": "inat"
+},
+"Onychomys leucogaster": {
+"alt": [],
+"n": "白腹爪鼠",
+"src": "inat"
+},
+"Onychomys torridus": {
+"alt": [],
+"n": "旱地爪鼠",
+"src": "inat"
+},
+"Orcaella brevirostris": {
+"alt": [],
+"n": "伊河海豚",
+"src": "wiki"
+},
+"Orcaella heinsohni": {
+"alt": [],
+"n": "矮鳍海豚",
+"src": "inat"
+},
+"Orcinus ater": {
+"alt": [],
+"n": "虎鲸",
+"src": "wiki"
+},
+"Orcinus orca": {
+"alt": [],
+"n": "虎鲸",
+"src": "col"
+},
+"Orcinus rectipinnus": {
+"alt": [],
+"n": "虎鲸",
+"src": "wiki"
+},
+"Oreamnos americanus": {
+"alt": [],
+"n": "雪羊",
+"src": "wiki"
+},
+"Oreoscaptor mizura": {
+"alt": [],
+"n": "本州鼹",
+"src": "inat"
+},
+"Oreotragus oreotragus": {
+"alt": [],
+"n": "山羚",
+"src": "wiki"
+},
+"Orientallactaga balikunica": {
+"alt": [],
+"n": "巴里坤跳鼠",
+"src": "col"
+},
+"Orientallactaga bullata": {
+"alt": [],
+"n": "巨泡五趾跳鼠",
+"src": "col"
+},
+"Orientallactaga sibirica": {
+"alt": [],
+"n": "五趾跳鼠",
+"src": "col"
+},
+"Ornithorhynchus anatinus": {
+"alt": [],
+"n": "鸭嘴兽",
+"src": "wiki"
+},
+"Orycteropus afer": {
+"alt": [],
+"n": "土豚",
+"src": "wiki"
+},
+"Oryctolagus cuniculus": {
+"alt": [],
+"n": "穴兔",
+"src": "wiki"
+},
+"Oryx beisa": {
+"alt": [
+[
+"东非剑羚",
+"inat"
+]
+],
+"n": "东非直角长角羚",
+"src": "wiki"
+},
+"Oryx dammah": {
+"alt": [
+[
+"弯角大羚羊",
+"inat"
+]
+],
+"n": "弯角剑羚",
+"src": "wiki"
+},
+"Oryx gazella": {
+"alt": [],
+"n": "南非剑羚",
+"src": "wiki"
+},
+"Oryx leucoryx": {
+"alt": [],
+"n": "阿拉伯大羚羊",
+"src": "wiki"
+},
+"Oryzomys dimidiatus": {
+"alt": [],
+"n": "托氏稻鼠",
+"src": "wiki"
+},
+"Oryzomys nelsoni": {
+"alt": [],
+"n": "纳氏稻鼠",
+"src": "wiki"
+},
+"Oryzomys palustris": {
+"alt": [],
+"n": "稻大鼠",
+"src": "wiki"
+},
+"Oryzomys texensis": {
+"alt": [],
+"n": "稻大鼠",
+"src": "wiki"
+},
+"Osphranter antilopinus": {
+"alt": [],
+"n": "羚大袋鼠",
+"src": "inat"
+},
+"Osphranter bernardus": {
+"alt": [],
+"n": "黑大袋鼠",
+"src": "wiki"
+},
+"Osphranter robustus": {
+"alt": [],
+"n": "岩大袋鼠",
+"src": "inat"
+},
+"Osphranter rufus": {
+"alt": [],
+"n": "红大袋鼠",
+"src": "inat"
+},
+"Otaria flavescens": {
+"alt": [],
+"n": "南美海狮",
+"src": "wiki"
+},
+"Otocolobus manul": {
+"alt": [],
+"n": "兔狲",
+"src": "col"
+},
+"Otocyon megalotis": {
+"alt": [],
+"n": "大耳狐",
+"src": "wiki"
+},
+"Otolemur crassicaudatus": {
+"alt": [],
+"n": "粗尾婴猴",
+"src": "wiki"
+},
+"Otolemur garnettii": {
+"alt": [],
+"n": "小耳大婴猴",
+"src": "inat"
+},
+"Otopteropus cartilagonodus": {
+"alt": [],
+"n": "大耳果蝠",
+"src": "wiki"
+},
+"Otospermophilus beecheyi": {
+"alt": [],
+"n": "加州地松鼠",
+"src": "inat"
+},
+"Ourebia ourebi": {
+"alt": [],
+"n": "侏羚",
+"src": "wiki"
+},
+"Ovibos moschatus": {
+"alt": [],
+"n": "麝牛",
+"src": "wiki"
+},
+"Ovis ammon": {
+"alt": [],
+"n": "盘羊",
+"src": "col"
+},
+"Ovis aries": {
+"alt": [],
+"n": "绵羊",
+"src": "wiki"
+},
+"Ovis canadensis": {
+"alt": [],
+"n": "大角羊",
+"src": "wiki"
+},
+"Ovis dalli": {
+"alt": [
+[
+"戴氏盘羊",
+"inat"
+]
+],
+"n": "白大角羊",
+"src": "wiki"
+},
+"Ovis gmelinii": {
+"alt": [],
+"n": "赤盘羊",
+"src": "inat"
+},
+"Ovis nivicola": {
+"alt": [],
+"n": "雪山盘羊",
+"src": "inat"
+},
+"Ovis vignei": {
+"alt": [
+[
+"维氏盘羊",
+"inat"
+]
+],
+"n": "赤羊",
+"src": "wiki"
+},
+"Ozotoceros bezoarticus": {
+"alt": [],
+"n": "草原鹿",
+"src": "wiki"
+},
+"Pachyuromys duprasi": {
+"alt": [
+[
+"北非肥尾沙鼠",
+"inat"
+]
+],
+"n": "肥尾沙鼠",
+"src": "wiki"
+},
+"Pagophilus groenlandicus": {
+"alt": [],
+"n": "竖琴海豹",
+"src": "wiki"
+},
+"Paguma larvata": {
+"alt": [
+[
+"果子狸",
+"wiki"
+]
+],
+"n": "花面狸",
+"src": "col"
+},
+"Palaeopropithecus ingens": {
+"alt": [],
+"n": "古原狐猴",
+"src": "wiki"
+},
+"Pan paniscus": {
+"alt": [],
+"n": "倭黑猩猩",
+"src": "wiki"
+},
+"Pan troglodytes": {
+"alt": [],
+"n": "黑猩猩",
+"src": "wiki"
+},
+"Panthera leo": {
+"alt": [],
+"n": "狮",
+"src": "wiki"
+},
+"Panthera onca": {
+"alt": [],
+"n": "美洲豹",
+"src": "wiki"
+},
+"Panthera pardus": {
+"alt": [],
+"n": "豹",
+"src": "col"
+},
+"Panthera tigris": {
+"alt": [],
+"n": "虎",
+"src": "col"
+},
+"Panthera uncia": {
+"alt": [],
+"n": "雪豹",
+"src": "col"
+},
+"Pantholops hodgsonii": {
+"alt": [
+[
+"藏羚羊",
+"inat"
+]
+],
+"n": "藏羚",
+"src": "col"
+},
+"Papio anubis": {
+"alt": [],
+"n": "东非狒狒",
+"src": "wiki"
+},
+"Papio cynocephalus": {
+"alt": [],
+"n": "草原狒狒",
+"src": "wiki"
+},
+"Papio hamadryas": {
+"alt": [],
+"n": "阿拉伯狒狒",
+"src": "wiki"
+},
+"Papio kindae": {
+"alt": [],
+"n": "金达狒狒",
+"src": "inat"
+},
+"Papio papio": {
+"alt": [],
+"n": "几内亚狒狒",
+"src": "wiki"
+},
+"Papio ursinus": {
+"alt": [],
+"n": "豚尾狒狒",
+"src": "wiki"
+},
+"Parablarinella griselda": {
+"alt": [
+[
+"甘肃川鼩",
+"wiki"
+]
+],
+"n": "淡灰黑齿鼩鼱",
+"src": "col"
+},
+"Parablarinella latimaxillata": {
+"alt": [],
+"n": "安徽短尾鼩",
+"src": "col"
+},
+"Parachoerus wagneri": {
+"alt": [],
+"n": "草原西貒",
+"src": "wiki"
+},
+"Paracynictis selousi": {
+"alt": [],
+"n": "类丛尾獴",
+"src": "inat"
+},
+"Paradipus ctenodactylus": {
+"alt": [],
+"n": "梳趾跳鼠",
+"src": "wiki"
+},
+"Paradoxurus hermaphroditus": {
+"alt": [
+[
+"椰子猫",
+"wiki"
+]
+],
+"n": "椰子狸",
+"src": "col"
+},
+"Paradoxurus jerdoni": {
+"alt": [
+[
+"褐棕榈狸",
+"inat"
+]
+],
+"n": "杰氏椰子猫",
+"src": "wiki"
+},
+"Paradoxurus musanga": {
+"alt": [],
+"n": "巽它椰子狸",
+"src": "inat"
+},
+"Paradoxurus philippinensis": {
+"alt": [],
+"n": "菲律宾椰子狸",
+"src": "inat"
+},
+"Paradoxurus zeylonensis": {
+"alt": [],
+"n": "金棕榈狸",
+"src": "inat"
+},
+"Paraechinus aethiopicus": {
+"alt": [],
+"n": "沙漠猬",
+"src": "inat"
+},
+"Paraechinus hypomelas": {
+"alt": [],
+"n": "勃兰特猬",
+"src": "inat"
+},
+"Paraechinus micropus": {
+"alt": [],
+"n": "印度猬",
+"src": "inat"
+},
+"Paraechinus nudiventris": {
+"alt": [],
+"n": "裸腹猬",
+"src": "inat"
+},
+"Paragalago granti": {
+"alt": [],
+"n": "莫桑比克倭婴猴",
+"src": "inat"
+},
+"Paragalago orinus": {
+"alt": [],
+"n": "山倭婴猴",
+"src": "inat"
+},
+"Parahyaena brunnea": {
+"alt": [],
+"n": "棕鬣狗",
+"src": "wiki"
+},
+"Paranyctimene raptor": {
+"alt": [],
+"n": "副管鼻果蝠",
+"src": "wiki"
+},
+"Parascalops breweri": {
+"alt": [],
+"n": "毛尾鼹",
+"src": "inat"
+},
+"Parascaptor leucura": {
+"alt": [],
+"n": "白尾鼹",
+"src": "col"
+},
+"Pardofelis marmorata": {
+"alt": [
+[
+"纹猫",
+"wiki"
+]
+],
+"n": "云猫",
+"src": "col"
+},
+"Passalites nemorivagus": {
+"alt": [],
+"n": "亚马逊短角鹿",
+"src": "inat"
+},
+"Pectinator spekei": {
+"alt": [],
+"n": "软毛梳趾鼠",
+"src": "wiki"
+},
+"Pedetes capensis": {
+"alt": [
+[
+"南非跳兔",
+"inat"
+]
+],
+"n": "跳兔",
+"src": "wiki"
+},
+"Pekania pennanti": {
+"alt": [],
+"n": "渔貂",
+"src": "wiki"
+},
+"Pelea capreolus": {
+"alt": [],
+"n": "短角羚",
+"src": "wiki"
+},
+"Pentalagus furnessi": {
+"alt": [],
+"n": "琉球兔",
+"src": "wiki"
+},
+"Peponocephala electra": {
+"alt": [],
+"n": "瓜头鲸",
+"src": "col"
+},
+"Perameles bougainville": {
+"alt": [],
+"n": "条纹袋狸",
+"src": "wiki"
+},
+"Perameles eremiana": {
+"alt": [],
+"n": "荒漠袋狸",
+"src": "wiki"
+},
+"Perameles gunnii": {
+"alt": [],
+"n": "加氏袋狸",
+"src": "wiki"
+},
+"Perameles nasuta": {
+"alt": [],
+"n": "长鼻袋狸",
+"src": "inat"
+},
+"Perodicticus edwardsi": {
+"alt": [],
+"n": "中非树熊猴",
+"src": "inat"
+},
+"Perodicticus ibeanus": {
+"alt": [],
+"n": "东非树熊猴",
+"src": "inat"
+},
+"Perodicticus potto": {
+"alt": [
+[
+"西非树熊猴",
+"inat"
+]
+],
+"n": "树熊猴",
+"src": "wiki"
+},
+"Peromyscus leucopus": {
+"alt": [],
+"n": "白足鼠",
+"src": "wiki"
+},
+"Peromyscus maniculatus": {
+"alt": [
+[
+"鹿白足鼠",
+"inat"
+]
+],
+"n": "东部鹿鼠",
+"src": "wiki"
+},
+"Peromyscus pembertoni": {
+"alt": [],
+"n": "鹏氏鹿鼠",
+"src": "wiki"
+},
+"Petaurista albiventer": {
+"alt": [
+[
+"棕鼯鼠",
+"wiki"
+]
+],
+"n": "栗背大鼯鼠",
+"src": "col"
+},
+"Petaurista alborufus": {
+"alt": [],
+"n": "红白鼯鼠",
+"src": "col"
+},
+"Petaurista caniceps": {
+"alt": [
+[
+"小鼯鼠",
+"wiki"
+]
+],
+"n": "灰头小鼯鼠",
+"src": "col"
+},
+"Petaurista elegans": {
+"alt": [],
+"n": "小鼯鼠",
+"src": "wiki"
+},
+"Petaurista grandis": {
+"alt": [
+[
+"大赤鼯鼠",
+"inat"
+]
+],
+"n": "棕鼯鼠",
+"src": "wiki"
+},
+"Petaurista hainanus": {
+"alt": [],
+"n": "海南大鼯鼠",
+"src": "inat"
+},
+"Petaurista lena": {
+"alt": [
+[
+"台湾鼯鼠",
+"inat"
+]
+],
+"n": "红白鼯鼠",
+"src": "wiki"
+},
+"Petaurista leucogenys": {
+"alt": [],
+"n": "白颊鼯鼠",
+"src": "wiki"
+},
+"Petaurista marica": {
+"alt": [
+[
+"小鼯鼠",
+"wiki"
+]
+],
+"n": "斑点鼯鼠",
+"src": "col"
+},
+"Petaurista nobilis": {
+"alt": [
+[
+"显赫鼯鼠",
+"inat"
+]
+],
+"n": "不丹大鼯鼠",
+"src": "col"
+},
+"Petaurista petaurista": {
+"alt": [],
+"n": "棕鼯鼠",
+"src": "wiki"
+},
+"Petaurista philippensis": {
+"alt": [
+[
+"灰背大鼯鼠",
+"wiki"
+]
+],
+"n": "霜背大鼯鼠",
+"src": "col"
+},
+"Petaurista xanthotis": {
+"alt": [],
+"n": "灰鼯鼠",
+"src": "col"
+},
+"Petauroides volans": {
+"alt": [],
+"n": "大袋鼯",
+"src": "inat"
+},
+"Petaurus breviceps": {
+"alt": [],
+"n": "蜜袋鼯",
+"src": "wiki"
+},
+"Petrodromus tetradactylus": {
+"alt": [],
+"n": "四趾岩象鼩",
+"src": "wiki"
+},
+"Petrogale lateralis": {
+"alt": [],
+"n": "黑肋岩袋鼠",
+"src": "inat"
+},
+"Petrogale xanthopus": {
+"alt": [],
+"n": "黄脚岩袋鼠",
+"src": "inat"
+},
+"Petromus typicus": {
+"alt": [
+[
+"岩鼠",
+"inat"
+]
+],
+"n": "非洲岩鼠",
+"src": "wiki"
+},
+"Phacochoerus aethiopicus": {
+"alt": [],
+"n": "荒漠疣猪",
+"src": "wiki"
+},
+"Phacochoerus africanus": {
+"alt": [
+[
+"非洲疣猪",
+"inat"
+]
+],
+"n": "疣猪",
+"src": "wiki"
+},
+"Phalanger alexandrae": {
+"alt": [],
+"n": "格贝袋貂",
+"src": "inat"
+},
+"Phalanger gymnotis": {
+"alt": [
+[
+"裸耳袋鼦",
+"inat"
+]
+],
+"n": "土袋貂",
+"src": "wiki"
+},
+"Phalanger intercastellanus": {
+"alt": [],
+"n": "南灰袋貂",
+"src": "inat"
+},
+"Phalanger matabiru": {
+"alt": [],
+"n": "蓝眼袋貂",
+"src": "inat"
+},
+"Phalanger matanim": {
+"alt": [],
+"n": "玛塔宁袋貂",
+"src": "wiki"
+},
+"Phalanger mimicus": {
+"alt": [],
+"n": "密米卡灰袋貂",
+"src": "inat"
+},
+"Phalanger orientalis": {
+"alt": [],
+"n": "灰袋貂",
+"src": "wiki"
+},
+"Phalanger ornatus": {
+"alt": [],
+"n": "华丽袋貂",
+"src": "inat"
+},
+"Phalanger rothschildi": {
+"alt": [],
+"n": "罗氏袋貂",
+"src": "inat"
+},
+"Phalanger sericeus": {
+"alt": [
+[
+"细毛灰袋鼦",
+"inat"
+]
+],
+"n": "丝袋貂",
+"src": "wiki"
+},
+"Phaner electromontis": {
+"alt": [],
+"n": "德氏叉斑鼠狐猴",
+"src": "inat"
+},
+"Phaner furcifer": {
+"alt": [],
+"n": "叉斑鼠狐猴",
+"src": "wiki"
+},
+"Phaner pallescens": {
+"alt": [],
+"n": "浅色叉斑鼠狐猴",
+"src": "inat"
+},
+"Phaner parienti": {
+"alt": [],
+"n": "帕氏叉斑鼠狐猴",
+"src": "inat"
+},
+"Pharotis imogene": {
+"alt": [],
+"n": "壶耳蝠",
+"src": "wiki"
+},
+"Phascolarctos cinereus": {
+"alt": [
+[
+"树袋熊",
+"inat"
+]
+],
+"n": "无尾熊",
+"src": "wiki"
+},
+"Phataginus tetradactylus": {
+"alt": [
+[
+"黑腹长尾穿山甲",
+"inat"
+]
+],
+"n": "长尾穿山甲",
+"src": "wiki"
+},
+"Phataginus tricuspis": {
+"alt": [
+[
+"白腹长尾穿山甲",
+"inat"
+]
+],
+"n": "树穿山甲",
+"src": "wiki"
+},
+"Philander andersoni": {
+"alt": [],
+"n": "安氏林负鼠",
+"src": "inat"
+},
+"Philander canus": {
+"alt": [],
+"n": "蒙氏林负鼠",
+"src": "inat"
+},
+"Philander deltae": {
+"alt": [],
+"n": "湿地林负鼠",
+"src": "inat"
+},
+"Philander mcilhennyi": {
+"alt": [],
+"n": "麦氏林负鼠",
+"src": "inat"
+},
+"Philander opossum": {
+"alt": [],
+"n": "灰林负鼠",
+"src": "inat"
+},
+"Philander quica": {
+"alt": [],
+"n": "东南林负鼠",
+"src": "inat"
+},
+"Philantomba maxwellii": {
+"alt": [],
+"n": "褐麂羚",
+"src": "inat"
+},
+"Philantomba monticola": {
+"alt": [],
+"n": "蓝麂羚",
+"src": "wiki"
+},
+"Philantomba walteri": {
+"alt": [],
+"n": "沃尔特麂羚",
+"src": "inat"
+},
+"Phoca largha": {
+"alt": [],
+"n": "斑海豹",
+"src": "col"
+},
+"Phoca vitulina": {
+"alt": [],
+"n": "港海豹",
+"src": "wiki"
+},
+"Phocarctos hookeri": {
+"alt": [],
+"n": "新西兰海狮",
+"src": "wiki"
+},
+"Phocoena dioptrica": {
+"alt": [
+[
+"南美鼠海豚",
+"inat"
+]
+],
+"n": "黑眶鼠海豚",
+"src": "wiki"
+},
+"Phocoena phocoena": {
+"alt": [],
+"n": "港湾鼠海豚",
+"src": "wiki"
+},
+"Phocoena sinus": {
+"alt": [],
+"n": "加湾鼠海豚",
+"src": "wiki"
+},
+"Phocoena spinipinnis": {
+"alt": [],
+"n": "棘鳍鼠海豚",
+"src": "inat"
+},
+"Phocoenoides dalli": {
+"alt": [
+[
+"无喙鼠海豚",
+"inat"
+]
+],
+"n": "白腰鼠海豚",
+"src": "wiki"
+},
+"Phodopus roborovskii": {
+"alt": [],
+"n": "小毛足鼠",
+"src": "col"
+},
+"Phyllonycteris poeyi": {
+"alt": [],
+"n": "古巴花蝠",
+"src": "wiki"
+},
+"Physeter macrocephalus": {
+"alt": [],
+"n": "抹香鲸",
+"src": "col"
+},
+"Piliocolobus badius": {
+"alt": [],
+"n": "西非红疣猴",
+"src": "inat"
+},
+"Piliocolobus bouvieri": {
+"alt": [],
+"n": "布维尔红疣猴",
+"src": "inat"
+},
+"Piliocolobus epieni": {
+"alt": [],
+"n": "尼日尔三角洲红疣猴",
+"src": "inat"
+},
+"Piliocolobus gordonorum": {
+"alt": [],
+"n": "乌德宗瓦红疣猴",
+"src": "inat"
+},
+"Piliocolobus kirkii": {
+"alt": [],
+"n": "桑给巴尔红疣猴",
+"src": "inat"
+},
+"Piliocolobus oustaleti": {
+"alt": [],
+"n": "乌斯塔莱红疣猴",
+"src": "inat"
+},
+"Piliocolobus pennantii": {
+"alt": [],
+"n": "彭南特红疣猴",
+"src": "inat"
+},
+"Piliocolobus preussi": {
+"alt": [],
+"n": "普氏红疣猴",
+"src": "inat"
+},
+"Piliocolobus rufomitratus": {
+"alt": [],
+"n": "塔那河红疣猴",
+"src": "wiki"
+},
+"Piliocolobus tephrosceles": {
+"alt": [],
+"n": "乌干达红疣猴",
+"src": "inat"
+},
+"Piliocolobus tholloni": {
+"alt": [],
+"n": "楚阿帕河红疣猴",
+"src": "inat"
+},
+"Pipanacoctomys aureus": {
+"alt": [],
+"n": "黄金兔鼠",
+"src": "wiki"
+},
+"Pipistrellus kuhlii": {
+"alt": [],
+"n": "古氏伏翼",
+"src": "wiki"
+},
+"Pipistrellus pipistrellus": {
+"alt": [
+[
+"伏翼",
+"wiki"
+]
+],
+"n": "普通伏翼",
+"src": "col"
+},
+"Pipistrellus pygmaeus": {
+"alt": [],
+"n": "侏儒伏翼",
+"src": "inat"
+},
+"Pithecia aequatorialis": {
+"alt": [],
+"n": "赤道僧面猴",
+"src": "inat"
+},
+"Pithecia albicans": {
+"alt": [],
+"n": "白僧面猴",
+"src": "inat"
+},
+"Pithecia chrysocephala": {
+"alt": [],
+"n": "金面僧面猴",
+"src": "inat"
+},
+"Pithecia irrorata": {
+"alt": [],
+"n": "露水僧面猴",
+"src": "inat"
+},
+"Pithecia monachus": {
+"alt": [],
+"n": "僧面猴",
+"src": "inat"
+},
+"Pithecia pithecia": {
+"alt": [],
+"n": "白面僧面猴",
+"src": "wiki"
+},
+"Pithecia vanzolinii": {
+"alt": [],
+"n": "范氏僧面猴",
+"src": "inat"
+},
+"Plagiodontia aedium": {
+"alt": [],
+"n": "斜齿鼠",
+"src": "wiki"
+},
+"Planigale gilesi": {
+"alt": [],
+"n": "盖氏侏袋鼬",
+"src": "inat"
+},
+"Planigale ingrami": {
+"alt": [],
+"n": "北侏袋鼬",
+"src": "inat"
+},
+"Planigale maculata": {
+"alt": [],
+"n": "侏袋鼬",
+"src": "inat"
+},
+"Planigale novaeguineae": {
+"alt": [],
+"n": "新岛侏袋鼬",
+"src": "inat"
+},
+"Planigale tenuirostris": {
+"alt": [],
+"n": "瘦侏袋鼬",
+"src": "inat"
+},
+"Platanista gangetica": {
+"alt": [
+[
+"南亚河豚",
+"inat"
+]
+],
+"n": "恒河豚",
+"src": "wiki"
+},
+"Platanista minor": {
+"alt": [],
+"n": "印度河豚",
+"src": "inat"
+},
+"Platyrrhinus lineatus": {
+"alt": [],
+"n": "白线蝠",
+"src": "wiki"
+},
+"Plecotus auritus": {
+"alt": [],
+"n": "普通长耳蝠",
+"src": "wiki"
+},
+"Plecotus austriacus": {
+"alt": [
+[
+"灰大耳蝠",
+"inat"
+]
+],
+"n": "长耳蝠",
+"src": "wiki"
+},
+"Plecotus homochrous": {
+"alt": [],
+"n": "喜马拉雅长耳蝠",
+"src": "col"
+},
+"Plecotus kozlovi": {
+"alt": [],
+"n": "柯氏长耳蝠",
+"src": "col"
+},
+"Plecotus ognevi": {
+"alt": [],
+"n": "奥氏长耳蝠",
+"src": "col"
+},
+"Plecotus taivanus": {
+"alt": [
+[
+"台湾大耳蝠",
+"inat"
+]
+],
+"n": "台湾长耳蝠",
+"src": "col"
+},
+"Plecotus wardi": {
+"alt": [],
+"n": "瓦氏长耳蝠",
+"src": "inat"
+},
+"Plerotes anchietae": {
+"alt": [],
+"n": "安氏果蝠",
+"src": "wiki"
+},
+"Poecilictis libyca": {
+"alt": [],
+"n": "撒哈拉艾虎",
+"src": "inat"
+},
+"Poecilogale albinucha": {
+"alt": [],
+"n": "白颈鼬",
+"src": "wiki"
+},
+"Poelagus marjorita": {
+"alt": [
+[
+"薮岩兔",
+"inat"
+]
+],
+"n": "中非兔",
+"src": "wiki"
+},
+"Poiana leightoni": {
+"alt": [],
+"n": "西非林狸",
+"src": "inat"
+},
+"Poiana richardsonii": {
+"alt": [],
+"n": "非洲林狸",
+"src": "inat"
+},
+"Pongo abelii": {
+"alt": [],
+"n": "苏门答腊猩猩",
+"src": "wiki"
+},
+"Pongo pygmaeus": {
+"alt": [],
+"n": "婆罗洲猩猩",
+"src": "wiki"
+},
+"Pongo tapanuliensis": {
+"alt": [
+[
+"达班努里猩猩",
+"inat"
+]
+],
+"n": "打巴奴里猩猩",
+"src": "wiki"
+},
+"Pontoporia blainvillei": {
+"alt": [
+[
+"拉普拉塔河河豚",
+"inat"
+]
+],
+"n": "拉河豚",
+"src": "wiki"
+},
+"Porcula salvania": {
+"alt": [
+[
+"侏儒猪",
+"inat"
+]
+],
+"n": "姬猪",
+"src": "wiki"
+},
+"Potamochoerus larvatus": {
+"alt": [],
+"n": "假面野猪",
+"src": "wiki"
+},
+"Potamochoerus porcus": {
+"alt": [
+[
+"红河野猪",
+"inat"
+]
+],
+"n": "红河猪",
+"src": "wiki"
+},
+"Potamogale velox": {
+"alt": [
+[
+"獭鼩",
+"inat"
+]
+],
+"n": "大獭鼩",
+"src": "wiki"
+},
+"Potorous platyops": {
+"alt": [],
+"n": "宽脸长鼻袋狸",
+"src": "wiki"
+},
+"Potorous tridactylus": {
+"alt": [],
+"n": "三趾鼠袋鼠",
+"src": "inat"
+},
+"Potos flavus": {
+"alt": [],
+"n": "蜜熊",
+"src": "wiki"
+},
+"Presbytis canicrus": {
+"alt": [],
+"n": "米勒灰叶猴",
+"src": "wiki"
+},
+"Presbytis chrysomelas": {
+"alt": [],
+"n": "婆罗洲叶猴",
+"src": "inat"
+},
+"Presbytis comata": {
+"alt": [],
+"n": "爪哇叶猴",
+"src": "inat"
+},
+"Presbytis femoralis": {
+"alt": [],
+"n": "印尼叶猴",
+"src": "inat"
+},
+"Presbytis frontata": {
+"alt": [],
+"n": "白额叶猴",
+"src": "inat"
+},
+"Presbytis hosei": {
+"alt": [],
+"n": "何氏叶猴",
+"src": "wiki"
+},
+"Presbytis melalophos": {
+"alt": [],
+"n": "黑脊叶猴",
+"src": "inat"
+},
+"Presbytis natunae": {
+"alt": [],
+"n": "纳土纳岛叶猴",
+"src": "inat"
+},
+"Presbytis percura": {
+"alt": [],
+"n": "东苏门答腊叶猴",
+"src": "inat"
+},
+"Presbytis potenziani": {
+"alt": [],
+"n": "门岛叶猴",
+"src": "wiki"
+},
+"Presbytis rubicunda": {
+"alt": [],
+"n": "栗红叶猴",
+"src": "inat"
+},
+"Presbytis siamensis": {
+"alt": [],
+"n": "白腿叶猴",
+"src": "inat"
+},
+"Presbytis thomasi": {
+"alt": [],
+"n": "托马斯叶猴",
+"src": "inat"
+},
+"Priapomys leonardi": {
+"alt": [],
+"n": "李氏小飞鼠",
+"src": "col"
+},
+"Priodontes maximus": {
+"alt": [
+[
+"大犰狳",
+"inat"
+]
+],
+"n": "巨犰狳",
+"src": "wiki"
+},
+"Prionailurus bengalensis": {
+"alt": [],
+"n": "豹猫",
+"src": "col"
+},
+"Prionailurus javanensis": {
+"alt": [],
+"n": "巴拉望豹猫",
+"src": "inat"
+},
+"Prionailurus planiceps": {
+"alt": [],
+"n": "扁头豹猫",
+"src": "wiki"
+},
+"Prionailurus rubiginosus": {
+"alt": [],
+"n": "锈斑豹猫",
+"src": "wiki"
+},
+"Prionailurus viverrinus": {
+"alt": [],
+"n": "渔猫",
+"src": "wiki"
+},
+"Prionodon linsang": {
+"alt": [],
+"n": "条纹林狸",
+"src": "wiki"
+},
+"Prionodon pardicolor": {
+"alt": [],
+"n": "斑林狸",
+"src": "col"
+},
+"Procapra gutturosa": {
+"alt": [
+[
+"黄羊",
+"wiki"
+]
+],
+"n": "蒙原羚",
+"src": "col"
+},
+"Procapra picticaudata": {
+"alt": [],
+"n": "藏原羚",
+"src": "col"
+},
+"Procapra przewalskii": {
+"alt": [],
+"n": "普氏原羚",
+"src": "col"
+},
+"Procavia capensis": {
+"alt": [
+[
+"岩蹄兔",
+"inat"
+]
+],
+"n": "蹄兔",
+"src": "wiki"
+},
+"Procolobus verus": {
+"alt": [
+[
+"橄榄绿疣猴",
+"inat"
+]
+],
+"n": "绿疣猴",
+"src": "wiki"
+},
+"Procyon cancrivorus": {
+"alt": [],
+"n": "食蟹浣熊",
+"src": "wiki"
+},
+"Procyon lotor": {
+"alt": [],
+"n": "浣熊",
+"src": "wiki"
+},
+"Procyon pygmaeus": {
+"alt": [],
+"n": "科苏梅尔浣熊",
+"src": "wiki"
+},
+"Proedromys bedfordi": {
+"alt": [],
+"n": "沟牙田鼠",
+"src": "col"
+},
+"Prolagus sardus": {
+"alt": [],
+"n": "意大利鼠兔",
+"src": "wiki"
+},
+"Prolemur simus": {
+"alt": [],
+"n": "大竹狐猴",
+"src": "wiki"
+},
+"Prometheomys schaposchnikowi": {
+"alt": [],
+"n": "长爪䶄",
+"src": "wiki"
+},
+"Pronolagus crassicaudatus": {
+"alt": [],
+"n": "厚尾岩兔",
+"src": "inat"
+},
+"Pronolagus randensis": {
+"alt": [
+[
+"兰德岩兔",
+"inat"
+]
+],
+"n": "高地红兔",
+"src": "wiki"
+},
+"Pronolagus rupestris": {
+"alt": [],
+"n": "史氏岩兔",
+"src": "inat"
+},
+"Pronolagus saundersiae": {
+"alt": [],
+"n": "何维特岩兔",
+"src": "inat"
+},
+"Propithecus candidus": {
+"alt": [],
+"n": "丝绒冕狐猴",
+"src": "inat"
+},
+"Propithecus coquereli": {
+"alt": [],
+"n": "克氏冕狐猴",
+"src": "inat"
+},
+"Propithecus deckenii": {
+"alt": [],
+"n": "瓦氏冕狐猴",
+"src": "inat"
+},
+"Propithecus diadema": {
+"alt": [],
+"n": "冕狐猴",
+"src": "wiki"
+},
+"Propithecus edwardsi": {
+"alt": [],
+"n": "埃氏冕狐猴",
+"src": "inat"
+},
+"Propithecus perrieri": {
+"alt": [],
+"n": "佩氏冕狐猴",
+"src": "inat"
+},
+"Propithecus tattersalli": {
+"alt": [],
+"n": "金冠冕狐猴",
+"src": "inat"
+},
+"Propithecus verreauxi": {
+"alt": [],
+"n": "维氏冕狐猴",
+"src": "wiki"
+},
+"Proteles cristatus": {
+"alt": [],
+"n": "土狼",
+"src": "wiki"
+},
+"Proteles septentrionalis": {
+"alt": [
+[
+"东非土狼",
+"inat"
+]
+],
+"n": "土狼",
+"src": "wiki"
+},
+"Pseudocheirus occidentalis": {
+"alt": [],
+"n": "西部环尾袋貂",
+"src": "inat"
+},
+"Pseudocheirus peregrinus": {
+"alt": [
+[
+"环尾袋貂",
+"inat"
+]
+],
+"n": "假掌袋貂",
+"src": "wiki"
+},
+"Pseudochirops archeri": {
+"alt": [],
+"n": "绿环尾袋貂",
+"src": "inat"
+},
+"Pseudois nayaur": {
+"alt": [],
+"n": "岩羊",
+"src": "col"
+},
+"Pseudomys gouldii": {
+"alt": [],
+"n": "古氏拟鼠",
+"src": "wiki"
+},
+"Pseudorca crassidens": {
+"alt": [],
+"n": "伪虎鲸",
+"src": "col"
+},
+"Pseudoryx nghetinhensis": {
+"alt": [],
+"n": "中南大羚",
+"src": "wiki"
+},
+"Pseudoryzomys simplex": {
+"alt": [],
+"n": "简稻鼠",
+"src": "wiki"
+},
+"Pseudosoriculus fumidus": {
+"alt": [],
+"n": "台湾长尾鼩",
+"src": "inat"
+},
+"Pteromys volans": {
+"alt": [],
+"n": "小飞鼠",
+"src": "col"
+},
+"Pteromyscus pulverulentus": {
+"alt": [],
+"n": "烟青飞鼠",
+"src": "wiki"
+},
+"Pteronura brasiliensis": {
+"alt": [],
+"n": "巨獭",
+"src": "wiki"
+},
+"Pteropus admiralitatum": {
+"alt": [],
+"n": "巴布亚狐蝠",
+"src": "inat"
+},
+"Pteropus alecto": {
+"alt": [],
+"n": "中央狐蝠",
+"src": "inat"
+},
+"Pteropus anetianus": {
+"alt": [],
+"n": "游狐蝠",
+"src": "inat"
+},
+"Pteropus brunneus": {
+"alt": [],
+"n": "棕狐蝠",
+"src": "wiki"
+},
+"Pteropus chrysoproctus": {
+"alt": [],
+"n": "金尾狐蝠",
+"src": "inat"
+},
+"Pteropus conspicillatus": {
+"alt": [],
+"n": "眼镜狐蝠",
+"src": "inat"
+},
+"Pteropus dasymallus": {
+"alt": [],
+"n": "琉球狐蝠",
+"src": "col"
+},
+"Pteropus hypomelanus": {
+"alt": [],
+"n": "小狐蝠",
+"src": "inat"
+},
+"Pteropus livingstonii": {
+"alt": [],
+"n": "科摩罗狐蝠",
+"src": "wiki"
+},
+"Pteropus lylei": {
+"alt": [],
+"n": "泰国狐蝠",
+"src": "wiki"
+},
+"Pteropus macrotis": {
+"alt": [],
+"n": "大狐蝠",
+"src": "inat"
+},
+"Pteropus mariannus": {
+"alt": [
+[
+"马里亚纳狐蝠",
+"inat"
+]
+],
+"n": "玛利安娜狐蝠",
+"src": "wiki"
+},
+"Pteropus medius": {
+"alt": [],
+"n": "印度狐蝠",
+"src": "wiki"
+},
+"Pteropus melanopogon": {
+"alt": [],
+"n": "黑髯狐蝠",
+"src": "inat"
+},
+"Pteropus melanotus": {
+"alt": [],
+"n": "黑耳狐蝠",
+"src": "inat"
+},
+"Pteropus molossinus": {
+"alt": [],
+"n": "东加罗林狐蝠",
+"src": "wiki"
+},
+"Pteropus neohibernicus": {
+"alt": [],
+"n": "俾斯麦狐蝠",
+"src": "inat"
+},
+"Pteropus niger": {
+"alt": [],
+"n": "毛里求斯狐蝠",
+"src": "inat"
+},
+"Pteropus ornatus": {
+"alt": [],
+"n": "丽狐蝠",
+"src": "inat"
+},
+"Pteropus pilosus": {
+"alt": [],
+"n": "绒狐蝠",
+"src": "wiki"
+},
+"Pteropus pohlei": {
+"alt": [],
+"n": "新几内亚狐蝠",
+"src": "inat"
+},
+"Pteropus poliocephalus": {
+"alt": [],
+"n": "灰头狐蝠",
+"src": "wiki"
+},
+"Pteropus pselaphon": {
+"alt": [],
+"n": "小笠原狐蝠",
+"src": "inat"
+},
+"Pteropus pumilus": {
+"alt": [],
+"n": "菲狐蝠",
+"src": "inat"
+},
+"Pteropus rodricensis": {
+"alt": [],
+"n": "罗得里格斯狐蝠",
+"src": "inat"
+},
+"Pteropus rufus": {
+"alt": [],
+"n": "马达加斯加狐蝠",
+"src": "inat"
+},
+"Pteropus samoensis": {
+"alt": [],
+"n": "萨摩亚狐蝠",
+"src": "wiki"
+},
+"Pteropus scapulatus": {
+"alt": [],
+"n": "岬狐蝠",
+"src": "inat"
+},
+"Pteropus seychellensis": {
+"alt": [],
+"n": "塞舌尔狐蝠",
+"src": "inat"
+},
+"Pteropus subniger": {
+"alt": [],
+"n": "马斯克林狐蝠",
+"src": "wiki"
+},
+"Pteropus tokudae": {
+"alt": [],
+"n": "关岛狐蝠",
+"src": "wiki"
+},
+"Pteropus tonganus": {
+"alt": [],
+"n": "海岛狐蝠",
+"src": "wiki"
+},
+"Pteropus vampyrus": {
+"alt": [
+[
+"马来大狐蝠",
+"inat"
+]
+],
+"n": "大狐蝠",
+"src": "wiki"
+},
+"Pteropus voeltzkowi": {
+"alt": [],
+"n": "奔巴狐蝠",
+"src": "inat"
+},
+"Pteropus woodfordi": {
+"alt": [],
+"n": "伍氏狐蝠",
+"src": "inat"
+},
+"Ptilocercus lowii": {
+"alt": [],
+"n": "笔尾树鼩",
+"src": "inat"
+},
+"Pudu puda": {
+"alt": [
+[
+"南普度鹿",
+"inat"
+]
+],
+"n": "智利巴鹿",
+"src": "wiki"
+},
+"Puma concolor": {
+"alt": [],
+"n": "美洲狮",
+"src": "wiki"
+},
+"Pusa caspica": {
+"alt": [],
+"n": "里海海豹",
+"src": "wiki"
+},
+"Pusa hispida": {
+"alt": [
+[
+"环斑海豹",
+"wiki"
+]
+],
+"n": "环海豹",
+"src": "col"
+},
+"Pusa saimensis": {
+"alt": [],
+"n": "塞马环斑海豹",
+"src": "wiki"
+},
+"Pusa sibirica": {
+"alt": [],
+"n": "贝加尔海豹",
+"src": "wiki"
+},
+"Pygathrix cinerea": {
+"alt": [],
+"n": "灰腿白臀叶猴",
+"src": "inat"
+},
+"Pygathrix nemaeus": {
+"alt": [
+[
+"红腿白臀叶猴",
+"inat"
+]
+],
+"n": "白臀叶猴",
+"src": "wiki"
+},
+"Pygathrix nigripes": {
+"alt": [],
+"n": "黑腿白臀叶猴",
+"src": "inat"
+},
+"Pygeretmus platyurus": {
+"alt": [],
+"n": "小肥尾跳鼠",
+"src": "inat"
+},
+"Pygeretmus pumilio": {
+"alt": [
+[
+"倭肥尾跳鼠",
+"inat"
+]
+],
+"n": "小地兔",
+"src": "col"
+},
+"Pygeretmus shitkovi": {
+"alt": [],
+"n": "大肥尾跳鼠",
+"src": "inat"
+},
+"Rangifer tarandus": {
+"alt": [],
+"n": "驯鹿",
+"src": "wiki"
+},
+"Raphicerus campestris": {
+"alt": [],
+"n": "小岩羚",
+"src": "wiki"
+},
+"Raphicerus melanotis": {
+"alt": [],
+"n": "黑耳岩羚",
+"src": "inat"
+},
+"Raphicerus sharpei": {
+"alt": [],
+"n": "沙氏岩羚",
+"src": "inat"
+},
+"Rattus andamanensis": {
+"alt": [
+[
+"印支林鼠",
+"wiki"
+]
+],
+"n": "黑缘齿鼠",
+"src": "col"
+},
+"Rattus baluensis": {
+"alt": [],
+"n": "巴鲁大家鼠",
+"src": "wiki"
+},
+"Rattus exulans": {
+"alt": [
+[
+"波利尼西亚鼠",
+"wiki"
+]
+],
+"n": "缅鼠",
+"src": "col"
+},
+"Rattus losea": {
+"alt": [],
+"n": "黄毛鼠",
+"src": "col"
+},
+"Rattus macleari": {
+"alt": [],
+"n": "麦克礼鼠",
+"src": "wiki"
+},
+"Rattus nativitatis": {
+"alt": [],
+"n": "牛犬鼠",
+"src": "wiki"
+},
+"Rattus nitidus": {
+"alt": [],
+"n": "大足鼠",
+"src": "col"
+},
+"Rattus norvegicus": {
+"alt": [
+[
+"褐鼠",
+"wiki"
+]
+],
+"n": "褐家鼠",
+"src": "col"
+},
+"Rattus pyctoris": {
+"alt": [],
+"n": "拟家鼠",
+"src": "col"
+},
+"Rattus rattus": {
+"alt": [],
+"n": "黑鼠",
+"src": "wiki"
+},
+"Rattus steini": {
+"alt": [],
+"n": "小棘鼠",
+"src": "wiki"
+},
+"Rattus tanezumi": {
+"alt": [
+[
+"亚洲家鼠",
+"wiki"
+]
+],
+"n": "黄胸鼠",
+"src": "col"
+},
+"Rattus turkestanicus": {
+"alt": [],
+"n": "拟家鼠",
+"src": "wiki"
+},
+"Ratufa affinis": {
+"alt": [],
+"n": "斑臀巨松鼠",
+"src": "inat"
+},
+"Ratufa bicolor": {
+"alt": [],
+"n": "巨松鼠",
+"src": "wiki"
+},
+"Ratufa indica": {
+"alt": [],
+"n": "印度巨松鼠",
+"src": "wiki"
+},
+"Ratufa macroura": {
+"alt": [],
+"n": "高原巨松鼠",
+"src": "inat"
+},
+"Redunca arundinum": {
+"alt": [],
+"n": "南苇羚",
+"src": "wiki"
+},
+"Redunca fulvorufula": {
+"alt": [],
+"n": "山苇羚",
+"src": "wiki"
+},
+"Redunca redunca": {
+"alt": [],
+"n": "苇羚",
+"src": "wiki"
+},
+"Reithrodontomys megalotis": {
+"alt": [],
+"n": "长耳禾鼠",
+"src": "inat"
+},
+"Rheithrosciurus macrotis": {
+"alt": [],
+"n": "溪松鼠",
+"src": "wiki"
+},
+"Rhinoceros sondaicus": {
+"alt": [],
+"n": "爪哇犀",
+"src": "wiki"
+},
+"Rhinoceros unicornis": {
+"alt": [],
+"n": "印度犀",
+"src": "wiki"
+},
+"Rhinolophus affinis": {
+"alt": [],
+"n": "中菊头蝠",
+"src": "col"
+},
+"Rhinolophus cognatus": {
+"alt": [],
+"n": "安达曼马蹄蝠",
+"src": "wiki"
+},
+"Rhinolophus cornutus": {
+"alt": [],
+"n": "角菊头蝠",
+"src": "wiki"
+},
+"Rhinolophus episcopus": {
+"alt": [],
+"n": "大耳菊头蝠",
+"src": "col"
+},
+"Rhinolophus ferrumequinum": {
+"alt": [],
+"n": "马铁菊头蝠",
+"src": "wiki"
+},
+"Rhinolophus formosae": {
+"alt": [
+[
+"台湾大蹄鼻蝠",
+"wiki"
+]
+],
+"n": "台湾菊头蝠",
+"src": "col"
+},
+"Rhinolophus hipposideros": {
+"alt": [],
+"n": "小蹄鼻蝠",
+"src": "wiki"
+},
+"Rhinolophus lepidus": {
+"alt": [],
+"n": "短翼菊头蝠",
+"src": "wiki"
+},
+"Rhinolophus luctus": {
+"alt": [],
+"n": "大菊头蝠",
+"src": "wiki"
+},
+"Rhinolophus macrotis": {
+"alt": [],
+"n": "大耳菊头蝠",
+"src": "wiki"
+},
+"Rhinolophus malayanus": {
+"alt": [
+[
+"马来亚菊头蝠",
+"wiki"
+]
+],
+"n": "马来菊头蝠",
+"src": "col"
+},
+"Rhinolophus marshalli": {
+"alt": [],
+"n": "马氏菊头蝠",
+"src": "col"
+},
+"Rhinolophus monoceros": {
+"alt": [
+[
+"角菊头蝠",
+"wiki"
+]
+],
+"n": "单角菊头蝠",
+"src": "col"
+},
+"Rhinolophus nippon": {
+"alt": [
+[
+"日本菊头蝠",
+"inat"
+]
+],
+"n": "马铁菊头蝠",
+"src": "col"
+},
+"Rhinolophus osgoodi": {
+"alt": [
+[
+"奥氏菊头蝠",
+"wiki"
+]
+],
+"n": "丽江菊头蝠",
+"src": "col"
+},
+"Rhinolophus pearsonii": {
+"alt": [],
+"n": "皮氏菊头蝠",
+"src": "col"
+},
+"Rhinolophus perniger": {
+"alt": [
+[
+"北方菊头蝠",
+"inat"
+]
+],
+"n": "大菊头蝠",
+"src": "col"
+},
+"Rhinolophus pusillus": {
+"alt": [
+[
+"菲菊头蝠",
+"inat"
+]
+],
+"n": "小菊头蝠",
+"src": "col"
+},
+"Rhinolophus rex": {
+"alt": [],
+"n": "贵州菊头蝠",
+"src": "col"
+},
+"Rhinolophus rouxii": {
+"alt": [],
+"n": "鲁氏菊头蝠",
+"src": "wiki"
+},
+"Rhinolophus shortridgei": {
+"alt": [
+[
+"肖氏菊头蝠",
+"inat"
+]
+],
+"n": "短翼菊头蝠",
+"src": "col"
+},
+"Rhinolophus siamensis": {
+"alt": [
+[
+"泰国菊头蝠",
+"inat"
+]
+],
+"n": "清迈菊头蝠",
+"src": "col"
+},
+"Rhinolophus sinicus": {
+"alt": [],
+"n": "中华菊头蝠",
+"src": "col"
+},
+"Rhinolophus stheno": {
+"alt": [],
+"n": "小褐菊头蝠",
+"src": "wiki"
+},
+"Rhinolophus subbadius": {
+"alt": [],
+"n": "葛氏菊头蝠",
+"src": "inat"
+},
+"Rhinolophus thomasi": {
+"alt": [],
+"n": "托氏菊头蝠",
+"src": "col"
+},
+"Rhinolophus trifoliatus": {
+"alt": [],
+"n": "三叶菊头蝠",
+"src": "inat"
+},
+"Rhinolophus xinanzhongguoensis": {
+"alt": [
+[
+"锲鞍菊头蝠",
+"inat"
+]
+],
+"n": "西南菊头蝠",
+"src": "col"
+},
+"Rhinolophus yunanensis": {
+"alt": [
+[
+"云南脊鼻蝠",
+"inat"
+]
+],
+"n": "云南菊头蝠",
+"src": "col"
+},
+"Rhinopithecus avunculus": {
+"alt": [],
+"n": "越南金丝猴",
+"src": "wiki"
+},
+"Rhinopithecus bieti": {
+"alt": [],
+"n": "滇金丝猴",
+"src": "col"
+},
+"Rhinopithecus brelichi": {
+"alt": [],
+"n": "黔金丝猴",
+"src": "col"
+},
+"Rhinopithecus roxellana": {
+"alt": [],
+"n": "川金丝猴",
+"src": "col"
+},
+"Rhinopithecus strykeri": {
+"alt": [
+[
+"怒江金丝猴",
+"inat"
+]
+],
+"n": "缅甸金丝猴",
+"src": "col"
+},
+"Rhinosciurus laticaudatus": {
+"alt": [],
+"n": "鼩吻松鼠",
+"src": "wiki"
+},
+"Rhizomys pruinosus": {
+"alt": [],
+"n": "银星竹鼠",
+"src": "col"
+},
+"Rhizomys sinensis": {
+"alt": [],
+"n": "中华竹鼠",
+"src": "col"
+},
+"Rhizomys sumatrensis": {
+"alt": [],
+"n": "大竹鼠",
+"src": "col"
+},
+"Rhizoplagiodontia lemkei": {
+"alt": [],
+"n": "莱氏硬毛鼠",
+"src": "wiki"
+},
+"Rhombomys opimus": {
+"alt": [],
+"n": "大沙鼠",
+"src": "col"
+},
+"Rhynchocyon chrysopygus": {
+"alt": [],
+"n": "黄臀象鼩",
+"src": "wiki"
+},
+"Rhynchocyon petersi": {
+"alt": [],
+"n": "黑象鼩",
+"src": "wiki"
+},
+"Rhynchocyon udzungwensis": {
+"alt": [],
+"n": "灰脸象尖鼠",
+"src": "wiki"
+},
+"Rhynchogale melleri": {
+"alt": [],
+"n": "梅氏獴",
+"src": "wiki"
+},
+"Rhyncholestes raphanurus": {
+"alt": [],
+"n": "智利袋鼠",
+"src": "wiki"
+},
+"Rhynchonycteris naso": {
+"alt": [],
+"n": "缨蝠",
+"src": "inat"
+},
+"Romerolagus diazi": {
+"alt": [],
+"n": "火山兔",
+"src": "wiki"
+},
+"Rousettus amplexicaudatus": {
+"alt": [],
+"n": "抱尾果蝠",
+"src": "col"
+},
+"Rousettus leschenaultii": {
+"alt": [],
+"n": "棕果蝠",
+"src": "col"
+},
+"Rousettus madagascariensis": {
+"alt": [],
+"n": "马岛果蝠",
+"src": "inat"
+},
+"Rubrisciurus rubriventer": {
+"alt": [],
+"n": "红胸松鼠",
+"src": "wiki"
+},
+"Rucervus duvaucelii": {
+"alt": [
+[
+"泽鹿",
+"inat"
+]
+],
+"n": "沼鹿",
+"src": "wiki"
+},
+"Rucervus eldii": {
+"alt": [],
+"n": "坡鹿",
+"src": "col"
+},
+"Rucervus schomburgki": {
+"alt": [],
+"n": "熊氏鹿",
+"src": "wiki"
+},
+"Rungwecebus kipunji": {
+"alt": [],
+"n": "伦圭奇庞吉猴",
+"src": "inat"
+},
+"Rupicapra pyrenaica": {
+"alt": [],
+"n": "比利牛斯臆羚",
+"src": "wiki"
+},
+"Rupicapra rupicapra": {
+"alt": [],
+"n": "臆羚",
+"src": "wiki"
+},
+"Rusa alfredi": {
+"alt": [],
+"n": "阿氏鹿",
+"src": "inat"
+},
+"Rusa marianna": {
+"alt": [],
+"n": "菲律宾棕鹿",
+"src": "inat"
+},
+"Rusa timorensis": {
+"alt": [],
+"n": "鬣鹿",
+"src": "wiki"
+},
+"Rusa unicolor": {
+"alt": [],
+"n": "水鹿",
+"src": "col"
+},
+"Saccopteryx bilineata": {
+"alt": [],
+"n": "大银线蝠",
+"src": "inat"
+},
+"Saccopteryx gymnura": {
+"alt": [],
+"n": "裸尾银线蝠",
+"src": "inat"
+},
+"Saccopteryx leptura": {
+"alt": [],
+"n": "小银线蝠",
+"src": "inat"
+},
+"Saguinus bicolor": {
+"alt": [
+[
+"黑白柽柳猴",
+"inat"
+]
+],
+"n": "黑白花狨",
+"src": "wiki"
+},
+"Saguinus fuscicollis": {
+"alt": [],
+"n": "棕须柽柳猴",
+"src": "inat"
+},
+"Saguinus geoffroyi": {
+"alt": [
+[
+"斑柽柳猴",
+"inat"
+]
+],
+"n": "棉冠獠狨",
+"src": "wiki"
+},
+"Saguinus imperator": {
+"alt": [
+[
+"皇柽柳猴",
+"inat"
+]
+],
+"n": "皇狨猴",
+"src": "wiki"
+},
+"Saguinus inustus": {
+"alt": [],
+"n": "烙印柽柳猴",
+"src": "inat"
+},
+"Saguinus labiatus": {
+"alt": [],
+"n": "白唇柽柳猴",
+"src": "inat"
+},
+"Saguinus leucopus": {
+"alt": [
+[
+"白足柽柳猴",
+"inat"
+]
+],
+"n": "白足狨",
+"src": "wiki"
+},
+"Saguinus martinsi": {
+"alt": [],
+"n": "马丁柽柳猴",
+"src": "inat"
+},
+"Saguinus midas": {
+"alt": [],
+"n": "赤掌柽柳猴",
+"src": "inat"
+},
+"Saguinus mystax": {
+"alt": [],
+"n": "长须柽柳猴",
+"src": "inat"
+},
+"Saguinus niger": {
+"alt": [],
+"n": "黑柽柳猴",
+"src": "inat"
+},
+"Saguinus nigricollis": {
+"alt": [],
+"n": "黑须柽柳猴",
+"src": "inat"
+},
+"Saguinus oedipus": {
+"alt": [],
+"n": "绒顶柽柳猴",
+"src": "wiki"
+},
+"Saguinus pileatus": {
+"alt": [],
+"n": "红帽柽柳猴",
+"src": "inat"
+},
+"Saguinus tripartitus": {
+"alt": [],
+"n": "金须柽柳猴",
+"src": "inat"
+},
+"Saiga tatarica": {
+"alt": [],
+"n": "高鼻羚羊",
+"src": "wiki"
+},
+"Saimiri boliviensis": {
+"alt": [],
+"n": "亚马逊松鼠猴",
+"src": "inat"
+},
+"Saimiri cassiquiarensis": {
+"alt": [],
+"n": "洪氏松鼠猴",
+"src": "inat"
+},
+"Saimiri collinsi": {
+"alt": [],
+"n": "柯氏松鼠猴",
+"src": "inat"
+},
+"Saimiri oerstedii": {
+"alt": [],
+"n": "红背松鼠猴",
+"src": "wiki"
+},
+"Saimiri sciureus": {
+"alt": [],
+"n": "松鼠猴",
+"src": "wiki"
+},
+"Saimiri ustus": {
+"alt": [],
+"n": "马河松鼠猴",
+"src": "inat"
+},
+"Saimiri vanzolinii": {
+"alt": [],
+"n": "黑冠松鼠猴",
+"src": "inat"
+},
+"Salanoia concolor": {
+"alt": [],
+"n": "纯色獴",
+"src": "wiki"
+},
+"Salpingotus crassicauda": {
+"alt": [],
+"n": "肥尾心颅跳鼠",
+"src": "col"
+},
+"Salpingotus kozlovi": {
+"alt": [],
+"n": "三趾心颅跳鼠",
+"src": "col"
+},
+"Santamartamys rufodorsalis": {
+"alt": [],
+"n": "红冠树鼠",
+"src": "wiki"
+},
+"Sapajus apella": {
+"alt": [],
+"n": "黑帽悬猴",
+"src": "inat"
+},
+"Sapajus cay": {
+"alt": [],
+"n": "巾冠悬猴",
+"src": "inat"
+},
+"Sapajus flavius": {
+"alt": [],
+"n": "金发悬猴",
+"src": "inat"
+},
+"Sapajus libidinosus": {
+"alt": [],
+"n": "髯悬猴",
+"src": "inat"
+},
+"Sapajus nigritus": {
+"alt": [],
+"n": "黑角悬猴",
+"src": "inat"
+},
+"Sapajus robustus": {
+"alt": [],
+"n": "黑冠悬猴",
+"src": "inat"
+},
+"Sapajus xanthosternos": {
+"alt": [
+[
+"金腹悬猴",
+"inat"
+]
+],
+"n": "金腹卷尾猴",
+"src": "wiki"
+},
+"Sarcophilus harrisii": {
+"alt": [],
+"n": "袋獾",
+"src": "wiki"
+},
+"Scalopus aquaticus": {
+"alt": [],
+"n": "美洲鼹",
+"src": "inat"
+},
+"Scapanulus oweni": {
+"alt": [],
+"n": "甘肃鼹",
+"src": "col"
+},
+"Scapanus latimanus": {
+"alt": [],
+"n": "毛腕鼹",
+"src": "inat"
+},
+"Scapanus orarius": {
+"alt": [],
+"n": "海岸鼹",
+"src": "inat"
+},
+"Scapanus townsendii": {
+"alt": [],
+"n": "西美鼹",
+"src": "inat"
+},
+"Scaptochirus moschatus": {
+"alt": [],
+"n": "麝鼹",
+"src": "col"
+},
+"Scaptonyx affinis": {
+"alt": [],
+"n": "德钦长尾鼹",
+"src": "col"
+},
+"Scaptonyx fusicauda": {
+"alt": [
+[
+"针尾鼹",
+"wiki"
+],
+[
+"长尾鼩鼹",
+"inat"
+]
+],
+"n": "川西长尾鼹",
+"src": "col"
+},
+"Scaptonyx wangi": {
+"alt": [],
+"n": "高黎贡长尾鼹",
+"src": "col"
+},
+"Scarturus elater": {
+"alt": [],
+"n": "小五趾跳鼠",
+"src": "col"
+},
+"Sciurillus pusillus": {
+"alt": [],
+"n": "南美俾格米松鼠",
+"src": "wiki"
+},
+"Sciurocheirus alleni": {
+"alt": [],
+"n": "阿氏婴猴",
+"src": "inat"
+},
+"Sciurotamias davidianus": {
+"alt": [],
+"n": "岩松鼠",
+"src": "col"
+},
+"Sciurotamias forresti": {
+"alt": [],
+"n": "侧纹岩松鼠",
+"src": "wiki"
+},
+"Sciurus aberti": {
+"alt": [],
+"n": "缨耳松鼠",
+"src": "wiki"
+},
+"Sciurus aestuans": {
+"alt": [],
+"n": "夏眠松鼠",
+"src": "inat"
+},
+"Sciurus alleni": {
+"alt": [],
+"n": "亚氏松鼠",
+"src": "inat"
+},
+"Sciurus anomalus": {
+"alt": [],
+"n": "中东松鼠",
+"src": "wiki"
+},
+"Sciurus arizonensis": {
+"alt": [],
+"n": "亚利桑那灰松鼠",
+"src": "inat"
+},
+"Sciurus aureogaster": {
+"alt": [],
+"n": "金腹松鼠",
+"src": "inat"
+},
+"Sciurus brasiliensis": {
+"alt": [],
+"n": "巴西松鼠",
+"src": "inat"
+},
+"Sciurus carolinensis": {
+"alt": [
+[
+"东美松鼠",
+"inat"
+]
+],
+"n": "灰松鼠",
+"src": "wiki"
+},
+"Sciurus colliaei": {
+"alt": [],
+"n": "灰尾松鼠",
+"src": "inat"
+},
+"Sciurus deppei": {
+"alt": [],
+"n": "达氏松鼠",
+"src": "wiki"
+},
+"Sciurus granatensis": {
+"alt": [],
+"n": "格拉纳达松鼠",
+"src": "inat"
+},
+"Sciurus griseus": {
+"alt": [],
+"n": "西美松鼠",
+"src": "inat"
+},
+"Sciurus ignitus": {
+"alt": [],
+"n": "火毛松鼠",
+"src": "inat"
+},
+"Sciurus igniventris": {
+"alt": [],
+"n": "火腹松鼠",
+"src": "inat"
+},
+"Sciurus lis": {
+"alt": [],
+"n": "日本松鼠",
+"src": "wiki"
+},
+"Sciurus meridionalis": {
+"alt": [],
+"n": "卡拉布里亚黑松鼠",
+"src": "inat"
+},
+"Sciurus nayaritensis": {
+"alt": [],
+"n": "纳亚里特松鼠",
+"src": "inat"
+},
+"Sciurus niger": {
+"alt": [],
+"n": "狐松鼠",
+"src": "wiki"
+},
+"Sciurus oculatus": {
+"alt": [],
+"n": "大眼松鼠",
+"src": "inat"
+},
+"Sciurus pucheranii": {
+"alt": [],
+"n": "安第斯松鼠",
+"src": "inat"
+},
+"Sciurus pyrrhinus": {
+"alt": [],
+"n": "胡宁红松鼠",
+"src": "inat"
+},
+"Sciurus richmondi": {
+"alt": [],
+"n": "李奇蒙松鼠",
+"src": "inat"
+},
+"Sciurus spadiceus": {
+"alt": [],
+"n": "南部亚马逊红松鼠",
+"src": "inat"
+},
+"Sciurus stramineus": {
+"alt": [],
+"n": "麦桔松鼠",
+"src": "inat"
+},
+"Sciurus variegatoides": {
+"alt": [],
+"n": "杂色松鼠",
+"src": "wiki"
+},
+"Sciurus vulgaris": {
+"alt": [
+[
+"欧亚红松鼠",
+"wiki"
+]
+],
+"n": "北松鼠",
+"src": "col"
+},
+"Sciurus yucatanensis": {
+"alt": [],
+"n": "尤卡坦松鼠",
+"src": "inat"
+},
+"Scleronycteris ega": {
+"alt": [],
+"n": "鼓颏长舌蝠",
+"src": "wiki"
+},
+"Scotomanes ornatus": {
+"alt": [],
+"n": "斑蝠",
+"src": "col"
+},
+"Scotophilus borbonicus": {
+"alt": [],
+"n": "中黄蝠",
+"src": "wiki"
+},
+"Scotophilus heathii": {
+"alt": [],
+"n": "大黄蝠",
+"src": "col"
+},
+"Scotophilus kuhlii": {
+"alt": [
+[
+"高头蝠",
+"wiki"
+]
+],
+"n": "小黄蝠",
+"src": "col"
+},
+"Scotozous dormeri": {
+"alt": [
+[
+"道氏伏翼",
+"inat"
+]
+],
+"n": "道氏拟伏翼",
+"src": "wiki"
+},
+"Sekeetamys calurus": {
+"alt": [],
+"n": "蓬尾沙鼠",
+"src": "wiki"
+},
+"Selevinia betpakdalaensis": {
+"alt": [],
+"n": "荒漠睡鼠",
+"src": "wiki"
+},
+"Semnopithecus ajax": {
+"alt": [],
+"n": "克什米尔灰叶猴",
+"src": "inat"
+},
+"Semnopithecus entellus": {
+"alt": [
+[
+"印度灰叶猴",
+"inat"
+]
+],
+"n": "长尾叶猴",
+"src": "wiki"
+},
+"Semnopithecus hector": {
+"alt": [],
+"n": "赫克托尔灰叶猴",
+"src": "inat"
+},
+"Semnopithecus hypoleucos": {
+"alt": [],
+"n": "黑足灰叶猴",
+"src": "inat"
+},
+"Semnopithecus johnii": {
+"alt": [],
+"n": "尼尔吉里长尾叶猴",
+"src": "inat"
+},
+"Semnopithecus priam": {
+"alt": [],
+"n": "缨冠灰叶猴",
+"src": "inat"
+},
+"Semnopithecus schistaceus": {
+"alt": [],
+"n": "喜山长尾叶猴",
+"src": "col"
+},
+"Semnopithecus vetulus": {
+"alt": [],
+"n": "紫脸乌叶猴",
+"src": "inat"
+},
+"Setifer setosus": {
+"alt": [],
+"n": "大马岛猬",
+"src": "inat"
+},
+"Setonix brachyurus": {
+"alt": [],
+"n": "短尾矮袋鼠",
+"src": "wiki"
+},
+"Sicista armenica": {
+"alt": [],
+"n": "亚美尼亚蹶鼠",
+"src": "inat"
+},
+"Sicista betulina": {
+"alt": [],
+"n": "林蹶鼠",
+"src": "wiki"
+},
+"Sicista caucasica": {
+"alt": [],
+"n": "高加索蹶鼠",
+"src": "inat"
+},
+"Sicista caudata": {
+"alt": [],
+"n": "长尾蹶鼠",
+"src": "col"
+},
+"Sicista concolor": {
+"alt": [
+[
+"蹶鼠",
+"wiki"
+]
+],
+"n": "中国蹶鼠",
+"src": "col"
+},
+"Sicista kluchorica": {
+"alt": [],
+"n": "格鲁吉亚蹶鼠",
+"src": "inat"
+},
+"Sicista napaea": {
+"alt": [],
+"n": "阿尔泰蹶鼠",
+"src": "inat"
+},
+"Sicista pseudonapaea": {
+"alt": [],
+"n": "灰蹶鼠",
+"src": "col"
+},
+"Sicista strandi": {
+"alt": [],
+"n": "南部蹶鼠",
+"src": "inat"
+},
+"Sicista subtilis": {
+"alt": [],
+"n": "草原蹶鼠",
+"src": "col"
+},
+"Sicista tianschanica": {
+"alt": [],
+"n": "天山蹶鼠",
+"src": "wiki"
+},
+"Sigmodon hispidus": {
+"alt": [],
+"n": "刚毛棉鼠",
+"src": "inat"
+},
+"Simias concolor": {
+"alt": [],
+"n": "豚尾叶猴",
+"src": "wiki"
+},
+"Sminthopsis crassicaudata": {
+"alt": [],
+"n": "脂尾袋鼩",
+"src": "wiki"
+},
+"Sminthopsis psammophila": {
+"alt": [],
+"n": "沙漠袋貂",
+"src": "wiki"
+},
+"Smutsia gigantea": {
+"alt": [],
+"n": "大穿山甲",
+"src": "wiki"
+},
+"Smutsia temminckii": {
+"alt": [
+[
+"南非地穿山甲",
+"inat"
+]
+],
+"n": "南非穿山甲",
+"src": "wiki"
+},
+"Solenodon marcanoi": {
+"alt": [],
+"n": "马氏沟齿鼩",
+"src": "wiki"
+},
+"Solenodon paradoxus": {
+"alt": [],
+"n": "沟齿鼩",
+"src": "inat"
+},
+"Sorex araneus": {
+"alt": [
+[
+"鼩鼱",
+"inat"
+]
+],
+"n": "普通鼩鼱",
+"src": "wiki"
+},
+"Sorex asper": {
+"alt": [
+[
+"粗鼩鼱",
+"wiki"
+]
+],
+"n": "天山鼩鼱",
+"src": "col"
+},
+"Sorex bedfordiae": {
+"alt": [],
+"n": "小纹背鼩鼱",
+"src": "col"
+},
+"Sorex buchariensis": {
+"alt": [],
+"n": "帕米尔鼩鼱",
+"src": "wiki"
+},
+"Sorex caecutiens": {
+"alt": [],
+"n": "中鼩鼱",
+"src": "col"
+},
+"Sorex cansulus": {
+"alt": [],
+"n": "甘肃鼩鼱",
+"src": "col"
+},
+"Sorex cinereus": {
+"alt": [],
+"n": "花面鼩鼱",
+"src": "inat"
+},
+"Sorex cylindricauda": {
+"alt": [],
+"n": "纹背鼩鼱",
+"src": "col"
+},
+"Sorex daphaenodon": {
+"alt": [
+[
+"栗齿鼩鼱",
+"wiki"
+]
+],
+"n": "大齿鼩鼱",
+"src": "col"
+},
+"Sorex excelsus": {
+"alt": [],
+"n": "云南鼩鼱",
+"src": "col"
+},
+"Sorex gracillimus": {
+"alt": [],
+"n": "细鼩鼱",
+"src": "col"
+},
+"Sorex isodon": {
+"alt": [
+[
+"东北鼩鼱",
+"wiki"
+]
+],
+"n": "远东鼩鼱",
+"src": "col"
+},
+"Sorex kozlovi": {
+"alt": [],
+"n": "柯氏鼩鼱",
+"src": "wiki"
+},
+"Sorex minutissimus": {
+"alt": [],
+"n": "姬鼩鼱",
+"src": "col"
+},
+"Sorex minutus": {
+"alt": [],
+"n": "小鼩鼱",
+"src": "col"
+},
+"Sorex mirabilis": {
+"alt": [],
+"n": "大鼩鼱",
+"src": "col"
+},
+"Sorex planiceps": {
+"alt": [],
+"n": "克什米尔鼩鼱",
+"src": "inat"
+},
+"Sorex roboratus": {
+"alt": [
+[
+"阿尔泰鼩鼱",
+"wiki"
+]
+],
+"n": "扁颅鼩鼱",
+"src": "col"
+},
+"Sorex sinalis": {
+"alt": [
+[
+"欧鼩鼱",
+"wiki"
+]
+],
+"n": "陕西鼩鼱",
+"src": "col"
+},
+"Sorex thibetanus": {
+"alt": [
+[
+"西藏鼩鼱",
+"wiki"
+]
+],
+"n": "藏鼩鼱",
+"src": "col"
+},
+"Sorex tundrensis": {
+"alt": [
+[
+"阿拉斯加鼩鼱",
+"wiki"
+]
+],
+"n": "苔原鼩鼱",
+"src": "col"
+},
+"Sorex unguiculatus": {
+"alt": [
+[
+"库页鼩鼱",
+"wiki"
+]
+],
+"n": "长爪鼩鼱",
+"src": "col"
+},
+"Soriculus beibengensis": {
+"alt": [],
+"n": "背崩长尾鼩鼱",
+"src": "col"
+},
+"Soriculus medogensis": {
+"alt": [],
+"n": "墨脱长尾鼩鼱",
+"src": "col"
+},
+"Soriculus nigrescens": {
+"alt": [
+[
+"锡金长尾鼩",
+"wiki"
+]
+],
+"n": "大爪长尾鼩鼱",
+"src": "col"
+},
+"Soriculus nivatus": {
+"alt": [],
+"n": "雪山大爪长尾鼩鼱",
+"src": "col"
+},
+"Sotalia fluviatilis": {
+"alt": [
+[
+"土库海豚",
+"inat"
+]
+],
+"n": "土库河豚",
+"src": "wiki"
+},
+"Sotalia guianensis": {
+"alt": [],
+"n": "圭亚那海豚",
+"src": "inat"
+},
+"Sousa chinensis": {
+"alt": [],
+"n": "中华白海豚",
+"src": "col"
+},
+"Sousa plumbea": {
+"alt": [],
+"n": "灰白海豚",
+"src": "inat"
+},
+"Sousa sahulensis": {
+"alt": [],
+"n": "澳洲驼海豚",
+"src": "inat"
+},
+"Sousa teuszii": {
+"alt": [],
+"n": "大西洋驼海豚",
+"src": "inat"
+},
+"Spalacopus cyanus": {
+"alt": [],
+"n": "鼢足鼠",
+"src": "wiki"
+},
+"Speothos venaticus": {
+"alt": [],
+"n": "薮犬",
+"src": "wiki"
+},
+"Spermophilus alaschanicus": {
+"alt": [],
+"n": "阿拉善黄鼠",
+"src": "inat"
+},
+"Spermophilus brevicauda": {
+"alt": [],
+"n": "短尾黄鼠",
+"src": "inat"
+},
+"Spermophilus dauricus": {
+"alt": [],
+"n": "达乌尔黄鼠",
+"src": "col"
+},
+"Spermophilus erythrogenys": {
+"alt": [],
+"n": "赤颊黄鼠",
+"src": "inat"
+},
+"Spermophilus fulvus": {
+"alt": [],
+"n": "沙黄鼠",
+"src": "inat"
+},
+"Spermophilus major": {
+"alt": [],
+"n": "大黄鼠",
+"src": "wiki"
+},
+"Spermophilus musicus": {
+"alt": [],
+"n": "高加索黄鼠",
+"src": "inat"
+},
+"Spermophilus pallidicauda": {
+"alt": [],
+"n": "淡尾黄鼠",
+"src": "inat"
+},
+"Spermophilus pygmaeus": {
+"alt": [],
+"n": "小黄鼠",
+"src": "inat"
+},
+"Spermophilus relictus": {
+"alt": [],
+"n": "天山黄鼠",
+"src": "wiki"
+},
+"Spermophilus suslicus": {
+"alt": [],
+"n": "斑点黄鼠",
+"src": "inat"
+},
+"Sphaerias blanfordi": {
+"alt": [
+[
+"布氏球果蝠",
+"wiki"
+]
+],
+"n": "球果蝠",
+"src": "col"
+},
+"Spilocuscus kraemeri": {
+"alt": [],
+"n": "马努斯斑袋貂",
+"src": "inat"
+},
+"Spilocuscus maculatus": {
+"alt": [],
+"n": "斑袋貂",
+"src": "wiki"
+},
+"Spilocuscus papuensis": {
+"alt": [],
+"n": "巴布亚斑袋貂",
+"src": "inat"
+},
+"Spilocuscus rufoniger": {
+"alt": [],
+"n": "卷尾斑袋貂",
+"src": "wiki"
+},
+"Spilocuscus wilsoni": {
+"alt": [],
+"n": "蓝眼斑袋貂",
+"src": "inat"
+},
+"Spilogale angustifrons": {
+"alt": [],
+"n": "南部斑臭鼬",
+"src": "inat"
+},
+"Spilogale gracilis": {
+"alt": [],
+"n": "西部斑臭鼬",
+"src": "inat"
+},
+"Spilogale interrupta": {
+"alt": [],
+"n": "平原斑臭鼬",
+"src": "inat"
+},
+"Spilogale putorius": {
+"alt": [],
+"n": "斑臭鼬",
+"src": "inat"
+},
+"Spilogale pygmaea": {
+"alt": [],
+"n": "侏斑臭鼬",
+"src": "inat"
+},
+"Stenella attenuata": {
+"alt": [
+[
+"热带斑海豚",
+"wiki"
+],
+[
+"点斑原海豚",
+"inat"
+]
+],
+"n": "热带点斑原海豚",
+"src": "col"
+},
+"Stenella clymene": {
+"alt": [],
+"n": "短吻飞旋原海豚",
+"src": "inat"
+},
+"Stenella coeruleoalba": {
+"alt": [],
+"n": "条纹原海豚",
+"src": "col"
+},
+"Stenella frontalis": {
+"alt": [
+[
+"花斑原海豚",
+"inat"
+]
+],
+"n": "大西洋斑海豚",
+"src": "wiki"
+},
+"Stenella longirostris": {
+"alt": [
+[
+"长吻飞旋海豚",
+"wiki"
+]
+],
+"n": "飞旋原海豚",
+"src": "col"
+},
+"Steno bredanensis": {
+"alt": [],
+"n": "糙齿海豚",
+"src": "col"
+},
+"Stenocranius gregalis": {
+"alt": [],
+"n": "狭颅田鼠",
+"src": "wiki"
+},
+"Stylodipus andrewsi": {
+"alt": [
+[
+"内蒙羽尾跳鼠",
+"inat"
+]
+],
+"n": "蒙古羽尾跳鼠",
+"src": "col"
+},
+"Stylodipus sungorus": {
+"alt": [],
+"n": "准噶尔羽尾跳鼠",
+"src": "col"
+},
+"Stylodipus telum": {
+"alt": [],
+"n": "羽尾跳鼠",
+"src": "inat"
+},
+"Submyotodon latirostris": {
+"alt": [
+[
+"宽吻鼠耳蝠",
+"wiki"
+]
+],
+"n": "台湾宽吻蝠",
+"src": "col"
+},
+"Submyotodon moupinensis": {
+"alt": [],
+"n": "宝兴宽吻蝠",
+"src": "col"
+},
+"Subulo chunyi": {
+"alt": [],
+"n": "小短角鹿",
+"src": "inat"
+},
+"Subulo gouazoubira": {
+"alt": [],
+"n": "灰短角鹿",
+"src": "inat"
+},
+"Suncus etruscus": {
+"alt": [],
+"n": "小臭鼩",
+"src": "col"
+},
+"Suncus murinus": {
+"alt": [],
+"n": "臭鼩",
+"src": "col"
+},
+"Suncus stoliczkanus": {
+"alt": [],
+"n": "中臭鼩",
+"src": "wiki"
+},
+"Suricata suricatta": {
+"alt": [
+[
+"细尾獴",
+"inat"
+]
+],
+"n": "狐獴",
+"src": "wiki"
+},
+"Sus ahoenobarbus": {
+"alt": [],
+"n": "巴拉望须猪",
+"src": "wiki"
+},
+"Sus barbatus": {
+"alt": [
+[
+"婆罗洲须猪",
+"inat"
+]
+],
+"n": "须猪",
+"src": "wiki"
+},
+"Sus cebifrons": {
+"alt": [
+[
+"米沙鄢野猪",
+"inat"
+]
+],
+"n": "卷毛野猪",
+"src": "wiki"
+},
+"Sus celebensis": {
+"alt": [
+[
+"苏拉维西野猪",
+"inat"
+]
+],
+"n": "苏拉威西野猪",
+"src": "wiki"
+},
+"Sus domesticus": {
+"alt": [],
+"n": "家猪",
+"src": "wiki"
+},
+"Sus oliveri": {
+"alt": [],
+"n": "民都洛野猪",
+"src": "inat"
+},
+"Sus philippensis": {
+"alt": [],
+"n": "菲律宾野猪",
+"src": "inat"
+},
+"Sus scrofa": {
+"alt": [],
+"n": "野猪",
+"src": "col"
+},
+"Sus verrucosus": {
+"alt": [
+[
+"爪哇野猪",
+"inat"
+]
+],
+"n": "爪哇疣猪",
+"src": "wiki"
+},
+"Sylvicapra grimmia": {
+"alt": [
+[
+"灰麂羚",
+"inat"
+]
+],
+"n": "灰小羚羊",
+"src": "wiki"
+},
+"Sylvilagus andinus": {
+"alt": [],
+"n": "安第斯棉尾兔",
+"src": "inat"
+},
+"Sylvilagus aquaticus": {
+"alt": [],
+"n": "沼泽棉尾兔",
+"src": "wiki"
+},
+"Sylvilagus audubonii": {
+"alt": [],
+"n": "沙漠棉尾兔",
+"src": "inat"
+},
+"Sylvilagus bachmani": {
+"alt": [
+[
+"林兔",
+"inat"
+]
+],
+"n": "粗尾棉尾兔",
+"src": "wiki"
+},
+"Sylvilagus brasiliensis": {
+"alt": [
+[
+"南美森林兔",
+"inat"
+]
+],
+"n": "森林兔",
+"src": "wiki"
+},
+"Sylvilagus cunicularius": {
+"alt": [],
+"n": "南墨林兔",
+"src": "inat"
+},
+"Sylvilagus dicei": {
+"alt": [],
+"n": "戴斯棉尾兔",
+"src": "wiki"
+},
+"Sylvilagus floridanus": {
+"alt": [],
+"n": "东部棉尾兔",
+"src": "wiki"
+},
+"Sylvilagus gabbi": {
+"alt": [],
+"n": "中美洲棉尾兔",
+"src": "inat"
+},
+"Sylvilagus graysoni": {
+"alt": [],
+"n": "格雷森棉尾兔",
+"src": "inat"
+},
+"Sylvilagus idahoensis": {
+"alt": [],
+"n": "侏兔",
+"src": "wiki"
+},
+"Sylvilagus insonus": {
+"alt": [],
+"n": "中墨林兔",
+"src": "wiki"
+},
+"Sylvilagus nuttallii": {
+"alt": [],
+"n": "山棉尾兔",
+"src": "inat"
+},
+"Sylvilagus obscurus": {
+"alt": [],
+"n": "阿巴拉契亚棉尾兔",
+"src": "inat"
+},
+"Sylvilagus palustris": {
+"alt": [],
+"n": "泽兔",
+"src": "inat"
+},
+"Sylvilagus transitionalis": {
+"alt": [],
+"n": "新英格兰棉尾兔",
+"src": "wiki"
+},
+"Symphalangus syndactylus": {
+"alt": [],
+"n": "合趾猿",
+"src": "wiki"
+},
+"Synaptomys cooperi": {
+"alt": [],
+"n": "南泽旅鼠",
+"src": "inat"
+},
+"Syncerus caffer": {
+"alt": [],
+"n": "非洲水牛",
+"src": "wiki"
+},
+"Syntheosciurus brochus": {
+"alt": [],
+"n": "山松鼠",
+"src": "wiki"
+},
+"Tachyglossus aculeatus": {
+"alt": [
+[
+"短吻针鼹",
+"inat"
+]
+],
+"n": "澳洲针鼹",
+"src": "wiki"
+},
+"Tachyoryctes macrocephalus": {
+"alt": [],
+"n": "大东非鼹鼠",
+"src": "inat"
+},
+"Tachyoryctes splendens": {
+"alt": [],
+"n": "东非鼹鼠",
+"src": "wiki"
+},
+"Tadarida brasiliensis": {
+"alt": [],
+"n": "巴西犬吻蝠",
+"src": "inat"
+},
+"Tadarida insignis": {
+"alt": [],
+"n": "宽耳犬吻蝠",
+"src": "col"
+},
+"Tadarida latouchei": {
+"alt": [
+[
+"拉图许犬吻蝠",
+"wiki"
+]
+],
+"n": "华北犬吻蝠",
+"src": "col"
+},
+"Tadarida teniotis": {
+"alt": [],
+"n": "宽耳犬吻蝠",
+"src": "wiki"
+},
+"Talpa altaica": {
+"alt": [],
+"n": "西伯利亚鼹",
+"src": "inat"
+},
+"Talpa caeca": {
+"alt": [],
+"n": "地中海鼹",
+"src": "inat"
+},
+"Talpa caucasica": {
+"alt": [],
+"n": "高加索鼹",
+"src": "inat"
+},
+"Talpa europaea": {
+"alt": [],
+"n": "欧洲鼹鼠",
+"src": "wiki"
+},
+"Tamandua mexicana": {
+"alt": [],
+"n": "中美小食蚁兽",
+"src": "wiki"
+},
+"Tamandua tetradactyla": {
+"alt": [],
+"n": "小食蚁兽",
+"src": "wiki"
+},
+"Tamias striatus": {
+"alt": [
+[
+"东美花鼠",
+"inat"
+]
+],
+"n": "东部花栗鼠",
+"src": "wiki"
+},
+"Tamiasciurus douglasii": {
+"alt": [],
+"n": "道氏红松鼠",
+"src": "inat"
+},
+"Tamiasciurus fremonti": {
+"alt": [],
+"n": "格雷厄姆山红松鼠",
+"src": "inat"
+},
+"Tamiasciurus hudsonicus": {
+"alt": [],
+"n": "北美红松鼠",
+"src": "wiki"
+},
+"Tamiops maritimus": {
+"alt": [],
+"n": "倭花鼠",
+"src": "col"
+},
+"Tamiops mcclellandii": {
+"alt": [
+[
+"明纹花松鼠",
+"wiki"
+]
+],
+"n": "明纹花鼠",
+"src": "col"
+},
+"Tamiops minshanicus": {
+"alt": [],
+"n": "岷山花鼠",
+"src": "inat"
+},
+"Tamiops rodolphii": {
+"alt": [],
+"n": "南方花松鼠",
+"src": "inat"
+},
+"Tamiops swinhoei": {
+"alt": [
+[
+"隐纹花松鼠",
+"wiki"
+]
+],
+"n": "隐纹花鼠",
+"src": "col"
+},
+"Taphozous melanopogon": {
+"alt": [
+[
+"黑须墓蝠",
+"wiki"
+]
+],
+"n": "黑髯墓蝠",
+"src": "col"
+},
+"Taphozous theobaldi": {
+"alt": [],
+"n": "大墓蝠",
+"src": "col"
+},
+"Tapirus bairdii": {
+"alt": [],
+"n": "中美貘",
+"src": "wiki"
+},
+"Tapirus indicus": {
+"alt": [],
+"n": "马来貘",
+"src": "wiki"
+},
+"Tapirus pinchaque": {
+"alt": [],
+"n": "山貘",
+"src": "wiki"
+},
+"Tapirus terrestris": {
+"alt": [
+[
+"低地貘",
+"inat"
+]
+],
+"n": "南美貘",
+"src": "wiki"
+},
+"Tarsipes rostratus": {
+"alt": [
+[
+"长吻袋貂",
+"inat"
+]
+],
+"n": "蜜袋貂",
+"src": "wiki"
+},
+"Tarsius dentatus": {
+"alt": [],
+"n": "戴安娜眼镜猴",
+"src": "inat"
+},
+"Tarsius fuscus": {
+"alt": [],
+"n": "望加锡眼镜猴",
+"src": "inat"
+},
+"Tarsius niemitzi": {
+"alt": [],
+"n": "苏拉威西眼镜猴",
+"src": "inat"
+},
+"Tarsius pelengensis": {
+"alt": [],
+"n": "珀伦岛眼镜猴",
+"src": "inat"
+},
+"Tarsius pumilus": {
+"alt": [],
+"n": "侏儒眼镜猴",
+"src": "inat"
+},
+"Tarsius sangirensis": {
+"alt": [],
+"n": "桑格岛眼镜猴",
+"src": "inat"
+},
+"Tarsius spectrumgurskyae": {
+"alt": [],
+"n": "古尔斯基眼镜猴",
+"src": "inat"
+},
+"Tarsius supriatnai": {
+"alt": [],
+"n": "贾特纳眼镜猴",
+"src": "inat"
+},
+"Tarsius tarsier": {
+"alt": [],
+"n": "幽灵眼镜猴",
+"src": "inat"
+},
+"Tarsius tumpara": {
+"alt": [],
+"n": "锡奥岛眼镜猴",
+"src": "inat"
+},
+"Tasmacetus shepherdi": {
+"alt": [],
+"n": "谢氏塔喙鲸",
+"src": "wiki"
+},
+"Tatera indica": {
+"alt": [
+[
+"印度大沙鼠",
+"inat"
+]
+],
+"n": "印度沙鼠",
+"src": "wiki"
+},
+"Taterillus petteri": {
+"alt": [],
+"n": "彼得沙鼠",
+"src": "wiki"
+},
+"Taxidea taxus": {
+"alt": [],
+"n": "美洲獾",
+"src": "wiki"
+},
+"Tayassu pecari": {
+"alt": [],
+"n": "白唇西猯",
+"src": "wiki"
+},
+"Tenrec ecaudatus": {
+"alt": [],
+"n": "普通马岛猬",
+"src": "inat"
+},
+"Tetracerus quadricornis": {
+"alt": [],
+"n": "四角羚",
+"src": "wiki"
+},
+"Theropithecus gelada": {
+"alt": [],
+"n": "狮尾狒",
+"src": "wiki"
+},
+"Thomomys talpoides": {
+"alt": [],
+"n": "鼹形堆土鼠",
+"src": "inat"
+},
+"Thrichomys apereoides": {
+"alt": [],
+"n": "隐棘鼠",
+"src": "wiki"
+},
+"Thryonomys gregorianus": {
+"alt": [],
+"n": "草原蔗鼠",
+"src": "inat"
+},
+"Thryonomys swinderianus": {
+"alt": [],
+"n": "南撒哈拉蔗鼠",
+"src": "inat"
+},
+"Thylacinus cynocephalus": {
+"alt": [],
+"n": "袋狼",
+"src": "wiki"
+},
+"Thylogale billardierii": {
+"alt": [],
+"n": "红腹袋鼠",
+"src": "inat"
+},
+"Thylogale stigmatica": {
+"alt": [],
+"n": "红腿袋鼠",
+"src": "inat"
+},
+"Thylogale thetis": {
+"alt": [],
+"n": "红颈丛林袋鼠",
+"src": "inat"
+},
+"Thyroptera tricolor": {
+"alt": [],
+"n": "三色盘翼蝠",
+"src": "inat"
+},
+"Tokudaia muenninki": {
+"alt": [],
+"n": "冲绳裔鼠",
+"src": "inat"
+},
+"Tokudaia osimensis": {
+"alt": [],
+"n": "奄美裔鼠",
+"src": "inat"
+},
+"Tokudaia tokunoshimensis": {
+"alt": [],
+"n": "德之岛裔鼠",
+"src": "wiki"
+},
+"Tolypeutes matacus": {
+"alt": [],
+"n": "拉河三带犰狳",
+"src": "wiki"
+},
+"Tolypeutes tricinctus": {
+"alt": [],
+"n": "巴西三带犰狳",
+"src": "wiki"
+},
+"Tonkinomys daovantieni": {
+"alt": [],
+"n": "道氏东京鼠",
+"src": "col"
+},
+"Trachypithecus auratus": {
+"alt": [],
+"n": "爪哇乌叶猴",
+"src": "inat"
+},
+"Trachypithecus barbei": {
+"alt": [],
+"n": "缅甸乌叶猴",
+"src": "inat"
+},
+"Trachypithecus crepusculus": {
+"alt": [],
+"n": "印支灰叶猴",
+"src": "col"
+},
+"Trachypithecus cristatus": {
+"alt": [],
+"n": "银色乌叶猴",
+"src": "inat"
+},
+"Trachypithecus delacouri": {
+"alt": [],
+"n": "德拉库尔乌叶猴",
+"src": "inat"
+},
+"Trachypithecus francoisi": {
+"alt": [],
+"n": "黑叶猴",
+"src": "col"
+},
+"Trachypithecus geei": {
+"alt": [
+[
+"金色乌叶猴",
+"inat"
+]
+],
+"n": "金叶猴",
+"src": "wiki"
+},
+"Trachypithecus germaini": {
+"alt": [],
+"n": "印支乌叶猴",
+"src": "inat"
+},
+"Trachypithecus hatinhensis": {
+"alt": [],
+"n": "越南乌叶猴",
+"src": "inat"
+},
+"Trachypithecus laotum": {
+"alt": [],
+"n": "老挝乌叶猴",
+"src": "inat"
+},
+"Trachypithecus leucocephalus": {
+"alt": [],
+"n": "白头叶猴",
+"src": "col"
+},
+"Trachypithecus margarita": {
+"alt": [],
+"n": "印支乌叶猴",
+"src": "inat"
+},
+"Trachypithecus melamera": {
+"alt": [],
+"n": "中缅灰叶猴",
+"src": "col"
+},
+"Trachypithecus obscurus": {
+"alt": [],
+"n": "郁乌叶猴",
+"src": "wiki"
+},
+"Trachypithecus phayrei": {
+"alt": [
+[
+"灰叶猴",
+"inat"
+]
+],
+"n": "菲氏叶猴",
+"src": "wiki"
+},
+"Trachypithecus pileatus": {
+"alt": [
+[
+"戴帽乌叶猴",
+"inat"
+]
+],
+"n": "戴帽叶猴",
+"src": "wiki"
+},
+"Trachypithecus poliocephalus": {
+"alt": [],
+"n": "金头叶猴",
+"src": "inat"
+},
+"Trachypithecus selangorensis": {
+"alt": [],
+"n": "雪兰莪乌叶猴",
+"src": "inat"
+},
+"Trachypithecus shortridgei": {
+"alt": [],
+"n": "肖氏乌叶猴",
+"src": "col"
+},
+"Tragelaphus angasii": {
+"alt": [],
+"n": "安氏林羚",
+"src": "wiki"
+},
+"Tragelaphus buxtoni": {
+"alt": [
+[
+"山地林羚",
+"inat"
+]
+],
+"n": "山薮羚",
+"src": "wiki"
+},
+"Tragelaphus derbianus": {
+"alt": [
+[
+"德氏大林羚",
+"inat"
+]
+],
+"n": "德氏大羚羊",
+"src": "wiki"
+},
+"Tragelaphus eurycerus": {
+"alt": [],
+"n": "紫羚",
+"src": "wiki"
+},
+"Tragelaphus imberbis": {
+"alt": [
+[
+"小林羚",
+"inat"
+]
+],
+"n": "小旋角羚",
+"src": "wiki"
+},
+"Tragelaphus oryx": {
+"alt": [
+[
+"大林羚",
+"inat"
+]
+],
+"n": "伊兰羚羊",
+"src": "wiki"
+},
+"Tragelaphus scriptus": {
+"alt": [],
+"n": "薮羚",
+"src": "wiki"
+},
+"Tragelaphus spekii": {
+"alt": [],
+"n": "林羚",
+"src": "wiki"
+},
+"Tragelaphus strepsiceros": {
+"alt": [],
+"n": "扭角林羚",
+"src": "wiki"
+},
+"Tragelaphus sylvaticus": {
+"alt": [],
+"n": "南非薮羚",
+"src": "inat"
+},
+"Tragulus javanicus": {
+"alt": [
+[
+"鼷鹿",
+"inat"
+]
+],
+"n": "爪哇鼷鹿",
+"src": "wiki"
+},
+"Tragulus kanchil": {
+"alt": [],
+"n": "小鼷鹿",
+"src": "col"
+},
+"Tragulus napu": {
+"alt": [],
+"n": "大鼷鹿",
+"src": "wiki"
+},
+"Tragulus nigricans": {
+"alt": [],
+"n": "菲律宾鼷鹿",
+"src": "inat"
+},
+"Tragulus versicolor": {
+"alt": [],
+"n": "越南鼷鹿",
+"src": "wiki"
+},
+"Tragulus williamsoni": {
+"alt": [
+[
+"云南鼷鹿",
+"inat"
+]
+],
+"n": "威氏鼷鹿",
+"src": "wiki"
+},
+"Tremarctos ornatus": {
+"alt": [],
+"n": "眼镜熊",
+"src": "wiki"
+},
+"Trichechus inunguis": {
+"alt": [
+[
+"南美海牛",
+"inat"
+]
+],
+"n": "亚马逊海牛",
+"src": "wiki"
+},
+"Trichechus manatus": {
+"alt": [],
+"n": "西印度海牛",
+"src": "wiki"
+},
+"Trichechus senegalensis": {
+"alt": [],
+"n": "西非海牛",
+"src": "wiki"
+},
+"Trichosurus caninus": {
+"alt": [],
+"n": "短耳帚尾袋貂",
+"src": "inat"
+},
+"Trichosurus cunninghami": {
+"alt": [],
+"n": "山帚尾袋貂",
+"src": "inat"
+},
+"Trichosurus johnstonii": {
+"alt": [],
+"n": "铜色帚尾袋貂",
+"src": "inat"
+},
+"Trichosurus vulpecula": {
+"alt": [
+[
+"帚尾袋貂",
+"inat"
+]
+],
+"n": "刷尾负鼠",
+"src": "wiki"
+},
+"Trichys fasciculata": {
+"alt": [],
+"n": "长尾豪猪",
+"src": "wiki"
+},
+"Trogopterus xanthipes": {
+"alt": [],
+"n": "复齿鼯鼠",
+"src": "col"
+},
+"Tscherskia triton": {
+"alt": [],
+"n": "大仓鼠",
+"src": "col"
+},
+"Tupaia belangeri": {
+"alt": [
+[
+"树鼩",
+"inat"
+]
+],
+"n": "北树鼩",
+"src": "col"
+},
+"Tupaia chrysogaster": {
+"alt": [],
+"n": "金腹树鼩",
+"src": "wiki"
+},
+"Tupaia dorsalis": {
+"alt": [],
+"n": "背纹树鼩",
+"src": "wiki"
+},
+"Tupaia everetti": {
+"alt": [],
+"n": "菲律宾树鼩",
+"src": "wiki"
+},
+"Tupaia ferruginea": {
+"alt": [],
+"n": "苏门答腊树鼩",
+"src": "wiki"
+},
+"Tupaia glis": {
+"alt": [],
+"n": "树鼩",
+"src": "inat"
+},
+"Tupaia minor": {
+"alt": [],
+"n": "倭树鼩",
+"src": "wiki"
+},
+"Tupaia montana": {
+"alt": [],
+"n": "山地树鼩",
+"src": "wiki"
+},
+"Tupaia nicobarica": {
+"alt": [],
+"n": "尼科巴树鼩",
+"src": "wiki"
+},
+"Tupaia palawanensis": {
+"alt": [],
+"n": "巴拉望树鼩",
+"src": "wiki"
+},
+"Tupaia picta": {
+"alt": [],
+"n": "彩树鼩",
+"src": "wiki"
+},
+"Tupaia salatana": {
+"alt": [],
+"n": "加里曼丹树鼩",
+"src": "wiki"
+},
+"Tupaia tana": {
+"alt": [],
+"n": "大树鼩",
+"src": "wiki"
+},
+"Tursiops aduncus": {
+"alt": [
+[
+"东方宽吻海豚",
+"inat"
+]
+],
+"n": "印太瓶鼻海豚",
+"src": "col"
+},
+"Tursiops erebennus": {
+"alt": [],
+"n": "塔氏宽吻海豚",
+"src": "inat"
+},
+"Tursiops truncatus": {
+"alt": [
+[
+"宽吻海豚",
+"wiki"
+]
+],
+"n": "瓶鼻海豚",
+"src": "col"
+},
+"Tylomys panamensis": {
+"alt": [],
+"n": "巴拿马攀鼠",
+"src": "wiki"
+},
+"Tylonycteris fulvida": {
+"alt": [],
+"n": "华南扁颅蝠",
+"src": "col"
+},
+"Tylonycteris pachypus": {
+"alt": [],
+"n": "扁颅蝠",
+"src": "wiki"
+},
+"Tylonycteris pygmaea": {
+"alt": [],
+"n": "小扁颅蝠",
+"src": "col"
+},
+"Tylonycteris robustula": {
+"alt": [],
+"n": "褐扁颅蝠",
+"src": "wiki"
+},
+"Tylonycteris tonkinensis": {
+"alt": [],
+"n": "褐扁颅蝠",
+"src": "col"
+},
+"Tympanoctomys barrerae": {
+"alt": [],
+"n": "阿根廷平原鼠",
+"src": "wiki"
+},
+"Typhlomys chapensis": {
+"alt": [],
+"n": "沙巴猪尾鼠",
+"src": "col"
+},
+"Typhlomys cinereus": {
+"alt": [],
+"n": "猪尾鼠",
+"src": "col"
+},
+"Typhlomys daloushanensis": {
+"alt": [
+[
+"大娄山猪尾鼠",
+"inat"
+]
+],
+"n": "大猪尾鼠",
+"src": "col"
+},
+"Typhlomys fengjiensis": {
+"alt": [],
+"n": "白帝猪尾鼠",
+"src": "col"
+},
+"Typhlomys huangshanensis": {
+"alt": [],
+"n": "黄山猪尾鼠",
+"src": "col"
+},
+"Typhlomys nanus": {
+"alt": [],
+"n": "小猪尾鼠",
+"src": "col"
+},
+"Urocitellus beldingi": {
+"alt": [],
+"n": "贝氏地松鼠",
+"src": "inat"
+},
+"Urocitellus columbianus": {
+"alt": [],
+"n": "哥伦比亚地松鼠",
+"src": "inat"
+},
+"Urocitellus undulatus": {
+"alt": [],
+"n": "长尾黄鼠",
+"src": "inat"
+},
+"Urocricetus kamensis": {
+"alt": [],
+"n": "藏仓鼠",
+"src": "col"
+},
+"Urocricetus lama": {
+"alt": [
+[
+"高山仓鼠",
+"inat"
+]
+],
+"n": "藏南仓鼠",
+"src": "col"
+},
+"Urocyon cinereoargenteus": {
+"alt": [],
+"n": "灰狐",
+"src": "wiki"
+},
+"Urocyon littoralis": {
+"alt": [],
+"n": "岛屿灰狐",
+"src": "wiki"
+},
+"Uroderma bilobatum": {
+"alt": [],
+"n": "筑帐蝠",
+"src": "inat"
+},
+"Uromys anak": {
+"alt": [],
+"n": "长耳大裸尾鼠",
+"src": "wiki"
+},
+"Uromys caudimaculatus": {
+"alt": [],
+"n": "斑尾巨裸尾鼠",
+"src": "inat"
+},
+"Uromys imperator": {
+"alt": [],
+"n": "托氏裸尾鼠",
+"src": "wiki"
+},
+"Uromys porculus": {
+"alt": [],
+"n": "瓜达康纳尔岛鼠",
+"src": "wiki"
+},
+"Uromys vika": {
+"alt": [],
+"n": "维卡",
+"src": "wiki"
+},
+"Uropsilus aequodonenia": {
+"alt": [],
+"n": "等齿鼩鼹",
+"src": "col"
+},
+"Uropsilus andersoni": {
+"alt": [],
+"n": "峨眉鼩鼹",
+"src": "col"
+},
+"Uropsilus atronates": {
+"alt": [],
+"n": "栗背鼩鼹",
+"src": "col"
+},
+"Uropsilus dabieshanensis": {
+"alt": [],
+"n": "大别山鼩鼹",
+"src": "col"
+},
+"Uropsilus gracilis": {
+"alt": [],
+"n": "长吻鼩鼹",
+"src": "col"
+},
+"Uropsilus huanggangensis": {
+"alt": [],
+"n": "黄岗鼩鼹",
+"src": "col"
+},
+"Uropsilus investigator": {
+"alt": [],
+"n": "贡山鼩鼹",
+"src": "col"
+},
+"Uropsilus nivatus": {
+"alt": [],
+"n": "雪山鼩鼹",
+"src": "col"
+},
+"Uropsilus soricipes": {
+"alt": [
+[
+"中国鼩鼹",
+"wiki"
+],
+[
+"鼩鼹",
+"inat"
+]
+],
+"n": "少齿鼩鼹",
+"src": "col"
+},
+"Urotrichus talpoides": {
+"alt": [],
+"n": "日本鼩鼹",
+"src": "wiki"
+},
+"Ursus americanus": {
+"alt": [],
+"n": "美洲黑熊",
+"src": "wiki"
+},
+"Ursus arctos": {
+"alt": [],
+"n": "棕熊",
+"src": "col"
+},
+"Ursus maritimus": {
+"alt": [],
+"n": "北极熊",
+"src": "wiki"
+},
+"Ursus thibetanus": {
+"alt": [],
+"n": "亚洲黑熊",
+"src": "col"
+},
+"Urva auropunctata": {
+"alt": [],
+"n": "印度小獴",
+"src": "inat"
+},
+"Urva brachyurus": {
+"alt": [],
+"n": "短尾獴",
+"src": "inat"
+},
+"Urva edwardsii": {
+"alt": [],
+"n": "灰獴",
+"src": "wiki"
+},
+"Urva fusca": {
+"alt": [],
+"n": "褐獴",
+"src": "wiki"
+},
+"Urva javanica": {
+"alt": [],
+"n": "红颊獴",
+"src": "wiki"
+},
+"Urva semitorquata": {
+"alt": [],
+"n": "领獴",
+"src": "wiki"
+},
+"Urva smithii": {
+"alt": [],
+"n": "赤獴",
+"src": "wiki"
+},
+"Urva urva": {
+"alt": [],
+"n": "食蟹獴",
+"src": "wiki"
+},
+"Urva vitticollis": {
+"alt": [],
+"n": "纹颈獴",
+"src": "wiki"
+},
+"Vampyrum spectrum": {
+"alt": [],
+"n": "美洲假吸血蝠",
+"src": "wiki"
+},
+"Vandeleuria oleraceus": {
+"alt": [],
+"n": "长尾攀鼠",
+"src": "inat"
+},
+"Varecia rubra": {
+"alt": [],
+"n": "红领狐猴",
+"src": "inat"
+},
+"Varecia variegata": {
+"alt": [],
+"n": "领狐猴",
+"src": "wiki"
+},
+"Vernaya foramena": {
+"alt": [],
+"n": "显孔攀鼠",
+"src": "col"
+},
+"Vernaya fulva": {
+"alt": [
+[
+"攀鼠",
+"wiki"
+]
+],
+"n": "滇攀鼠",
+"src": "col"
+},
+"Vernaya meiguites": {
+"alt": [],
+"n": "美姑攀鼠",
+"src": "col"
+},
+"Vernaya nushanensis": {
+"alt": [],
+"n": "怒山攀鼠",
+"src": "col"
+},
+"Vespertilio murinus": {
+"alt": [],
+"n": "普通蝙蝠",
+"src": "col"
+},
+"Vespertilio sinensis": {
+"alt": [],
+"n": "东方蝙蝠",
+"src": "col"
+},
+"Viverra civettina": {
+"alt": [
+[
+"马拉巴尔灵猫",
+"inat"
+]
+],
+"n": "马拉巴灵猫",
+"src": "wiki"
+},
+"Viverra megaspila": {
+"alt": [],
+"n": "大斑灵猫",
+"src": "col"
+},
+"Viverra tangalunga": {
+"alt": [],
+"n": "马来灵猫",
+"src": "wiki"
+},
+"Viverra zibetha": {
+"alt": [],
+"n": "大灵猫",
+"src": "col"
+},
+"Viverricula indica": {
+"alt": [],
+"n": "小灵猫",
+"src": "col"
+},
+"Volemys millicens": {
+"alt": [],
+"n": "四川田鼠",
+"src": "col"
+},
+"Volemys musseri": {
+"alt": [],
+"n": "川西田鼠",
+"src": "col"
+},
+"Vombatus ursinus": {
+"alt": [],
+"n": "塔斯马尼亚袋熊",
+"src": "wiki"
+},
+"Vormela peregusna": {
+"alt": [],
+"n": "虎鼬",
+"src": "col"
+},
+"Vulpes bengalensis": {
+"alt": [],
+"n": "孟加拉狐",
+"src": "wiki"
+},
+"Vulpes cana": {
+"alt": [],
+"n": "阿富汗狐",
+"src": "wiki"
+},
+"Vulpes chama": {
+"alt": [],
+"n": "南非狐",
+"src": "wiki"
+},
+"Vulpes corsac": {
+"alt": [],
+"n": "沙狐",
+"src": "col"
+},
+"Vulpes ferrilata": {
+"alt": [],
+"n": "藏狐",
+"src": "col"
+},
+"Vulpes lagopus": {
+"alt": [],
+"n": "北极狐",
+"src": "wiki"
+},
+"Vulpes macrotis": {
+"alt": [
+[
+"北美狐",
+"inat"
+]
+],
+"n": "敏狐",
+"src": "wiki"
+},
+"Vulpes pallida": {
+"alt": [],
+"n": "苍狐",
+"src": "inat"
+},
+"Vulpes rueppellii": {
+"alt": [
+[
+"路氏沙狐",
+"inat"
+]
+],
+"n": "大耳沙狐",
+"src": "wiki"
+},
+"Vulpes velox": {
+"alt": [],
+"n": "草原狐",
+"src": "wiki"
+},
+"Vulpes vulpes": {
+"alt": [],
+"n": "赤狐",
+"src": "col"
+},
+"Vulpes zerda": {
+"alt": [],
+"n": "耳廓狐",
+"src": "wiki"
+},
+"Wallabia bicolor": {
+"alt": [],
+"n": "黑尾袋鼠",
+"src": "wiki"
+},
+"Wyulda squamicaudata": {
+"alt": [],
+"n": "鳞尾袋鼦",
+"src": "inat"
+},
+"Xanthonycticebus intermedius": {
+"alt": [
+[
+"北倭蜂猴",
+"inat"
+]
+],
+"n": "倭蜂猴",
+"src": "col"
+},
+"Xanthonycticebus pygmaeus": {
+"alt": [
+[
+"倭蜂猴",
+"inat"
+]
+],
+"n": "小懒猴",
+"src": "wiki"
+},
+"Xenogale naso": {
+"alt": [],
+"n": "长鼻獴",
+"src": "wiki"
+},
+"Xeromys myoides": {
+"alt": [],
+"n": "伪沼鼠",
+"src": "wiki"
+},
+"Xerospermophilus mohavensis": {
+"alt": [],
+"n": "莫哈韦黄鼠",
+"src": "inat"
+},
+"Xerospermophilus perotensis": {
+"alt": [],
+"n": "佩罗特黄鼠",
+"src": "inat"
+},
+"Xerospermophilus spilosoma": {
+"alt": [],
+"n": "斑点黄鼠",
+"src": "inat"
+},
+"Xerospermophilus tereticaudus": {
+"alt": [],
+"n": "圆尾黄鼠",
+"src": "wiki"
+},
+"Zaedyus pichiy": {
+"alt": [],
+"n": "小犰狳",
+"src": "wiki"
+},
+"Zaglossus attenboroughi": {
+"alt": [
+[
+"阿氏长吻针鼹",
+"inat"
+]
+],
+"n": "艾登堡长吻针鼹",
+"src": "wiki"
+},
+"Zaglossus bartoni": {
+"alt": [
+[
+"东部长吻针鼹",
+"inat"
+]
+],
+"n": "大长吻针鼹",
+"src": "wiki"
+},
+"Zaglossus bruijnii": {
+"alt": [],
+"n": "长吻针鼹",
+"src": "wiki"
+},
+"Zalophus californianus": {
+"alt": [],
+"n": "加州海狮",
+"src": "wiki"
+},
+"Zalophus japonicus": {
+"alt": [],
+"n": "日本海狮",
+"src": "wiki"
+},
+"Zalophus wollebaeki": {
+"alt": [],
+"n": "加拉帕戈斯海狮",
+"src": "inat"
+},
+"Zapus hudsonius": {
+"alt": [],
+"n": "草原林跳鼠",
+"src": "inat"
+},
+"Zenkerella insignis": {
+"alt": [
+[
+"不飞 麟尾松鼠",
+"inat"
+]
+],
+"n": "异鳞尾松鼠",
+"src": "wiki"
+},
+"Ziphius cavirostris": {
+"alt": [
+[
+"柯氏喙鲸",
+"wiki"
+]
+],
+"n": "鹅喙鲸",
+"src": "col"
+},
+"Zygogeomys trichopus": {
+"alt": [],
+"n": "裸尾囊鼠",
+"src": "wiki"
+},
+"Zyzomys pedunculatus": {
+"alt": [],
+"n": "中澳粗尾鼠",
+"src": "wiki"
+}
+}

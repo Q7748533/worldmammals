@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiger (Panthera tigris) — size, range and conservation · World Mammals</title>
+<meta name="description" content="Tiger (Panthera tigris): 162 kg, 1.83 m head and body, up to 26 years, Endangered, recorded from 14 countries across two realms.">
+<link rel="preload" href="font/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="c.css">
+<style>
+/* ---- single-column encyclopedia layout ---- */
+body.bp {
+  background: var(--bone); color: var(--ink);
+  font-family: var(--serif); font-size: 17px; line-height: 1.6;
+}
+.bp .col { max-width: 780px; margin-inline: auto; padding-inline: clamp(20px, 5vw, 32px); }
+
+.bp .top {
+  border-bottom: 1px solid var(--line);
+  background: var(--bone);
+}
+.bp .top-in {
+  max-width: 1100px; margin-inline: auto;
+  padding: 14px clamp(20px, 5vw, 32px);
+  display: flex; align-items: center; gap: 26px;
+}
+.bp .top .brand { font-family: var(--serif); font-size: 19px; font-weight: 500; margin-right: auto; }
+.bp .top .brand em { font-style: italic; color: var(--brass-ink); }
+.bp .top nav { display: flex; gap: 22px; }
+.bp .top nav a, .bp .lang {
+  font-family: var(--sans); font-size: 12px; font-weight: 500;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);
+}
+.bp .top nav a { padding-block: 6px; }
+.bp .top nav a:hover { color: var(--ink); }
+.bp .lang { padding-left: 22px; border-left: 1px solid var(--line); }
+
+.bp .crumb {
+  padding-top: 26px;
+  font-family: var(--sans); font-size: 12px; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--muted);
+}
+.bp .crumb a { display: inline-block; padding-block: 5px; border-bottom: 1px solid transparent; }
+.bp .crumb a:hover { color: var(--brass-ink); border-bottom-color: var(--brass); }
+.bp .crumb span { margin-inline: 8px; color: var(--muted); }
+
+.bp figure { margin: 26px 0 0; }
+.bp figure img { display: block; width: 100%; height: auto; }
+.bp figcaption {
+  margin-top: 8px; font-family: var(--sans); font-size: 12px;
+  letter-spacing: 0.04em; color: var(--muted);
+}
+
+.bp h1 {
+  margin: 26px 0 0; font-family: var(--serif); font-weight: 300;
+  font-size: clamp(2.4rem, 6vw, 3.6rem); line-height: 1.02; letter-spacing: -0.02em;
+}
+.bp .binom {
+  margin: 10px 0 0; font-family: var(--serif); font-style: italic;
+  font-size: 18px; color: var(--muted);
+}
+.bp .binom b { font-style: normal; font-weight: 400; }
+
+.bp .metrics {
+  display: flex; flex-wrap: wrap; gap: 0 clamp(28px, 6vw, 56px);
+  margin: 26px 0 0; padding: 18px 0; border-block: 1px solid var(--line);
+}
+.bp .metric { display: flex; align-items: baseline; gap: 8px; }
+.bp .metric b {
+  font-family: var(--serif); font-weight: 300; font-size: 30px; line-height: 1;
+  color: var(--brass-ink); letter-spacing: -0.01em;
+}
+.bp .metric span {
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);
+}
+
+.bp .desc { margin: 22px 0 0; font-size: 19px; line-height: 1.55; max-width: 52ch; }
+
+.bp .dataline {
+  margin: 18px 0 0; font-family: var(--sans); font-size: 14px;
+  line-height: 1.6; color: var(--ink-2);
+}
+.bp .dataline b { font-weight: 600; }
+
+.bp .actions {
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+  margin: 24px 0 0; padding-bottom: 24px; border-bottom: 1px solid var(--ink);
+}
+.bp .chip {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--brass-ink);
+}
+.bp .chip::before {
+  content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--brass);
+}
+.bp .btn {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 40px;
+  padding: 9px 16px; border: 1px solid var(--ink); border-radius: 2px;
+  background: none; color: var(--ink);
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer;
+  transition: background .2s var(--ease), color .2s var(--ease);
+}
+.bp .btn:hover { background: var(--ink); color: var(--bone); }
+.bp .btn.ghost { border-color: var(--line); color: var(--muted); }
+.bp .btn.ghost:hover { background: none; border-color: var(--brass); color: var(--brass-ink); }
+
+.bp .sec { margin-top: 44px; }
+.bp .sec > h2 {
+  margin: 0 0 18px; font-family: var(--sans); font-size: 12px; font-weight: 700;
+  letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink);
+}
+.bp .sec > h2 .count { float: right; font-weight: 400; color: var(--muted); letter-spacing: 0.08em; }
+.bp p.body { margin: 0 0 14px; font-size: 17px; line-height: 1.66; color: var(--ink-2); }
+.bp p.body:last-child { margin-bottom: 0; }
+
+.bp .facts { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
+.bp .facts > div { border-top: 1px solid var(--line); padding: 10px 0 14px; }
+.bp .facts dt {
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);
+}
+.bp .facts dd { margin: 4px 0 0; font-size: 17px; }
+.bp .facts dd.sci { font-style: italic; }
+
+.bp .places { display: flex; flex-wrap: wrap; gap: 8px; }
+.bp .places a {
+  padding: 6px 12px; border: 1px solid var(--line); border-radius: 2px;
+  font-family: var(--sans); font-size: 14px; letter-spacing: 0.03em;
+  transition: border-color .2s var(--ease), color .2s var(--ease);
+}
+.bp .places a:hover { border-color: var(--brass); color: var(--brass-ink); }
+
+.bp .subs { list-style: none; margin: 0; padding: 0; }
+.bp .sub {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 2px 18px;
+  padding: 12px 0; border-top: 1px solid var(--line);
+}
+.bp .sub-author { grid-column: 2; grid-row: 1; }
+.bp .sub-flag { grid-column: 3; grid-row: 1; }
+.bp .sub-name { font-family: var(--serif); font-style: italic; font-size: 17px; }
+.bp .sub-author { font-family: var(--sans); font-size: 12px; letter-spacing: 0.04em; color: var(--muted); }
+.bp .sub-flag {
+  font-family: var(--sans); font-size: 12px; font-weight: 700;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--brass-ink); text-align: right;
+}
+.bp .syn {
+  grid-column: 1 / -1; margin: 5px 0 0; max-width: 64ch;
+  font-family: var(--sans); font-size: 14px; line-height: 1.6; color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.bp .syn b {
+  margin-right: 6px; font-weight: 600; color: var(--brass-ink);
+  letter-spacing: 0.1em; text-transform: uppercase; font-size: 12px;
+}
+
+.bp .qa-row { border-top: 1px solid var(--line); padding: 14px 0 16px; }
+.bp .qa-row h3 {
+  margin: 0 0 5px; font-family: var(--serif); font-weight: 400;
+  font-size: 19px; line-height: 1.35;
+}
+.bp .qa-row p { margin: 0; font-size: 17px; line-height: 1.6; color: var(--ink-2); }
+
+.bp .binom-row {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 16px;
+  padding: 11px 0; border-top: 1px solid var(--line);
+}
+.bp .binom-row a { font-size: 17px; }
+.bp .binom-row a:hover { color: var(--brass-ink); }
+.bp .binom-row span { font-family: var(--sans); font-size: 14px; color: var(--muted); font-style: italic; }
+
+.bp .sib { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
+.bp .sib a { display: block; padding: 11px 0; border-top: 1px solid var(--line); }
+.bp .sib b { display: block; font-family: var(--serif); font-weight: 400; font-size: 17px; }
+.bp .sib em { display: block; font-family: var(--serif); font-style: italic; font-size: 14px; color: var(--muted); }
+.bp .sib a:hover b { color: var(--brass-ink); }
+
+.bp .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 22px 0 0; border-top: 1px solid var(--ink); }
+.bp .pager a { display: flex; gap: 12px; align-items: center; }
+.bp .pager img { width: 56px; height: 56px; object-fit: contain; background: #efeadd; }
+.bp .pager .k {
+  display: block; font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted);
+}
+.bp .pager .v { display: block; font-family: var(--serif); font-style: italic; font-size: 18px; }
+.bp .pager a + a { justify-content: flex-end; text-align: right; }
+
+.bp .src {
+  margin: 12px 0 0; font-family: var(--sans); font-size: 12px;
+  line-height: 1.7; color: var(--muted);
+}
+.bp .src a { border-bottom: 1px solid var(--line); }
+
+.bp .foot {
+  margin-top: 56px; border-top: 1px solid var(--ink);
+  font-family: var(--sans); font-size: 12px; line-height: 1.75; color: var(--muted);
+}
+.bp .foot-in { max-width: 780px; margin-inline: auto; padding: 22px clamp(20px, 5vw, 32px) 40px; }
+.bp .foot b { color: var(--ink); font-weight: 600; }
+.bp .foot p { max-width: 66ch; }
+
+.bp .plot { display: grid; grid-template-columns: repeat(12, 1fr); gap: 6px; height: 150px; }
+.bp .plot .bar { display: flex; align-items: flex-end; }
+.bp .plot i {
+  position: relative; display: block; width: 100%; height: calc(var(--h) * 1%);
+  min-height: 3px; background: #ddcdae;
+}
+.bp .plot .is-peak i { background: var(--brass); }
+.bp .plot .bar-n {
+  position: absolute; left: 50%; bottom: calc(100% + 5px); transform: translateX(-50%);
+  font-family: var(--sans); font-size: 12px; font-weight: 600; color: var(--ink);
+  opacity: 0;
+}
+.bp .plot .is-peak .bar-n, .bp .plot .bar:hover .bar-n { opacity: 1; }
+.bp .axis { display: grid; grid-template-columns: repeat(12, 1fr); gap: 6px; margin-top: 6px; }
+.bp .axis span {
+  text-align: center; font-family: var(--sans); font-size: 12px;
+  letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted);
+}
+.bp .axis .is-peak { color: var(--brass-ink); font-weight: 600; }
+
+@media (max-width: 640px) {
+  .bp .top nav { display: none; }
+  .bp .facts, .bp .sib { grid-template-columns: 1fr; }
+  .bp .pager { grid-template-columns: 1fr; gap: 10px; }
+  .bp .pager a + a { justify-content: flex-start; text-align: left; }
+  .bp .metric b { font-size: 26px; }
+  .bp .plot { height: 120px; }
+}
+</style>
+</head>
+<body class="bp">
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#">World Mammals<em>.</em></a>
+    <nav aria-label="Sections">
+      <a href="#">Orders</a>
+      <a href="#">Countries</a>
+      <a href="#">Realms</a>
+    </nav>
+    <span class="lang">English</span>
+  </div>
+</header>
+
+<main class="col">
+
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="#">World Mammals</a><span>›</span><a href="#">Carnivora</a><span>›</span><a href="#">Felidae</a>
+  </nav>
+
+  <figure>
+    <img src="img/tiger-sticker.png" width="1472" height="884"
+         alt="Illustration of a tiger, standing side-on, on a plain ground line">
+    <figcaption>AI-generated illustration · reviewed against a photograph by Gurung pratap</figcaption>
+  </figure>
+
+  <h1>Tiger</h1>
+  <p class="binom"><i>Panthera tigris</i> <b>(Linnaeus, 1758)</b></p>
+
+  <div class="metrics">
+    <div class="metric"><b>162</b><span>kg</span></div>
+    <div class="metric"><b>1.83</b><span>m head &amp; body</span></div>
+    <div class="metric"><b>26</b><span>years</span></div>
+    <div class="metric"><b>4</b><span>subspecies</span></div>
+  </div>
+
+  <p class="desc">A powerful, muscular cat of the genus <i>Panthera</i>, with a large head, a long tail
+    and black stripes that fade to white in parts.</p>
+
+  <p class="dataline">Recorded most in <b>April</b> · present in <b>India, Nepal, Russia</b> and 11 more
+    countries · <b>Endangered</b></p>
+
+  <div class="actions">
+    <button class="btn" type="button">Share card</button>
+    <button class="btn ghost" type="button">Download illustration</button>
+    <span class="chip">Endangered</span>
+  </div>
+
+  <p class="src">AI-generated illustration. It may contain mistakes.
+    <a href="#">Report a mistake</a> · <a href="#">How these illustrations are made</a></p>
+
+  <section class="sec">
+    <h2>At a glance</h2>
+    <dl class="facts">
+      <div><dt>Body mass</dt><dd>162 kg <span style="font-family:var(--sans);font-size:12px;color:var(--muted)">mean</span></dd></div>
+      <div><dt>Head &amp; body</dt><dd>1.83 m <span style="font-family:var(--sans);font-size:12px;color:var(--muted)">mean</span></dd></div>
+      <div><dt>Longest life</dt><dd>26 years <span style="font-family:var(--sans);font-size:12px;color:var(--muted)">max</span></dd></div>
+      <div><dt>Diet</dt><dd>Carnivore</dd></div>
+      <div><dt>Litter size</dt><dd>2.6</dd></div>
+      <div><dt>Gestation</dt><dd>105 days</dd></div>
+      <div><dt>Home range</dt><dd>65 km²</dd></div>
+      <div><dt>IUCN status</dt><dd>Endangered</dd></div>
+    </dl>
+    <p class="src">Averages for the species from PanTHERIA (Jones et al., <i>Ecology</i>, 2009);
+      conservation status from the MDD. A species mean hides a wide range between individuals.</p>
+  </section>
+
+  <section class="sec">
+    <h2>Records by month <span class="count">3,215</span></h2>
+    <div class="plot" role="img" aria-label="Monthly iNaturalist records, peak in April with 538.">
+      <div class="bar" style="--h:50.6"><i><span class="bar-n">272</span></i></div>
+      <div class="bar" style="--h:71.4"><i><span class="bar-n">384</span></i></div>
+      <div class="bar" style="--h:62.1"><i><span class="bar-n">334</span></i></div>
+      <div class="bar is-peak" style="--h:100"><i><span class="bar-n">538</span></i></div>
+      <div class="bar" style="--h:80.5"><i><span class="bar-n">433</span></i></div>
+      <div class="bar" style="--h:40.7"><i><span class="bar-n">219</span></i></div>
+      <div class="bar" style="--h:14.5"><i><span class="bar-n">78</span></i></div>
+      <div class="bar" style="--h:11.0"><i><span class="bar-n">59</span></i></div>
+      <div class="bar" style="--h:16.5"><i><span class="bar-n">89</span></i></div>
+      <div class="bar" style="--h:41.4"><i><span class="bar-n">223</span></i></div>
+      <div class="bar" style="--h:49.1"><i><span class="bar-n">264</span></i></div>
+      <div class="bar" style="--h:59.9"><i><span class="bar-n">322</span></i></div>
+    </div>
+    <div class="axis" aria-hidden="true">
+      <span>J</span><span>F</span><span>M</span><span class="is-peak">A</span><span>M</span><span>J</span>
+      <span>J</span><span>A</span><span>S</span><span>O</span><span>N</span><span>D</span>
+    </div>
+    <p class="src">Research-grade iNaturalist observations, all years through December 2026. A record
+      means someone photographed a tiger and someone identified the photograph; peaks follow observer
+      activity as much as animal behaviour.</p>
+  </section>
+
+  <section class="sec">
+    <h2>Distribution <span class="count">14 countries</span></h2>
+    <p class="body">Recorded from 14 countries, all in Asia, across two biogeographic realms: Indomalaya
+      and the Palearctic. A country listed here means the species occurs there natively; it does not
+      mean it occupies the whole territory, and for the tiger the population is not contiguous.</p>
+    <div class="places">
+      <a href="#">Bangladesh</a><a href="#">Bhutan</a><a href="#">Cambodia</a><a href="#">China</a>
+      <a href="#">India</a><a href="#">Indonesia</a><a href="#">Laos</a><a href="#">Malaysia</a>
+      <a href="#">Myanmar</a><a href="#">Nepal</a><a href="#">North Korea</a><a href="#">Russia</a>
+      <a href="#">Thailand</a><a href="#">Vietnam</a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Subspecies <span class="count">4 listed</span></h2>
+    <ol class="subs">
+      <li class="sub">
+        <span class="sub-name">Panthera tigris acutidens</span>
+        <span class="sub-author">Zdansky, 1928</span>
+        <span class="sub-flag">fossil</span>
+      </li>
+      <li class="sub">
+        <span class="sub-name">Panthera tigris groeneveldtii</span>
+        <span class="sub-author">Dubois, 1907</span>
+        <span class="sub-flag">fossil</span>
+        <p class="syn"><b>4 synonyms</b> oxygnatha (Dubois, 1908), palaeojavanica (Stremme, 1911),
+          soloensis (Koenigswald, 1933), trinilensis (Dubois, 1908)</p>
+      </li>
+      <li class="sub">
+        <span class="sub-name">Panthera tigris sondaica</span>
+        <span class="sub-author">Temminck, 1844</span>
+        <span class="sub-flag"></span>
+        <p class="syn"><b>5 synonyms</b> balica (Schwarz, 1912), bintana Kirk, 1994, nigra (Lesson,
+          1842), sumatrae Pocock, 1929, sumatrana (Blainville, 1843)</p>
+      </li>
+      <li class="sub">
+        <span class="sub-name">Panthera tigris tigris</span>
+        <span class="sub-author">(Linnaeus, 1758)</span>
+        <span class="sub-flag"></span>
+        <p class="syn"><b>22 synonyms</b> altaica (Temminck, 1844), amoyensis (Hilzheimer, 1905),
+          amurensis (Dode, 1871), amurensis (Сатунин, 1906), corbetti Mazák, 1968, coreensis (Brass,
+          1904), fluviatilis (Sterndale, 1884), jacksoni Luo et al., 2004, lecoqi (Schwarz, 1916),
+          longipilis (Fitzinger, 1868), mandshurica (Baykov, 1925), mikado (Baykov, 1925), mikadoi
+          (Сатунин, 1915), mongolica (Ward, 1910), mongolica (Сатунин, 1914), montana (Sterndale,
+          1884), regalis (Gray, 1843), septentrionalis (Сатунин, 1904), striata (Северцов, 1858),
+          styani Pocock, 1929, trabata (Schwarz, 1916), virgata (Illiger, 1815)</p>
+      </li>
+    </ol>
+    <p class="src">Two of the four are fossil. Where subspecies boundaries are drawn is a taxonomic
+      judgement, not a fact: Wikipedia's summary still describes nine traditional subspecies, and some
+      authors recognise only two. This list is what the MDD records.</p>
+  </section>
+
+  <section class="sec">
+    <h2>About</h2>
+    <p class="body">The tiger is a large cat and a member of the genus Panthera native to Asia. It has a
+      powerful, muscular body with a large head and paws, a long tail and orange fur that fades to white
+      in parts, with black, mostly vertical stripes. It is traditionally classified into nine subspecies,
+      though some recognise only two subspecies, the mainland Asian tiger and the Sunda Islands tiger.</p>
+    <p class="src">Excerpt from Wikipedia, <a href="#">CC BY-SA 4.0</a> ·
+      <a href="#">authors</a> · <a href="#">read more</a></p>
+  </section>
+
+  <section class="sec">
+    <h2>Questions <span class="count">8</span></h2>
+    <div class="qa-row">
+      <h3>How big is the tiger?</h3>
+      <p>A mature tiger averages about 162 kg, with a head-and-body length of 1.83 m. The tail is
+        measured separately and is not included in that figure.</p>
+    </div>
+    <div class="qa-row">
+      <h3>How long does a tiger live?</h3>
+      <p>The longest recorded lifespan for the species is about 26 years. Most wild tigers do not
+        approach that.</p>
+    </div>
+    <div class="qa-row">
+      <h3>What does the tiger eat?</h3>
+      <p>PanTHERIA classes the species as a carnivore: trophic level 3 of 3, with no plant component in
+        its recorded diet.</p>
+    </div>
+    <div class="qa-row">
+      <h3>Where does the tiger live?</h3>
+      <p>In 14 countries, all in Asia, across two realms — Indomalaya and the Palearctic. The MDD lists
+        them at country level; the actual range is a set of separated populations.</p>
+    </div>
+    <div class="qa-row">
+      <h3>Is the tiger endangered?</h3>
+      <p>Yes. The MDD records its IUCN Red List status as Endangered (EN).</p>
+    </div>
+    <div class="qa-row">
+      <h3>How many subspecies of tiger are there?</h3>
+      <p>Four in the MDD, two of them fossil. Other classifications differ: nine traditional
+        subspecies, or as few as two.</p>
+    </div>
+    <div class="qa-row">
+      <h3>When are tigers recorded most?</h3>
+      <p>April, in the records we hold: 538 of 3,215 research-grade iNaturalist observations. The
+        July–September trough is the lowest point of the year.</p>
+    </div>
+    <div class="qa-row">
+      <h3>What family is the tiger in?</h3>
+      <p>Felidae, in the order Carnivora, genus <i>Panthera</i> — the same genus as the lion, leopard,
+        jaguar and snow leopard.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Classification</h2>
+    <div class="binom-row"><a href="#">Carnivora</a><span>order</span></div>
+    <div class="binom-row"><a href="#">Felidae</a><span>family</span></div>
+    <div class="binom-row"><a href="#">Panthera</a><span>genus</span></div>
+    <div class="binom-row"><span style="font-style:normal;color:var(--muted)">(Linnaeus, 1758)</span><span>authority</span></div>
+    <div class="binom-row"><span style="font-style:normal;color:var(--muted)">Bengal, India</span><span>type locality</span></div>
+  </section>
+
+  <section class="sec">
+    <h2>Same genus <span class="count">Panthera</span></h2>
+    <div class="sib">
+      <a href="#"><b>Lion</b><em>Panthera leo</em></a>
+      <a href="#"><b>Leopard</b><em>Panthera pardus</em></a>
+      <a href="#"><b>Jaguar</b><em>Panthera onca</em></a>
+      <a href="#"><b>Snow Leopard</b><em>Panthera uncia</em></a>
+    </div>
+  </section>
+
+  <nav class="pager" aria-label="Other species in Felidae">
+    <a href="#">
+      <img src="img/tiger-sticker.png" alt="" width="56" height="56">
+      <span><span class="k">Previous in Felidae</span><span class="v">Panthera pardus</span></span>
+    </a>
+    <a href="#">
+      <span><span class="k">Next in Felidae</span><span class="v">Panthera uncia</span></span>
+      <img src="img/tiger-sticker.png" alt="" width="56" height="56">
+    </a>
+  </nav>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <p><b>World Mammals</b> — a world atlas of the 6,904 mammal species recognised by the Mammal Diversity
+      Database v2.5. Taxonomy, distribution and conservation status from the MDD (CC BY 4.0);
+      measurements from PanTHERIA (Jones et al., 2009); record counts from iNaturalist research-grade
+      observations; description from Wikipedia (CC BY-SA 4.0).</p>
+    <p>Illustrations are AI-generated and labelled as such in the page and in the file metadata. They
+      may contain mistakes; <a href="#">tell us</a> and the species is drawn again.</p>
+  </div>
+</footer>
+
+</body>
+</html>

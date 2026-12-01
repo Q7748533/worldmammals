@@ -1,0 +1,28 @@
+# generated site from the old build (79 MB, superseded by dist/)
+/species/
+/countries/
+/realms/
+/orders/
+/index.html
+/app.css
+/app.js
+
+# raw dumps
+/MDD.zip
+
+# credentials
+_tools/cf_r2.json
+_tools/cf_token.json
+
+# caches
+_tools/.npmcache/
+_tools/w/
+__pycache__/
+_tools/__pycache__/
+_tools/*_raw.json
+_tools/zh_variant_cache.json
+_tools/中国兽类名录2021.pdf
+
+# scratch
+/_t*.py
+/_p*.py

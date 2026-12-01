@@ -1,0 +1,68 @@
+{
+ "sample": 160,
+ "covered": 88,
+ "percent": 55.0,
+ "failed_requests": 72,
+ "by_order": {
+  "Rodentia": [
+   35,
+   66
+  ],
+  "Chiroptera": [
+   21,
+   38
+  ],
+  "Eulipotyphla": [
+   4,
+   13
+  ],
+  "Artiodactyla": [
+   7,
+   9
+  ],
+  "Diprotodontia": [
+   3,
+   7
+  ],
+  "Carnivora": [
+   7,
+   7
+  ],
+  "Dasyuromorphia": [
+   3,
+   6
+  ],
+  "Primates": [
+   3,
+   6
+  ],
+  "Didelphimorphia": [
+   2,
+   5
+  ],
+  "Lagomorpha": [
+   1,
+   1
+  ],
+  "Pilosa": [
+   1,
+   1
+  ],
+  "Paucituberculata": [
+   1,
+   1
+  ]
+ },
+ "examples": {
+  "Hesperoptenus tomesi": "File:Range Hesperoptenus tomesi.png",
+  "Coendou mexicanus": "File:Coendou mexicanus yucataniae 60137289.jpg",
+  "Dactylopsila tatei": "File:Dactylopsila tatei,Skin Dorsal.jpg",
+  "Arctocephalus pusillus": "File:Arctocephalus pusillus 1.jpg",
+  "Alces alces": "File:Alces alces elan trophee chateau Tanlay.jpg",
+  "Ningaui timealeyi": "File:Ningaui timealeyi.PNG",
+  "Funambulus palmarum": "File:Tamias striatus & Funambulus palmarum & Tamius sibiricus (Burunduk) fur skins.jpg",
+  "Megascapheus sheldoni": "File:Megascapheus sheldoni.jpg",
+  "Brachytarsomys albicauda": "File:Brachytarsomys albicauda.jpg",
+  "Ochotona collaris": "File:Collared Pika (2) - Ochotona collaris (21459326126).jpg"
+ }
+}
