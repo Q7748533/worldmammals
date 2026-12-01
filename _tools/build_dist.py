@@ -94,8 +94,8 @@ NOT_FOUND = """<!DOCTYPE html>
      or it is a species we have not catalogued yet.</p>
   <nav class="links">
     <a href="/">All species</a>
-    <a href="/method.html">Method</a>
-    <a href="/species/panthera-tigris.html">Tiger</a>
+    <a href="/method">Method</a>
+    <a href="/species/panthera-tigris">Tiger</a>
   </nav>
   <span class="no">No. 404 &middot; worldmammals.com</span>
 </main>
@@ -105,19 +105,29 @@ NOT_FOUND = """<!DOCTYPE html>
 open(os.path.join(DIST, "404.html"), "w", encoding="utf-8").write(NOT_FOUND)
 
 # ------------------------------------------------------------------ sitemap --
-pages = [(SITE + "/", "1.0", "weekly"), (SITE + "/method.html", "0.5", "monthly")]
+# Cloudflare Pages 308-redirects /x.html to /x. The canonical form is therefore
+# the extensionless URL, and every internal link uses it: no redirect hop.
+def url_for(rel):
+    if rel == "index.html":
+        return SITE + "/"
+    if rel.endswith("/index.html"):
+        return SITE + "/" + rel[:-len("/index.html")] + "/"
+    return SITE + "/" + (rel[:-5] if rel.endswith(".html") else rel)
+
+
+pages = [("index.html", "1.0", "weekly"), ("method.html", "0.5", "monthly")]
 for root, _, files in os.walk(os.path.join(DIST, "species")):
     for f in sorted(files):
         if f.endswith(".html"):
-            rel = os.path.relpath(os.path.join(root, f), DIST).replace("\\", "/")
-            pages.append((SITE + "/" + rel, "0.8", "monthly"))
+            pages.append((os.path.relpath(os.path.join(root, f), DIST).replace("\\", "/"),
+                          "0.8", "monthly"))
 
 sm = ['<?xml version="1.0" encoding="UTF-8"?>',
       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-for loc, pri, chg in pages:
+for rel, pri, chg in pages:
     sm.append("  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n"
               "    <changefreq>%s</changefreq>\n    <priority>%s</priority>\n  </url>"
-              % (loc, LAST_REVIEWED, chg, pri))
+              % (url_for(rel), LAST_REVIEWED, chg, pri))
 sm.append("</urlset>\n")
 open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(sm))
 
@@ -164,25 +174,28 @@ Sitemap: %s/sitemap.xml
 """ % SITE)
 
 # ----------------------------------------------------------------- llms.txt --
-species_pages = [l for l, _, _ in pages if "/species/" in l]
 ll = ["# World Mammals", "",
       "> A world atlas of every mammal species recognised by science: 6,904 species in 27 orders",
       "> and 169 families, recorded from 232 countries. One page per species, with taxonomy,",
       "> measured size, range, conservation status and observation records.", "",
       "This file describes the site for language models and agents. Pages are static HTML:",
-      "no content requires JavaScript, nothing is behind a login or a modal.", "",
+      "no content requires JavaScript, nothing is behind a login or a modal. URLs carry no",
+      "file extension; /species/x.html redirects to /species/x.", "",
       "## What this site is", "",
       "- 6,904 species, defined by the Mammal Diversity Database v2.5 — not a selection.",
-      "- One canonical URL per species, in English, at /species/<genus>-<species>.html.",
+      "- One canonical URL per species, in English, at /species/<genus>-<species>.",
       "- Every figure on a page names its source in a visible line beside it.",
       "- A species page exists only if it has a licensed photograph and at least three",
       "  measured values. Unpublished species return 404 and are absent from the sitemap.", "",
-      "## Pages", ""]
-for loc in species_pages:
-    ll.append("- [%s](%s)" % (loc.rsplit("/", 1)[-1].replace(".html", "").replace("-", " ").title(), loc))
-ll += ["- [Method and sources](%s/method.html): the provenance of every figure, and the rule that" % SITE,
-       "  decides when a species page may be published",
-       "- [All species](%s/): index by realm, country and order" % SITE, "",
+      "## Pages", "",
+      "- [Method and sources](%s/method): the provenance of every figure, and the rule that" % SITE,
+      "  decides when a species page may be published",
+      "- [All species](%s/): index by realm, country and order" % SITE]
+for rel, _, _ in pages:
+    if rel.startswith("species/"):
+        slug = rel[len("species/"):-5]
+        ll.append("- [%s](%s)" % (slug.replace("-", " ").title(), url_for(rel)))
+ll += ["",
        "## Data sources", "",
        "- Taxonomy, distribution, IUCN status: Mammal Diversity Database v2.5, CC BY 4.0 —",
        "  https://www.mammaldiversity.org/",
@@ -202,7 +215,7 @@ ll += ["- [Method and sources](%s/method.html): the provenance of every figure, 
        "- Descriptions: CC BY-SA 4.0, Wikipedia, attributed per page.",
        "- Photographs: the licence credited beside each image.", "",
        "## Contact", "",
-       "- Corrections and reuse: see %s/method.html" % SITE, ""]
+       "- Corrections and reuse: see %s/method" % SITE, ""]
 open(os.path.join(DIST, "llms.txt"), "w", encoding="utf-8").write("\n".join(ll))
 
 # ------------------------------------------------------------------ headers --

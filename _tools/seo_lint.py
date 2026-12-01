@@ -73,6 +73,44 @@ BOILER_DF = 0.60            # shingle shared by >=60% of pages counts as boilerp
 SHINGLE = 10
 
 
+SITE_HOST = "worldmammals.com"
+
+
+def canon_path(rel):
+    """Cloudflare Pages 308-redirects /x.html to /x, so /x is the canonical form."""
+    if rel in ("index.html", ""):
+        return "/"
+    if rel.endswith("/index.html"):
+        return "/" + rel[:-len("/index.html")] + "/"
+    return "/" + (rel[:-5] if rel.endswith(".html") else rel)
+
+
+def canon_url(rel):
+    return "https://" + SITE_HOST + canon_path(rel)
+
+
+def target_exists(dist, page_rel, tgt):
+    """Resolve an internal link the way the host does: extensionless wins."""
+    if tgt.startswith("/"):
+        base = dist / tgt.lstrip("/")
+    else:
+        base = (dist / page_rel).parent / tgt
+    cands = [base]
+    if base.suffix != ".html":
+        try:
+            cands.append(base.with_suffix(".html"))
+        except ValueError:
+            pass
+    cands.append(base / "index.html")
+    for c in cands:
+        try:
+            if c.is_file():
+                return True
+        except OSError:
+            pass
+    return False
+
+
 def norm(s):
     return MULTI_WS.sub(" ", s or "").strip()
 
@@ -293,11 +331,13 @@ def check_head(p):
             p.add("hard", "SEO", "S07", f"canonical host is {sp.netloc!r}")
         if sp.query or sp.fragment:
             p.add("hard", "SEO", "S08", "canonical carries a query or fragment")
-        want = "/" + p.rel
-        if p.rel == "index.html":
-            want = "/"
-        if sp.path not in (want, want.rstrip("/"), want + "/") and not (want == "/" and sp.path in ("", "/")):
-            p.add("hard", "SEO", "S09", f"canonical path {sp.path!r} does not match the file ({want})")
+        want = canon_path(p.rel)
+        got = sp.path or "/"
+        if got.rstrip("/") != want.rstrip("/") and not (want == "/" and got in ("", "/")):
+            p.add("hard", "SEO", "S09", f"canonical path {got!r} does not match the canonical URL ({want!r})")
+        if got.endswith(".html"):
+            p.add("hard", "SEO", "S09b",
+                  f"canonical ends in .html, but the host 308-redirects that to {want!r}")
 
     robots = p.meta.get("robots", "")
     if "noindex" in robots:
@@ -393,18 +433,7 @@ def check_links(p, dist):
         target = href.split("#")[0].split("?")[0]
         if not target:
             continue
-        tgt = unquote(target)
-        if tgt.startswith("/"):
-            t = (dist / tgt.lstrip("/")).resolve()
-        else:
-            t = ((dist / p.rel).parent / tgt).resolve()
-        if t.is_dir():
-            t = t / "index.html"
-        try:
-            ok = t.exists()
-        except OSError:
-            ok = False
-        if not ok:
+        if not target_exists(dist, p.rel, unquote(target)):
             dead.append(href)
     if empty:
         p.add("hard", "SEO", "S25", f"{len(empty)} dead link(s) href='#' or empty: {empty[:4]}")
@@ -596,20 +625,16 @@ def check_site(pages, dist):
         listed = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", raw)
         if "<lastmod>" not in raw:
             problems.append(("warn", "SEO", "T02", "sitemap has no <lastmod>"))
-        for loc in listed:
-            path = urlsplit(loc).path.lstrip("/") or "index.html"
-            if path not in by_rel:
-                problems.append(("hard", "SEO", "T03", f"sitemap lists a page that does not exist: {loc}"))
-        for p in pages:
-            if p.rel == "404.html":
-                continue
-            u = "https://worldmammals.com/" + ("" if p.rel == "index.html" else p.rel)
-            if u not in listed:
-                problems.append(("hard", "SEO", "T04", f"page missing from sitemap: {p.rel}"))
+        wanted = {canon_url(p.rel) for p in pages if p.rel != "404.html"}
+        got = set(listed)
+        for u in sorted(wanted - got):
+            problems.append(("hard", "SEO", "T04", f"page missing from sitemap: {u}"))
+        for u in sorted(got - wanted):
+            problems.append(("hard", "SEO", "T03", f"sitemap lists a URL that is not a page here: {u}"))
 
     # -- noindex pages in sitemap
     for p in pages:
-        if "noindex" in p.meta.get("robots", "") and any(p.rel in l for l in listed):
+        if "noindex" in p.meta.get("robots", "") and canon_url(p.rel) in listed:
             problems.append(("hard", "SEO", "T05", f"noindex page is in the sitemap: {p.rel}"))
 
     # -- robots.txt

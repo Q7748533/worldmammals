@@ -5,22 +5,23 @@
 > measured size, range, conservation status and observation records.
 
 This file describes the site for language models and agents. Pages are static HTML:
-no content requires JavaScript, nothing is behind a login or a modal.
+no content requires JavaScript, nothing is behind a login or a modal. URLs carry no
+file extension; /species/x.html redirects to /species/x.
 
 ## What this site is
 
 - 6,904 species, defined by the Mammal Diversity Database v2.5 — not a selection.
-- One canonical URL per species, in English, at /species/<genus>-<species>.html.
+- One canonical URL per species, in English, at /species/<genus>-<species>.
 - Every figure on a page names its source in a visible line beside it.
 - A species page exists only if it has a licensed photograph and at least three
   measured values. Unpublished species return 404 and are absent from the sitemap.
 
 ## Pages
 
-- [Panthera Tigris](https://worldmammals.com/species/panthera-tigris.html)
-- [Method and sources](https://worldmammals.com/method.html): the provenance of every figure, and the rule that
+- [Method and sources](https://worldmammals.com/method): the provenance of every figure, and the rule that
   decides when a species page may be published
 - [All species](https://worldmammals.com/): index by realm, country and order
+- [Panthera Tigris](https://worldmammals.com/species/panthera-tigris)
 
 ## Data sources
 
@@ -48,4 +49,4 @@ no content requires JavaScript, nothing is behind a login or a modal.
 
 ## Contact
 
-- Corrections and reuse: see https://worldmammals.com/method.html
+- Corrections and reuse: see https://worldmammals.com/method
