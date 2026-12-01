@@ -19,8 +19,8 @@ creds = {
     "bucket": "worldmammals-img",
     "endpoint": "https://1951a9a781ae5acf500f9ddc0fbcafb7.r2.cloudflarestorage.com",
     "public_base": "https://img.worldmammals.com",
-    "access_key_id": "3a06680ee668a1442c652f0968975b7d",
-    "secret_access_key": "e849488924d8eeea6071ed1b681d65dfbfaca82352e871abee289dd02ca8f418",
+    "access_key_id": CREDS["access_key_id"],
+    "secret_access_key": CREDS["secret_access_key"],
     "account_id": "1951a9a781ae5acf500f9ddc0fbcafb7",
 }
 cp = r"D:\雷达\mammal\_tools\cf_r2.json"

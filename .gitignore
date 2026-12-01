@@ -26,3 +26,12 @@ _tools/中国兽类名录2021.pdf
 # scratch
 /_t*.py
 /_p*.py
+
+/_mapcss.py
+/_runconv.py
+/_svgchk*.py
+/_stats.py
+/tokens.css
+
+_tools/cf_api_token.json
+_tools/gh_cred.txt
