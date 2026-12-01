@@ -233,10 +233,11 @@ open(os.path.join(DIST, "_headers"), "w", encoding="utf-8").write(
     # c.css and motion.js are shared by every page and cannot be fingerprinted in
     # hand-written HTML, so a long max-age strands returning readers on a stale
     # stylesheet. Revalidate every time; the ETag makes it a 304.
-    "/*.css\n"
+    # Paths listed one by one: Pages does not honour a suffix glob like /*.css.
+    "/c.css\n"
     "  Cache-Control: public, max-age=0, must-revalidate\n"
     "\n"
-    "/*.js\n"
+    "/motion.js\n"
     "  Cache-Control: public, max-age=0, must-revalidate\n"
     "\n"
     "/llms.txt\n"

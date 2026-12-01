@@ -8,10 +8,10 @@
 /img/*
   Cache-Control: public, max-age=604800
 
-/*.css
+/c.css
   Cache-Control: public, max-age=0, must-revalidate
 
-/*.js
+/motion.js
   Cache-Control: public, max-age=0, must-revalidate
 
 /llms.txt
