@@ -5,7 +5,7 @@ Nothing reaches GitHub unless seo_lint.py returns 0. The gate is not advisory:
 this script exits non-zero on any hard failure, so a page that is thin, links
 to nothing, hides text, or cannot be quoted by a generative engine never ships.
 """
-import os, re, shutil, subprocess, sys
+import os, re, shutil, subprocess, sys, hashlib
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -50,6 +50,36 @@ j = open(os.path.join(DIST, "motion.js"), encoding="utf-8").read()
 j = j.replace('photo.src = "img/tiger-1920.jpg";',
               'photo.src = (window.PHOTO_BASE || "img/") + "tiger-1920.jpg";')
 open(os.path.join(DIST, "motion.js"), "w", encoding="utf-8").write(j)
+
+# ------------------------------------------------------------ cache busting --
+# c.css and motion.js keep their filenames across deploys, so a reader can hold
+# an old copy while the HTML has already moved on — that is how a redesign went
+# unseen. Pages ignores our Cache-Control on these two (the live response says
+# max-age=14400), so the version goes in the URL instead: the HTML revalidates
+# every time and always points at the stylesheet it was built against.
+_stamp = {}
+for f in ("c.css", "motion.js"):
+    with open(os.path.join(DIST, f), "rb") as fh:
+        _stamp[f] = hashlib.sha1(fh.read()).hexdigest()[:8]
+    print("cache-bust %-10s ?v=%s" % (f, _stamp[f]))
+
+LINKED = re.compile(r'(?P<attr>href|src)="(?P<lead>\.\./)?(?P<file>c\.css|motion\.js)"')
+
+
+def _bust(m):
+    return '%s="%s%s?v=%s"' % (m.group("attr"), m.group("lead") or "",
+                               m.group("file"), _stamp[m.group("file")])
+
+
+for dirpath, _, files in os.walk(DIST):
+    for name in files:
+        if not name.endswith(".html"):
+            continue
+        path = os.path.join(dirpath, name)
+        html = open(path, encoding="utf-8").read()
+        new = LINKED.sub(_bust, html)
+        if new != html:
+            open(path, "w", encoding="utf-8", newline="\n").write(new)
 
 # ------------------------------------------------------------ 404 and error --
 NOT_FOUND = """<!DOCTYPE html>
