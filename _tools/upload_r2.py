@@ -4,6 +4,8 @@ sys.stdout.reconfigure(encoding="utf-8")
 PROXY = {"http": "http://127.0.0.1:10808", "https": "http://127.0.0.1:10808"}
 OP = urllib.request.build_opener(urllib.request.ProxyHandler(PROXY))
 
+CREDS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "cf_r2.json"), encoding="utf-8"))
+
 ACCESS_KEY = CREDS["access_key_id"]
 SECRET_KEY = CREDS["secret_access_key"]
 HOST = CREDS["endpoint"].split("//")[1]
@@ -11,11 +13,12 @@ BUCKET = CREDS["bucket"]
 REGION = "auto"
 SERVICE = "s3"
 
-CREDS = json.load(open(os.path.join(os.path.dirname(__file__), "cf_r2.json"), encoding="utf-8"))
 ROOT = r"D:\雷达\mammal\proto"
 UPLOADS = [
     ("cards/panthera-tigris-1200x628.jpg", os.path.join(ROOT, "cards", "panthera-tigris-1200x628.jpg")),
     ("cards/panthera-tigris-1000x1500.jpg", os.path.join(ROOT, "cards", "panthera-tigris-1000x1500.jpg")),
+    ("cards/world-mammals-1200x628.jpg", os.path.join(ROOT, "cards", "world-mammals-1200x628.jpg")),
+    ("cards/world-mammals-1000x1500.jpg", os.path.join(ROOT, "cards", "world-mammals-1000x1500.jpg")),
     ("photos/tiger-1100.jpg", os.path.join(ROOT, "img", "tiger-1100.jpg")),
     ("photos/tiger-1920.jpg", os.path.join(ROOT, "img", "tiger-1920.jpg")),
 ]

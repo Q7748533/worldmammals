@@ -35,3 +35,9 @@ _tools/中国兽类名录2021.pdf
 
 _tools/cf_api_token.json
 _tools/gh_cred.txt
+
+# preview scaffolding (root-level copy of nested pages for the design canvas)
+/_preview/
+_tools/lint_baseline.json
+proto/cards/*.png
+_tools/commitmsg.txt

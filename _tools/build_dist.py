@@ -1,18 +1,33 @@
-import os, re, shutil, sys
+# -*- coding: utf-8 -*-
+"""build_dist.py — assemble the deployable site, then run the publishing gate.
+
+Nothing reaches GitHub unless seo_lint.py returns 0. The gate is not advisory:
+this script exits non-zero on any hard failure, so a page that is thin, links
+to nothing, hides text, or cannot be quoted by a generative engine never ships.
+"""
+import os, re, shutil, subprocess, sys
+
 sys.stdout.reconfigure(encoding="utf-8")
 
-SRC = r"D:\雷达\mammal\proto"
-DIST = r"D:\雷达\mammal\dist"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.path.join(ROOT, "proto")
+DIST = os.path.join(ROOT, "dist")
+SITE = "https://worldmammals.com"
+LAST_REVIEWED = "2026-12-02"
+IMG = "https://img.worldmammals.com"
 
+# ---------------------------------------------------------------- copy tree --
 if os.path.isdir(DIST):
     shutil.rmtree(DIST)
 os.makedirs(os.path.join(DIST, "species"))
 
-for f in ["index.html", "c.css", "motion.js", "map.svg"]:
+for f in ["index.html", "method.html", "c.css", "motion.js", "map.svg"]:
     shutil.copy2(os.path.join(SRC, f), os.path.join(DIST, f))
 
+# cards/ are uploaded to R2, not served from Pages; the working .png plates are not shipped
 for d in ["font", "img"]:
-    shutil.copytree(os.path.join(SRC, d), os.path.join(DIST, d))
+    shutil.copytree(os.path.join(SRC, d), os.path.join(DIST, d),
+                    ignore=shutil.ignore_patterns("cards", "*.png"))
 
 # ---- species page lives one level down: fix relative paths ----
 s = open(os.path.join(SRC, "species.html"), encoding="utf-8").read()
@@ -25,21 +40,172 @@ for a, b in [
     ('srcset="img/tiger-1100.jpg 1100w, img/tiger-1920.jpg 1920w"',
      'srcset="../img/tiger-1100.jpg 1100w, ../img/tiger-1920.jpg 1920w"'),
     ('img/panthera-tigris.svg', '../img/panthera-tigris.svg'),
+    ('<script src="../motion.js"></script>',
+     '<script>window.PHOTO_BASE = "../img/";</script>\n<script src="../motion.js"></script>'),
 ]:
     s = s.replace(a, b)
 open(os.path.join(DIST, "species", "panthera-tigris.html"), "w", encoding="utf-8").write(s)
 
-# the canvas also needs the prefix
 j = open(os.path.join(DIST, "motion.js"), encoding="utf-8").read()
-j = j.replace('photo.src = "img/tiger-1920.jpg";', 'photo.src = (window.PHOTO_BASE || "img/") + "tiger-1920.jpg";')
+j = j.replace('photo.src = "img/tiger-1920.jpg";',
+              'photo.src = (window.PHOTO_BASE || "img/") + "tiger-1920.jpg";')
 open(os.path.join(DIST, "motion.js"), "w", encoding="utf-8").write(j)
-s = s.replace('<script src="../motion.js"></script>',
-              '<script>window.PHOTO_BASE = "../img/";</script>\n<script src="../motion.js"></script>')
-open(os.path.join(DIST, "species", "panthera-tigris.html"), "w", encoding="utf-8").write(s)
 
-open(os.path.join(DIST, "robots.txt"), "w", encoding="utf-8").write(
-    "User-agent: *\nAllow: /\n")
+# ------------------------------------------------------------ 404 and error --
+NOT_FOUND = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not in the collection — World Mammals</title>
+<meta name="robots" content="noindex, follow">
+<style>
+  :root { --bone:#f4f0e6; --ink:#11140f; --brass:#785a1e; --line:#d8d0be; --muted:#6b695c; }
+  * { box-sizing: border-box; }
+  body {
+    margin:0; min-height:100svh; display:grid; place-items:center;
+    background:var(--bone); color:var(--ink);
+    font-family: Georgia, "Times New Roman", serif; font-size:17px; line-height:1.6;
+    padding: 40px 24px;
+  }
+  main { max-width: 46ch; width: 100%; }
+  .rule { width: 46px; height: 1px; background: var(--brass); margin-bottom: 22px; }
+  .k {
+    display:block; margin-bottom:10px; font-family: ui-sans-serif, system-ui, Arial, sans-serif;
+    font-size:12px; font-weight:600; letter-spacing:.22em; text-transform:uppercase; color:var(--brass);
+  }
+  h1 { margin:0; font-weight:300; font-size: clamp(2rem, 6vw, 3.2rem); line-height:1.02; letter-spacing:-.02em; }
+  p { margin: 18px 0 0; color:#2a2f26; }
+  .no { font-family: ui-sans-serif, system-ui, Arial, sans-serif; font-size:12px;
+        letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-top:26px;
+        padding-top:18px; border-top:1px solid var(--line); display:block; }
+  a { color: inherit; }
+  .links { margin-top: 26px; display:flex; gap: 24px; flex-wrap: wrap;
+           font-family: ui-sans-serif, system-ui, Arial, sans-serif; font-size:14px; }
+  .links a { text-decoration:none; border-bottom:1px solid var(--brass); padding-bottom:2px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="rule"></div>
+  <span class="k">World Mammals</span>
+  <h1>Not in the collection</h1>
+  <p>There is no specimen at this address. It may have been renamed,
+     or it is a species we have not catalogued yet.</p>
+  <nav class="links">
+    <a href="/">All species</a>
+    <a href="/method.html">Method</a>
+    <a href="/species/panthera-tigris.html">Tiger</a>
+  </nav>
+  <span class="no">No. 404 &middot; worldmammals.com</span>
+</main>
+</body>
+</html>
+"""
+open(os.path.join(DIST, "404.html"), "w", encoding="utf-8").write(NOT_FOUND)
 
+# ------------------------------------------------------------------ sitemap --
+pages = [(SITE + "/", "1.0", "weekly"), (SITE + "/method.html", "0.5", "monthly")]
+for root, _, files in os.walk(os.path.join(DIST, "species")):
+    for f in sorted(files):
+        if f.endswith(".html"):
+            rel = os.path.relpath(os.path.join(root, f), DIST).replace("\\", "/")
+            pages.append((SITE + "/" + rel, "0.8", "monthly"))
+
+sm = ['<?xml version="1.0" encoding="UTF-8"?>',
+      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+for loc, pri, chg in pages:
+    sm.append("  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n"
+              "    <changefreq>%s</changefreq>\n    <priority>%s</priority>\n  </url>"
+              % (loc, LAST_REVIEWED, chg, pri))
+sm.append("</urlset>\n")
+open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(sm))
+
+# ------------------------------------------------------------------- robots --
+open(os.path.join(DIST, "robots.txt"), "w", encoding="utf-8").write("""# Everything here may be crawled, including the crawlers that quote pages in
+# answers. Being quotable is the point; a blocked crawler cannot cite us.
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: %s/sitemap.xml
+""" % SITE)
+
+# ----------------------------------------------------------------- llms.txt --
+species_pages = [l for l, _, _ in pages if "/species/" in l]
+ll = ["# World Mammals", "",
+      "> A world atlas of every mammal species recognised by science: 6,904 species in 27 orders",
+      "> and 169 families, recorded from 232 countries. One page per species, with taxonomy,",
+      "> measured size, range, conservation status and observation records.", "",
+      "This file describes the site for language models and agents. Pages are static HTML:",
+      "no content requires JavaScript, nothing is behind a login or a modal.", "",
+      "## What this site is", "",
+      "- 6,904 species, defined by the Mammal Diversity Database v2.5 — not a selection.",
+      "- One canonical URL per species, in English, at /species/<genus>-<species>.html.",
+      "- Every figure on a page names its source in a visible line beside it.",
+      "- A species page exists only if it has a licensed photograph and at least three",
+      "  measured values. Unpublished species return 404 and are absent from the sitemap.", "",
+      "## Pages", ""]
+for loc in species_pages:
+    ll.append("- [%s](%s)" % (loc.rsplit("/", 1)[-1].replace(".html", "").replace("-", " ").title(), loc))
+ll += ["- [Method and sources](%s/method.html): the provenance of every figure, and the rule that" % SITE,
+       "  decides when a species page may be published",
+       "- [All species](%s/): index by realm, country and order" % SITE, "",
+       "## Data sources", "",
+       "- Taxonomy, distribution, IUCN status: Mammal Diversity Database v2.5, CC BY 4.0 —",
+       "  https://www.mammaldiversity.org/",
+       "- Measurements (mass, length, longevity, litter, gestation, home range): PanTHERIA,",
+       "  Jones et al., Ecology 90(9), 2009 — https://esapubs.org/archive/ecol/E090/184/",
+       "- Observation records: iNaturalist research-grade, all years to December 2026 —",
+       "  https://www.inaturalist.org/",
+       "- Descriptions: Wikipedia, CC BY-SA 4.0, attributed on each page", "",
+       "## Coverage, stated honestly", "",
+       "- Body mass is available for 43% of species; mass and diet together for 25%.",
+       "- A country in a range list means native presence, not occupancy of the whole territory.",
+       "- A measurement is a species mean; individuals fall outside it.",
+       "- An iNaturalist count measures observer attention, not abundance.", "",
+       "## Licence", "",
+       "- Site text and page structure: CC BY 4.0.",
+       "- Taxonomy and distribution: CC BY 4.0, Mammal Diversity Database.",
+       "- Descriptions: CC BY-SA 4.0, Wikipedia, attributed per page.",
+       "- Photographs: the licence credited beside each image.", "",
+       "## Contact", "",
+       "- Corrections and reuse: see %s/method.html" % SITE, ""]
+open(os.path.join(DIST, "llms.txt"), "w", encoding="utf-8").write("\n".join(ll))
+
+# ------------------------------------------------------------------ headers --
 open(os.path.join(DIST, "_headers"), "w", encoding="utf-8").write(
     "/*\n"
     "  X-Content-Type-Options: nosniff\n"
@@ -49,12 +215,20 @@ open(os.path.join(DIST, "_headers"), "w", encoding="utf-8").write(
     "  Cache-Control: public, max-age=31536000, immutable\n"
     "\n"
     "/img/*\n"
-    "  Cache-Control: public, max-age=604800\n")
+    "  Cache-Control: public, max-age=604800\n"
+    "\n"
+    "/llms.txt\n"
+    "  Content-Type: text/plain; charset=utf-8\n")
 
 n = sum(len(files) for _, _, files in os.walk(DIST))
 size = sum(os.path.getsize(os.path.join(r, f)) for r, _, fs in os.walk(DIST) for f in fs)
-print("dist files:", n, "| %.1f MB" % (size / 1048576))
-for root, dirs, files in os.walk(DIST):
-    rel = os.path.relpath(root, DIST)
-    if rel == ".":
-        print("  ./", ", ".join(sorted(files)))
+print("dist: %d files, %.1f MB" % (n, size / 1048576))
+
+# ------------------------------------------------------------------- gate --
+print("\n" + "=" * 66)
+print("PUBLISHING GATE — seo_lint.py")
+print("=" * 66)
+rc = subprocess.call([sys.executable, os.path.join(ROOT, "_tools", "seo_lint.py"), DIST])
+if rc != 0:
+    print("\nBUILD BLOCKED: fix the hard failures above. Nothing was pushed.")
+sys.exit(rc)
