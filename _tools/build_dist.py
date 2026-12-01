@@ -230,6 +230,15 @@ open(os.path.join(DIST, "_headers"), "w", encoding="utf-8").write(
     "/img/*\n"
     "  Cache-Control: public, max-age=604800\n"
     "\n"
+    # c.css and motion.js are shared by every page and cannot be fingerprinted in
+    # hand-written HTML, so a long max-age strands returning readers on a stale
+    # stylesheet. Revalidate every time; the ETag makes it a 304.
+    "/*.css\n"
+    "  Cache-Control: public, max-age=0, must-revalidate\n"
+    "\n"
+    "/*.js\n"
+    "  Cache-Control: public, max-age=0, must-revalidate\n"
+    "\n"
     "/llms.txt\n"
     "  Content-Type: text/plain; charset=utf-8\n")
 
