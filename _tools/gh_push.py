@@ -71,17 +71,22 @@ for sha in commits:
         if status == "D":
             entries.append({"path": path, "mode": "100644", "type": "blob", "sha": None})
             continue
-        mode = git("ls-tree", sha, "--", path).split()[0]
-        content = open(os.path.join(ROOT, path), "rb").read()
+        info = git("ls-tree", sha, "--", path).split()
+        mode, bsha = info[0], info[2]
+        # the blob as git stores it, not the CRLF version in the working tree
+        content = subprocess.run(["git", "cat-file", "blob", bsha], cwd=ROOT,
+                                 capture_output=True).stdout
         blob = gh("POST", "/repos/%s/git/blobs" % REPO,
                   {"content": base64.b64encode(content).decode(), "encoding": "base64"})
-        if "sha" not in blob:
-            print("blob failed for", path, json.dumps(blob)[:400])
+        if "sha" not in blob or blob["sha"] != bsha:
+            print("blob failed for", path, json.dumps(blob)[:300])
             sys.exit(1)
-        entries.append({"path": path, "mode": mode, "type": "blob", "sha": blob["sha"]})
+        entries.append({"path": path, "mode": mode, "type": "blob", "sha": bsha})
 
+    parent = (meta.get("parents") or [BASE])[0]
+    base_tree = git("rev-parse", parent + "^{tree}").strip()
     tree = gh("POST", "/repos/%s/git/trees" % REPO,
-              {"base_tree": meta["tree"], "tree": entries})
+              {"base_tree": base_tree, "tree": entries})
     if tree.get("sha") != meta["tree"]:
         print("  tree failed:", json.dumps(tree)[:400])
         sys.exit(1)

@@ -1,2 +1,2 @@
 # www is a redirect only; the canonical host is the apex
-https://www.worldmammals.com/*  https://worldmammals.com/:splat  301
+https://www.worldmammals.com/* https://worldmammals.com/:splat 301
