@@ -46,6 +46,9 @@ HIDE_HINT = re.compile(r"(display\s*:\s*none|visibility\s*:\s*hidden|font-size\s
                        r"position\s*:\s*absolute\s*;\s*left\s*:\s*-\d{4,})", re.I)
 MULTI_WS = re.compile(r"[ \t\r\n\f\v]+")
 NUM = re.compile(r"\d")
+# U+FFFD (undecodable) and U+9225 (the GBK reading of the first two bytes of
+# U+2014 and the curly quotes) are what an ANSI round-trip leaves behind.
+MOJIBAKE = re.compile("[\ufffd\u9225]")
 NUM_UNIT = re.compile(
     r"\d[\d.,]*\s*(?:kg|g\b|mg|t\b|tonnes?|km\u00b2|km2|m\u00b2|m2|km|cm|mm|m\b|mi\b|ft\b|"
     r"ha\b|%|\u00b0C|\u00b0|years?|yrs?\b|yr\b|days?|weeks?|months?|hours?|minutes?|"
@@ -606,6 +609,25 @@ def check_text_quality(p):
             p.add("warn", "SEO", "S41", f"phrase {top[0]!r} is {top[1]/len(words):.1%} of the body — stuffing risk")
 
 
+def check_encoding(p):
+    """Damaged text is the one defect no other rule can see.
+
+    A file read as ANSI/GBK and written back as UTF-8 turns every em dash, curly
+    quote and ellipsis into U+FFFD or into the GBK reading of the E2 80 bytes
+    (鈥, U+9225) followed by a stray '?'. The page still parses, still validates,
+    still passes every other rule — it just says 鈥?where a dash should be.
+    """
+    if p.html.startswith("\ufeff"):
+        p.add("hard", "SEO", "S42", "file starts with a byte-order mark")
+    m = MOJIBAKE.search(p.html)
+    if m:
+        i = m.start()
+        ctx = p.html[max(0, i - 30):i + 30].replace("\n", " ")
+        p.add("hard", "SEO", "S42",
+              f"{len(MOJIBAKE.findall(p.html))} mojibake character(s) — text was decoded "
+              f"as GBK: …{ctx}…")
+
+
 def shingles(text, n=SHINGLE):
     w = re.findall(r"[a-z0-9']+", text.lower())
     return {" ".join(w[i:i + n]) for i in range(len(w) - n + 1)}
@@ -760,6 +782,7 @@ def main():
         check_ld(p)
         check_geo(p)
         check_text_quality(p)
+        check_encoding(p)
 
     site = check_site([Page(f, dist) for f in files], dist) if not a.page else []
 

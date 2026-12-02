@@ -57,7 +57,7 @@
 
 <link rel="preload" href="font/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="font/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="c.css?v=4ee5ce33">
+<link rel="stylesheet" href="c.css?v=d524ff05">
 </head>
 <body>
 
@@ -78,14 +78,21 @@
     <p class="doc-lede">Every figure on this site comes from a named source, and every page says
       which. Species are taken from the Mammal Diversity Database v2.5; body measurements from
       PanTHERIA; record counts from iNaturalist. Nothing here is estimated by us.</p>
+    <nav class="doc-index" aria-label="On this page">
+      <a href="#sources"><span>01</span>Sources</a>
+      <a href="#coverage"><span>02</span>Coverage</a>
+      <a href="#publishing"><span>03</span>Publishing bar</a>
+      <a href="#corrections"><span>04</span>Corrections</a>
+      <a href="#questions"><span>05</span>Questions</a>
+    </nav>
   </div>
 
-  <section class="wrap sec">
-    <div class="sec-head"><span class="num">01</span><h2>The four sources</h2></div>
+  <section class="wrap sec" id="sources">
+    <div class="doc-sec-head"><span class="num">01</span><h2>The four sources</h2></div>
     <table class="tbl">
       <caption>What each source is responsible for</caption>
       <thead>
-        <tr><th scope="col">Source</th><th scope="col">What it supplies</th><th scope="col">Horizon</th></tr>
+        <tr><th scope="col">Source</th><th scope="col">What it supplies</th><th scope="col">As of</th></tr>
       </thead>
       <tbody>
         <tr>
@@ -93,7 +100,7 @@
           <td>The list of species itself: accepted scientific name, authority and year, order and
             family, country-level distribution, IUCN Red List status, type locality, subspecies and
             synonyms.</td>
-          <td>Accessed December 2026</td>
+          <td>December 2026</td>
         </tr>
         <tr>
           <th scope="row">PanTHERIA</th>
@@ -106,13 +113,13 @@
           <th scope="row">iNaturalist</th>
           <td>Counts of research-grade observations, by calendar month. Used only as a record of
             observer and animal activity, never as an abundance measure.</td>
-          <td>All years to December 2026</td>
+          <td>December 2026</td>
         </tr>
         <tr>
           <th scope="row">Wikimedia Commons and Wikipedia</th>
           <td>A photograph with its licence and photographer, and a short description quoted under
             CC BY-SA 4.0.</td>
-          <td>Accessed December 2026</td>
+          <td>December 2026</td>
         </tr>
       </tbody>
     </table>
@@ -123,12 +130,28 @@
       All accessed December 2026.</p>
   </section>
 
-  <section class="wrap sec">
-    <div class="sec-head"><span class="num">02</span><h2>What the data does not cover</h2></div>
-    <p class="prose">Coverage is uneven, and a page shows a gap rather than filling it. PanTHERIA
-      overlaps the 6,904 species recognised by the MDD at a measured 64.5 per cent by exact
-      scientific name. Body mass is available for 43 per cent of the species here; mass and diet
-      together for 25 per cent. Where a value is missing, the page omits it.</p>
+  <section class="wrap sec" id="coverage">
+    <div class="doc-sec-head"><span class="num">02</span><h2>What the data covers</h2></div>
+    <p class="prose">Coverage is uneven, and a page shows the gap rather than filling it. Each row
+      below is the share of the 6,904 species that carries that value; for the rest the page simply
+      omits the line.</p>
+    <div class="cov">
+      <div class="cov-row">
+        <span class="cov-k">Scientific name matched to PanTHERIA</span>
+        <span class="cov-v">64.5%</span>
+        <span class="cov-bar"><span style="width:64.5%"></span></span>
+      </div>
+      <div class="cov-row">
+        <span class="cov-k">Body mass recorded</span>
+        <span class="cov-v">43.4%</span>
+        <span class="cov-bar"><span style="width:43.4%"></span></span>
+      </div>
+      <div class="cov-row">
+        <span class="cov-k">Body mass and diet recorded</span>
+        <span class="cov-v">24.7%</span>
+        <span class="cov-bar"><span style="width:24.7%"></span></span>
+      </div>
+    </div>
     <p class="prose">The figures are species means. A mean is a summary of measurements taken from
       many individuals, and an individual animal can be far heavier or lighter than its species
       average. A country in a distribution list means the species occurs there natively; it does
@@ -137,8 +160,8 @@
     <p class="src">Coverage measured against the MDD v2.5 species list, December 2026.</p>
   </section>
 
-  <section class="wrap sec">
-    <div class="sec-head"><span class="num">03</span><h2>When a page is published</h2></div>
+  <section class="wrap sec" id="publishing">
+    <div class="doc-sec-head"><span class="num">03</span><h2>When a page is published</h2></div>
     <p class="prose">A species page is published only when it clears a fixed bar: a correctly
       licensed photograph of the species, and at least three independent measured values from the
       sources above. Species that do not clear it stay absent — they return a 404 and appear in no
@@ -150,16 +173,16 @@
     <p class="src">Publishing rule in force since December 2026.</p>
   </section>
 
-  <section class="wrap sec">
-    <div class="sec-head"><span class="num">04</span><h2>Corrections</h2></div>
+  <section class="wrap sec" id="corrections">
+    <div class="doc-sec-head"><span class="num">04</span><h2>Corrections</h2></div>
     <p class="prose">If a figure here disagrees with the source it came from, the source is right and
       this site is wrong. Corrections are welcome and are applied to the page and to its review
       date; a corrected page is never silently rewritten.</p>
     <p class="src">Written and maintained by the World Mammals editors, December 2026.</p>
   </section>
 
-  <section class="wrap sec">
-    <div class="sec-head"><span class="num">05</span><h2>Questions</h2></div>
+  <section class="wrap sec" id="questions">
+    <div class="doc-sec-head"><span class="num">05</span><h2>Questions</h2></div>
     <div class="qa">
       <div class="qa-row">
         <h3>How many mammal species are there?</h3>
