@@ -21,7 +21,8 @@ if os.path.isdir(DIST):
     shutil.rmtree(DIST)
 os.makedirs(os.path.join(DIST, "species"))
 
-for f in ["index.html", "method.html", "c.css", "motion.js", "map.svg"]:
+for f in ["index.html", "method.html", "privacy.html", "licences.html", "terms.html",
+          "contact.html", "c.css", "motion.js", "map.svg"]:
     shutil.copy2(os.path.join(SRC, f), os.path.join(DIST, f))
 
 # cards/ are uploaded to R2, not served from Pages; the working .png plates are not shipped
@@ -145,7 +146,9 @@ def url_for(rel):
     return SITE + "/" + (rel[:-5] if rel.endswith(".html") else rel)
 
 
-pages = [("index.html", "1.0", "weekly"), ("method.html", "0.5", "monthly")]
+pages = [("index.html", "1.0", "weekly"), ("method.html", "0.5", "monthly"),
+         ("privacy.html", "0.3", "yearly"), ("licences.html", "0.3", "yearly"),
+         ("terms.html", "0.3", "yearly"), ("contact.html", "0.3", "yearly")]
 for root, _, files in os.walk(os.path.join(DIST, "species")):
     for f in sorted(files):
         if f.endswith(".html"):
