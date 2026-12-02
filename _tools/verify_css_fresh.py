@@ -40,5 +40,5 @@ for page in ["/", "/method", "/species/panthera-tigris"]:
         print(f"  that URL: {cstatus}  {len(cbody)} B"
               f"  {'SERVES THIS BUILD' if served == local_css else 'SERVES SOMETHING ELSE'}")
         print(f"  cache-control: {ch.get('cache-control')}")
-        print(f"  rule landed: {'yes' if '.lead-thesis' in served.decode('utf-8', 'replace')
-                                  else 'NO — .lead-thesis missing'}")
+        print(f"  rule landed: {'yes' if '.census' in served.decode('utf-8', 'replace')
+                                  else 'NO — .census missing'}")
