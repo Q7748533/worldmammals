@@ -1,4 +1,4 @@
-/* Mammalia — v4 "the window"
+/* Mammalia 鈥?v4 "the window"
    The first screen is a place, not a page: one photograph, a museum label,
    and no interface. The record below slides up over the image as you scroll. */
 
@@ -230,42 +230,68 @@ a { color: inherit; text-decoration: none; }
 .lead p.lead-sub a { color: inherit; border-bottom: 1px solid var(--line); }
 .lead p.lead-sub a:hover { color: var(--brass-ink); border-color: var(--brass); }
 
-/* ---- front page: a wall label on the left, its caption on the right ----
-   The 29-word answer still has to stand on its own — it is the block a machine
-   quotes — so it is set at reading size as a caption, not as a fifth display
-   line. Nothing here repeats a number that appears elsewhere in the block. */
+/* ---- front page: a census plate ----
+   A catalogue's title wall states its size. The number is the monument and the
+   prose is its caption, not the other way round: a maxim as the largest thing on
+   the page tells a visitor nothing about mammals. The 44-word answer still
+   stands alone (it is the block a machine quotes) and is the only <p> here, so
+   the gate's "25-90 words, must contain a number" lands on it. */
 .lead-k {
-  display: flex; align-items: center; gap: 14px;
-  margin-bottom: clamp(26px, 4vw, 44px);
+  display: flex; align-items: baseline; gap: 14px;
+  margin-bottom: clamp(30px, 4.4vw, 52px);
+  font-family: var(--sans); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.2em; text-transform: uppercase; color: var(--brass-ink);
+}
+.lead-k::before {
+  content: ""; flex: none; width: 38px; height: 1px;
+  background: var(--brass); transform: translateY(-3px);
+}
+.lead-k-meta {
+  margin-left: auto; color: var(--muted);
+  font-weight: 500; letter-spacing: 0.16em;
+}
+
+.census { display: flex; align-items: center; gap: clamp(22px, 4vw, 48px); }
+.census-fig { flex: none; }
+.census .n {
+  display: block;
+  font-family: var(--serif); font-weight: 300;
+  font-size: clamp(3.6rem, 8vw, 6.4rem);
+  line-height: 1; letter-spacing: -0.045em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.census .k {
+  display: block; margin-top: clamp(12px, 1.6vw, 18px);
   font-family: var(--sans); font-size: 12px; font-weight: 600;
   letter-spacing: 0.22em; text-transform: uppercase; color: var(--brass-ink);
 }
-.lead-k::before { content: ""; flex: none; width: 38px; height: 1px; background: var(--brass); }
-
-.lead-grid {
-  display: grid; align-items: start;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-  gap: clamp(26px, 5vw, 76px);
+.census-body {
+  align-self: stretch; display: flex; align-items: center;
+  border-left: 1px solid var(--line);
+  padding-left: clamp(22px, 4vw, 48px);
 }
-.lead-thesis {
-  margin: 0;
-  font-family: var(--serif); font-weight: 300;
-  font-size: clamp(2.3rem, 5vw, 4rem);
-  line-height: 1.01; letter-spacing: -0.035em;
-  color: var(--ink); text-wrap: balance;
-}
-.lead-body { max-width: 46ch; padding-top: 6px; }
 .lead p.lead-answer {
-  max-width: none; text-wrap: pretty;
+  max-width: 56ch; margin: 0;
+  /* balance, not pretty: this is five lines, right at the edge where the last
+     one collapses to two words */
+  text-wrap: pretty;
+  text-wrap: balance;
   font-family: var(--serif); font-weight: 400;
-  font-size: clamp(1.08rem, 1.3vw, 1.28rem);
-  line-height: 1.5; letter-spacing: 0; color: var(--ink);
+  font-size: clamp(1.02rem, 1.28vw, 1.22rem);
+  line-height: 1.52; letter-spacing: 0; color: var(--ink-2);
 }
-.lead-splash p.lead-sub { margin-top: 16px; max-width: none; }
-@media (max-width: 900px) {
-  .lead-grid { grid-template-columns: 1fr; gap: 20px; }
-  .lead-body { max-width: 58ch; padding-top: 0; }
-  .lead-thesis { font-size: clamp(2.2rem, 9.4vw, 3rem); }
+@media (max-width: 760px) {
+  .lead-k { flex-wrap: wrap; row-gap: 10px; }
+  .lead-k-meta { margin-left: 0; width: 100%; }
+  .census { flex-direction: column; align-items: flex-start; gap: 22px; }
+  .census-fig { display: flex; align-items: baseline; gap: 14px; }
+  .census .k { margin-top: 0; }
+  .census-body {
+    align-self: stretch; display: block;
+    border-left: 0; border-top: 1px solid var(--line);
+    padding-left: 0; padding-top: 22px;
+  }
 }
 
 .figures {
